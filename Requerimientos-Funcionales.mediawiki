@@ -27,3 +27,117 @@ A continuación se describen los Requerimientos Funcionales asociados al proyect
 !Prioridad del Requerimiento
 |(Alta, Media ó Baja)
 |}
+
+==Módulo 12==
+===Gestión de Competencias===
+Este modulo se encarga de gestionar la creación, modificación y eliminación de competencias.
+
+{|
+!ID Requerimiento
+|SKD_RF_12_1
+|-
+!Requerimiento
+|El sistema deberá permitir crear competencias de las cuales serán responsables una o mas organizaciones.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_12_2
+|-
+!Requerimiento
+|El sistema deberá permitir modificar las competencias creadas previamente, solo si esta no se ha iniciado.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_12_3
+|-
+!Requerimiento
+|El sistema deberá permitir eliminar las competencias creadas previamente, solo si esta no se ha iniciado.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_12_4
+|-
+!Requerimiento
+|El sistema deberá permitir participación solo a aquellos atletas que pertenezcan a las organizaciones responsables de la creación de una competencia especifica.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_12_5
+|-
+!Requerimiento
+|El sistema deberá permitir participación de los atletas solo en la categoria a la que pertenezcan.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_12_6
+|-
+!Requerimiento
+|El sistema deberá permitir de que tipo sera la competencia (kata o kumite).
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_12_7
+|-
+!Requerimiento
+|El sistema deberá permitir la asignación de una categoria a una competencia.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_12_8
+|-
+!Requerimiento
+|El sistema deberá permitir la asignación de una ubicación en la cual se llevara a cabo la competencia.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_12_9
+|-
+!Requerimiento
+|El sistema deberá permitir listar y buscar las competencias existentes.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_12_10
+|-
+!Requerimiento
+|El sistema deberá permitir asignar un estado de bloqueo a toda aquella competencia ya iniciada.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
