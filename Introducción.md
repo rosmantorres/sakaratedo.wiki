@@ -65,6 +65,9 @@ El sistema de este proyecto de software tiene como nombre **SAKARATE**, el cual 
 
 **Atleta:** es una persona que participa en el Dojo para la práctica de karate.
 
+**Entrenador:** es una persona que participa en el Dojo para dar clases de karate.
+
+
 **ERS(Especificación de Requisitos de Software):** Es un conjunto de recomendaciones para la especificación de los requerimiento o requisitos de software el cuál tiene como producto final la documentación de los acuerdos entre el cliente y el grupo de desarrollo para así cumplir con la totalidad de exigencias estipuladas.
 
 **Proyecto:** Es una planificación que consiste en un conjunto de actividades que se encuentran interrelacionadas y coordinadas.
