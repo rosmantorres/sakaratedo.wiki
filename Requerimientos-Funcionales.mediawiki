@@ -1,0 +1,29 @@
+__NOTOC__
+=Especificación de Estándares=
+
+En el sistema SA-KARATEDO se ha definido un estándar para el ID de los Requerimientos Funcionales, el cual se explica a continuación:
+
+'''Requerimientos Funcionales: '''
+
+(Siglas del Proyecto)_RF_(Número de Módulo)_(Número de Requerimiento)
+
+
+=Requerimientos Funcionales=
+
+A continuación se describen los Requerimientos Funcionales asociados al proyecto SA-KARATEDO, basado en cada módulo.
+
+
+==Módulo (Número de módulo)==
+===(Nombre del módulo)===
+(Breve descripción del módulo)
+
+{|
+!ID Requerimiento
+|SKD_RF_(Número de Módulo)_(Número de Requerimiento)
+|-
+!Requerimiento
+|El sistema deberá (descripción de la funcionalidad).
+|-
+!Prioridad del Requerimiento
+|(Alta, Media ó Baja)
+|}
