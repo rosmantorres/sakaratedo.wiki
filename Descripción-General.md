@@ -15,7 +15,7 @@ El producto de software SAKARATE, es un sistema independiente y no existe una re
 
 ###Restricciones
 =====
-
+El sistema debe funcionar en un entorno web.
 
 ###Asunciones y Dependencias
 ===
