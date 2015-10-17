@@ -4,7 +4,7 @@ Casos de uso del Carrito de compra de SAKARATE.
 
 {|
 !Caso de Uso
-|SAK_CU_16_01: Agregar Producto 
+|SAK_CU_16_01 Agregar Producto 
 |-
 !Precondición
 |PRECONDICION: Tener el producto listado en el menú de inventario y tener sesión iniciada.  
