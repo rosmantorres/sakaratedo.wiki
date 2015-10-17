@@ -6,11 +6,11 @@
 ====
 El sistema de este proyecto de software tiene como nombre **SAKARATE**, el cual tiene las siguientes funcionalidades:
 
-- Gestión para la gestión de roles y seguridad.
-- Gestión para la gestión de Organizaciones mundiales
-- Gestión para la gestión de Dojos.
-- Gestión para la gestión de cintas por organizaciones.
-- Gestión para la gestión de usuarios, los cuales pueden ser Atletas, Representantes y contactos.
+- Gestión  de roles y seguridad.
+- Gestión  de Organizaciones mundiales
+- Gestión de Dojos.
+- Gestión  de cintas por organizaciones.
+- Gestión  de usuarios, los cuales pueden ser Atletas, Representantes y contactos.
 - Consulta de los atletas.
 - Gestión de restricciones de cintas y eventos
 - Gestión de tipos de eventos.
