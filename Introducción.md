@@ -87,3 +87,6 @@ El sistema de este proyecto de software tiene como nombre **SAKARATE**, el cual 
 
 ###Resumen
 =====
+La documentación que se presenta en el Wiki, se detalla la descripción del producto informático, perspectiva del producto, funcionalidades del aplicativo, caracteristicas que tienen los usuarios que interactuan con el sistema, sus restricciones, asunciones y dependencias. Así como también los requerimientos funcionales y no funcionales, casos de uso y diagramas de casos de uso que caraterizan el sistema SAKARATE, el cual esta organizado y dividido por módulos.
+
+ 
