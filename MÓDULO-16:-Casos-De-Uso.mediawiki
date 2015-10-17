@@ -2,7 +2,8 @@ Casos de uso del Carrito de compra de SAKARATE.
 
 __NOTOC__
 
-A continuación se describen los casos de uso asociados a los requerimientos funcionales del proyecto SAKARATE, divididos por Módulos.
+A continuación se describen los casos de uso asociados a los requerimientos funcionales del proyecto SAKARATE para el módulo de gestión de compra.
+
 
 ==Modulo 16==
 ===Módulo para la gestión de compra===
