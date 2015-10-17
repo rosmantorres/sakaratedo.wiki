@@ -12,7 +12,7 @@ El producto de software SAKARATE, es un sistema independiente y no existe una re
 ### Características del Usuario
 ====
 
-El sistema esta especialmente implementado para los profesionales que estan establecidos en el área de tecnología, los cuales son los que laborarán en el desarrollo de los proyectos de software, así como tambien poseeran conocimientos básicos para el manejo de herramientas web y poder conocer cada componente que establece este proyecto.
+El sistema esta especialmente implementado para los profesionales que estan establecidos en el área de tecnología, los cuales son los que laborarán en el desarrollo de los proyectos de software, así como tambien poseerán conocimientos básicos para el manejo de herramientas web y los componentes que establece este proyecto.
 
 ###Restricciones
 =====
