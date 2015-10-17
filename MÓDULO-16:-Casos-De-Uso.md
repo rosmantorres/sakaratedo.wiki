@@ -7,7 +7,7 @@ Casos de uso del Carrito de compra de SAKARATE.
 |SAK_CU_16_01 Agregar Producto 
 |-
 !Precondición
-|PRECONDICION: Tener el producto listado en el menú de inventario y tener sesión iniciada.  
+|Tener el producto listado en el menú de inventario y tener sesión iniciada.  
 |-
 !Condición Final de Éxito
 |Se ha agregado el producto exitosamente al carrito de compras en la sesión del cliente.   
