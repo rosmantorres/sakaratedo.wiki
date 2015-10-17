@@ -17,7 +17,8 @@ Casos de uso del Carrito de compra de SAKARATE.
 |-
 !Actor Primario
 |*Usuario
-*Atleta, Entrenador
+*Atleta 
+*Entrenador
 |-
 !Disparador 
 |El actor selecciona el botón de -> “Agregar al Carrito” en la lista de productos de compra.
