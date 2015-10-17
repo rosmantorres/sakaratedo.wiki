@@ -20,7 +20,7 @@ El sistema de este proyecto de software tiene como nombre **SAKARATE**, el cual 
 - Gestión de Reportes del Dojo.
 - Gestión para las planillas.
 - Gestión del inventario de implementos.
-- Gestión de compra (Carrito de compra).
+- Gestión de compra.
 
  **SAKARATE** se aplicará en: en los Dojos a Distancia destinada para cualquier centro de karate, proporcionando una nueva alternativa  de automatizar el sistema.  
 
