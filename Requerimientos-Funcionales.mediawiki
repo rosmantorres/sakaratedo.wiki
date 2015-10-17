@@ -70,7 +70,7 @@ Este modulo se encarga de gestionar la creación, modificación y eliminación d
 |SKD_RF_12_4
 |-
 !Requerimiento
-|El sistema deberá permitir participación solo a aquellos atletas que pertenezcan a las organizaciones responsables de la creación de una competencia especifica.
+|El sistema deberá permitir la participación solo a aquellos atletas que pertenezcan a las organizaciones responsables de la creación de una competencia especifica.
 |-
 !Prioridad del Requerimiento
 |Alta.
@@ -81,7 +81,7 @@ Este modulo se encarga de gestionar la creación, modificación y eliminación d
 |SKD_RF_12_5
 |-
 !Requerimiento
-|El sistema deberá permitir participación de los atletas solo en la categoria a la que pertenezcan.
+|El sistema deberá permitir participación de los atletas solo en la categoría a la que pertenezcan.
 |-
 !Prioridad del Requerimiento
 |Alta.
@@ -92,7 +92,7 @@ Este modulo se encarga de gestionar la creación, modificación y eliminación d
 |SKD_RF_12_6
 |-
 !Requerimiento
-|El sistema deberá permitir de que tipo sera la competencia (kata o kumite).
+|El sistema deberá permitir la asignación de un tipo de competencia (kata o kumite) al crearse esta.
 |-
 !Prioridad del Requerimiento
 |Alta.
@@ -103,7 +103,7 @@ Este modulo se encarga de gestionar la creación, modificación y eliminación d
 |SKD_RF_12_7
 |-
 !Requerimiento
-|El sistema deberá permitir la asignación de una categoria a una competencia.
+|El sistema deberá permitir la asignación de una categoría a una competencia.
 |-
 !Prioridad del Requerimiento
 |Alta.
