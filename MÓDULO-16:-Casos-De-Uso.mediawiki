@@ -43,7 +43,7 @@ Este módulo se encarga de la compra de implementos de karate, eventos, pago de 
 |-
 |colspan="2"|
 2-A. El sistema no pudo registrar exitosamente el producto. 
-:A1. El sistema mostrara un mensaje de error 
+:A1. El sistema mostrara un mensaje de error. 
 :A2. El caso de uso termina. 
 |-
 |}
