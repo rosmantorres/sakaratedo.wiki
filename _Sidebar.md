@@ -55,4 +55,4 @@
 
 [casosusomodulo16]: https://github.com/rosmantorres/sakaratedo/wiki/M%C3%93DULO-16:-Casos-De-Uso
 [diagramasuso]: https://github.com/rosmantorres/sakaratedo/wiki/Diagrama-de-Casos-de-Uso
-[diagramasusomodulo16]: https://github.com/rosmantorres/sakaratedo/wiki/M%C3%93DULO-16:-DIAGRAMA-DE-CASOS-DE-USO
+ 
