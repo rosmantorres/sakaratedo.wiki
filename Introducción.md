@@ -37,22 +37,22 @@ El sistema de este proyecto de software tiene como nombre **SAKARATE**, el cual 
 |Minerva Verdugo| Gestión de compra    |  16| 
 | Sandra Villamizar| Gestión de compra      |     16|
 |Teddy Sears | Gestión de compra  |  16| 
-|Maria Vargas|     Gestión de Involucrados en Proyectos  |    |
-| Scheryl Palencia  | Gestión de Proyectos | |
-| Alberto Da Silva | Gestión de Proyectos  |   |
-| Leopoldo Mirabal|  Gestión de Proyectos    |    |
-|Eduardo Pacheco| Gestión de Requerimientos y Reportes| |
-|Rose Gómez|  Gestión de Requerimientos y Reportes  |   |
-|Alejandro Garcia |   Gestión de Requerimientos y Reportes  |    |
-|Enrique Nichols| Gestión de Casos de Usos y Reportes |  |
-|Robert Galeano| Gestión de Casos de Usos y Reportes  |    |
-|Jorge Guzmán   | Gestión de Usuarios y Roles  |  |
-|Andreina Betancourt|  Gestión de Usuarios y Roles |    |
-|Javier Pérez |    Gestión de Minutas y Reportes |     |
-| Miguel Graterol |  Gestión de Minutas y Reportes  |  |
-| Armando Hernández|   Gestión de Empresas y Clientes  |     |
-|Alexandra Pérez  |  Gestión de Involucrados en Proyectos|  |
-|Jose Andara |   Gestión de Involucrados en Proyectos |    |
+|Maria Vargas|       |    |
+| Scheryl Palencia  |   | |
+| Alberto Da Silva |    |   |
+| Leopoldo Mirabal|      |    |
+|Eduardo Pacheco|  | |
+|Rose Gómez|     |   |
+|Alejandro Garcia |      |    |
+|Enrique Nichols|   |  |
+|Robert Galeano|    |    |
+|Jorge Guzmán   |    |  |
+|Andreina Betancourt|   |    |
+|Javier Pérez |     |     |
+| Miguel Graterol |     |  |
+| Armando Hernández|     |     |
+|Alexandra Pérez  |   |  |
+|Jose Andara |     |    |
 
 
 ###Definiciones, Acrónimos y Abreviaciones
