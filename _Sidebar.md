@@ -13,9 +13,6 @@
    + [Asunciones y Dependencias][asunciones]
 * [Requerimientos Funcionales][requerimientosfuncionales]
    + [Especificación de Estándares][estandarrf]
-   
-
- 
    + [MÓDULO 12][requerimientosmodulo12]
    + [MÓDULO 16][requerimientosmodulo16]
 * [Requerimientos No Funcionales][requerimientosnofuncionales]
