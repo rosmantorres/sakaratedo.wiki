@@ -1,0 +1,1 @@
+Pagina del grupo de módulo 16 para la gestión del carrito de compra.
