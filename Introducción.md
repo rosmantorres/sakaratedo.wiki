@@ -57,6 +57,29 @@ El sistema de este proyecto de software tiene como nombre **SAKARATE**, el cual 
 
 ###Definiciones, Acrónimos y Abreviaciones
 =====
+**Usuario:** El usuario es empleado de Totem y tiene cierto rol en la empresa de desarrollo
+
+**Administrador:** El administrador es un empleado de Totem y tiene un rol de administrador del sistema
+
+**Cliente:** El cliente es una persona relacionada a una empresa 
+
+**Atleta:** es una persona que participa en el Dojo para la práctica de karate.
+
+**ERS(Especificación de Requisitos de Software):** Es un conjunto de recomendaciones para la especificación de los requerimiento o requisitos de software el cuál tiene como producto final la documentación de los acuerdos entre el cliente y el grupo de desarrollo para así cumplir con la totalidad de exigencias estipuladas.
+
+**Proyecto:** Es una planificación que consiste en un conjunto de actividades que se encuentran interrelacionadas y coordinadas.
+
+**Minuta:** Apuntación que por escrito se hace de algo para tenerlo presente.
+
+**Caso de uso:** Es una descripción de los pasos o las actividades que deberán realizarse para llevar a cabo algún proceso.
+
+**Requerimiento Funcional:** Describen la interacción entre el sistema y su ambiente independientemente de su implementación.
+
+**Requerimiento no Funcional:** Describen aspectos del sistema que son visibles por el usuario que no incluyen una relación directa con el comportamiento funcional del sistema. Los requerimientos no funcionales incluyen restricciones como el tiempo de respuesta (desempeño), la precisión, recursos consumidos, seguridad, etc.
+
+**BD (Base de Datos):** Es un conjunto de datos relacionados entre sí y almacenados sistemáticamente para su posterior uso.
+
+**Gestión o Gestionar:** En este sistema específico se refiere a las operaciones CRUD es decir Agregar, Consultar, Modificar, Eliminar y dependiendo del caso Activar e Inactivar.
 
 
 ###Resumen
