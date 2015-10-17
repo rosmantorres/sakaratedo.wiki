@@ -30,6 +30,41 @@ El sistema de este proyecto de software tiene como nombre **SAKARATE**, el cual 
 ====
 
 
+#### Entrega 1
+| Nombre        | Responsabilidad           | Modulo  |
+| ------------- |:-------------:| -----:|
+
+|Minerva Verdugo| Gestión de compra    |  16| 
+| Sandra Villamizar| Gestión de compra      |     16|
+|Teddy Sears | Gestión de compra  |  16| 
+ 
+
+|Maria Vargas|     Gestión de Involucrados en Proyectos  |     3|
+| Scheryl Palencia  | Gestión de Proyectos |  4|
+| Alberto Da Silva | Gestión de Proyectos  |    4|
+
+
+
+| Leopoldo Mirabal|  Gestión de Proyectos    |     4|
+|Eduardo Pacheco| Gestión de Requerimientos y Reportes|  5|
+|Rose Gómez|  Gestión de Requerimientos y Reportes  |    5|
+
+
+|Alejandro Garcia |   Gestión de Requerimientos y Reportes  |     6|
+|Enrique Nichols| Gestión de Casos de Usos y Reportes |  6|
+|Robert Galeano| Gestión de Casos de Usos y Reportes  |    6|
+ 
+|  Jorge Guzmán   | Gestión de Usuarios y Roles  |  7|
+|     Andreina Betancourt|  Gestión de Usuarios y Roles |    7|
+|Javier Pérez |    Gestión de Minutas y Reportes |     8|
+| Miguel Graterol |  Gestión de Minutas y Reportes  |  8|
+
+
+| Armando Hernández|   Gestión de Empresas y Clientes  |     2|
+|Alexandra Pérez  |  Gestión de Involucrados en Proyectos|  3|
+|Jose Andara |   Gestión de Involucrados en Proyectos |    3|
+
+
 ###Definiciones, Acrónimos y Abreviaciones
 =====
 
