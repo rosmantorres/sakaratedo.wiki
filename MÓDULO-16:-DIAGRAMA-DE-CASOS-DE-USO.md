@@ -1,0 +1,1 @@
+Diagrama de casos de uso del carrito de compra de SAKARATE, el cual describe la interacción entre el usuario con rol de cliente (Atleta, entrenador) con el sistema. 
