@@ -25,8 +25,7 @@ Este módulo se encarga de la compra de implementos de karate, eventos, pago de 
 |No se pudo agregar el producto al carrito del cliente.   
 |-
 !Actor Primario
-|*Usuario
-*Atleta 
+|*Atleta 
 *Entrenador
 |-
 !Disparador 
