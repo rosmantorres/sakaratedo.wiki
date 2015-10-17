@@ -70,7 +70,7 @@ Este modulo se encarga de gestionar la creación, modificación y eliminación d
 |SKD_RF_12_4
 |-
 !Requerimiento
-|El sistema deberá permitir la participación solo a aquellos atletas que pertenezcan a las organizaciones |responsables de la creación de una competencia especifica.
+|El sistema deberá permitir la participación solo a aquellos atletas que pertenezcan a las organizaciones responsables de la creación de una competencia especifica.
 |-
 !Prioridad del Requerimiento
 |Alta.
