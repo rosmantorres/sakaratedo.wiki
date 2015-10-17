@@ -6,6 +6,6 @@ A continuación se muestran los diagramas de Caso de Uso por módulo:
 
 
  
-[ ![Diagrama de Caso de Uso Modulo 16](http://minerva87.imgur.com/all/) ](http://minerva87.imgur.com/all/) 
+[ ![Diagrama de Caso de Uso Modulo 16](http://i.imgur.com/TwKrtzw.jpg) ](http://i.imgur.com/TwKrtzw.jpg) 
 
-
+ 
