@@ -19,7 +19,7 @@
    + [Especificación de Estándares][estandarrnf]
 * [Casos de uso][casosuso]
    + [Especificación de Estándares][estandarcasosuso]
-  + [MÓDULO 16][modulo16]
+  + [MÓDULO 16][CasosDeUsomodulo16]
 * [Diagramas de Caso de Uso][diagramasuso]
 + [MÓDULO 16][diagramasDeCasoDeUsomodulo16]
 
