@@ -30,6 +30,7 @@
 
 [descripcion]: https://github.com/rosmantorres/sakaratedo/wiki/Descripci%C3%B3n-General
 [perspectiva]: https://github.com/rosmantorres/sakaratedo/wiki/Descripci%C3%B3n-General#perspectiva-del-producto
+[funciones]: https://github.com/rosmantorres/sakaratedo/wiki/Descripci%C3%B3n-General#funciones-del-producto
 [caracteristicas]: https://github.com/rosmantorres/sakaratedo/wiki/Descripci%C3%B3n-General#caracter%C3%ADsticas-del-usuario
 
 [restricciones]: https://github.com/rosmantorres/sakaratedo/wiki/Descripci%C3%B3n-General#restricciones
