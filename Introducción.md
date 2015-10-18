@@ -1,13 +1,13 @@
 ###Propósito
 ====
-Esta documentación por medio del Wiki tiene como propósito dar a conocer y documentar cada una de las funcionalidades, requerimientos y requisitos del producto informático SAKARATE. La documentación esta especialmente elaborada para los derrolladores del sistema de Software **Sakarate**, además de alguien más que presente algún interés por el mismo.
+Esta documentación por medio del Wiki tiene como propósito dar a conocer y documentar cada una de las funcionalidades, requerimientos y requisitos del producto informático SA-KARATEDO. La documentación esta especialmente elaborada para los desarrolladores del sistema de Software **Sa-karatedo**, además de alguien más que presente algún interés por el mismo.
 
 ###Alcance
 ====
-El sistema de este proyecto de software tiene como nombre **SAKARATE**, el cual esta enfocado a automatizar los procesos necesarios para los Dojos, los cuales se pueden determinar por a gestion de las planillas, inventarios , matriculas, entre otras más. La gestión de compra en el sistema permitirá que sea solicitada por cada Entrenador o Atleta que este en un Dojo en específico el cuál podrá generar cada pago a eventos, matriculas, implementos deportivos, entre otros.El producto informático también permitirá consultar reportes necesarios para que el usuario (Atleta o Entrenador)este al tanto de cierta información que solicite. Los procesos contables de cada Dojo también serán registrados para llevar un historico de las ganancias y pérdidas que se esten realizando y poder asi llevar un control de la empresa. La asistencia de los atletas o entrenadores a los eventos que se estén efectuando forman parte para llevar el control de la participacion de los miembros, como también se gestionará los tipos de eventos que se puedan aplicar para cada Dojo. En la participación de los atletas también es importante de llevar un histórico de las cintas que estan obteniendo con sus respectivas restricciones, a medida del tiempo.
+El sistema de este proyecto de software tiene como nombre **SA-KARATEDO**, el cual esta enfocado a automatizar los procesos necesarios para los Dojos, los cuales se pueden determinar por a gestión de las planillas, inventarios , matriculas, entre otras más. La gestión de compra en el sistema permitirá que sea solicitada por cada Entrenador o Atleta que este en un Dojo en específico el cuál podrá generar cada pago a eventos, matriculas, implementos deportivos, entre otros.El producto informático también permitirá consultar reportes necesarios para que el usuario (Atleta o Entrenador)este al tanto de cierta información que solicite. Los procesos contables de cada Dojo también serán registrados para llevar un histórico de las ganancias y pérdidas que se estén realizando y poder así llevar un control de la empresa. La asistencia de los atletas o entrenadores a los eventos que se estén efectuando forman parte para llevar el control de la participación de los miembros, como también se gestionará los tipos de eventos que se puedan aplicar para cada Dojo. En la participación de los atletas también es importante de llevar un histórico de las cintas que están obteniendo con sus respectivas restricciones, a medida del tiempo.
 
  
- **SAKARATE** se aplicará en: los Dojos a distancia destinada para cualquier centro de karate, proporcionando una nueva alternativa  de automatizar el sistema.  
+ **SA-KARATEDO** se aplicará en: los Dojos a distancia destinada para cualquier centro de karate, proporcionando una nueva alternativa  de automatizar el sistema.  
 
 
 
@@ -41,13 +41,11 @@ El sistema de este proyecto de software tiene como nombre **SAKARATE**, el cual 
 
 ###Definiciones, Acrónimos y Abreviaciones
 =====
-**Usuario:** El usuario es empleado de Totem y tiene cierto rol en la empresa de desarrollo
+**Administrador:** El administrador es un empleado de Sa-karatedo y tiene un rol de administrador en el sistema.
 
-**Administrador:** El administrador es un empleado de Totem y tiene un rol de administrador del sistema
+**Atleta:** Es una persona que participa en el Dojo para la práctica de karate.
 
-**Atleta:** es una persona que participa en el Dojo para la práctica de karate.
-
-**Entrenador:** es una persona que participa en el Dojo para dar clases de karate.
+**Entrenador:** Es una persona que participa en el Dojo para dar clases de karate.
 
 
 **ERS(Especificación de Requisitos de Software):** Es un conjunto de recomendaciones para la especificación de los requerimiento o requisitos de software el cuál tiene como producto final la documentación de los acuerdos entre el cliente y el grupo de desarrollo para así cumplir con la totalidad de exigencias estipuladas.
@@ -69,6 +67,6 @@ El sistema de este proyecto de software tiene como nombre **SAKARATE**, el cual 
 
 ###Resumen
 =====
-La documentación que se presenta en el Wiki, se detalla la descripción del producto informático, perspectiva del producto, funcionalidades del aplicativo, caracteristicas que tienen los usuarios que interactuan con el sistema, sus restricciones, asunciones y dependencias. Así como también los requerimientos funcionales y no funcionales, casos de uso y diagramas de casos de uso que caraterizan el sistema SAKARATE, el cual esta organizado y dividido por módulos.
+La documentación que se presenta en el Wiki, se detalla la descripción del producto informático, perspectiva del producto, funcionalidades del aplicativo, caracteristicas que tienen los usuarios que interactuan con el sistema, sus restricciones, asunciones y dependencias. Así como también los requerimientos funcionales y no funcionales, casos de uso y diagramas de casos de uso que caraterizan el sistema SA-KARATEDO, el cual esta organizado y dividido por módulos.
 
  
