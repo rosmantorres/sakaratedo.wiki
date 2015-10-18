@@ -162,6 +162,28 @@ Este modulo se encarga de gestionar los resultados obtenidos por cada atleta en 
 |Alta.
 |}
 
+{|
+!ID Requerimiento
+|SKD_RF_11_7
+|-
+!Requerimiento
+|Para la especialidad de examen de ascenso el sistema mostrara por categoría los atletas que presentaran el examen.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_11_8
+|-
+!Requerimiento
+|Para la especialidad de examen de ascenso el sistema almacenara todos los atletas que aprobaron o no.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
 
 ==Módulo 12==
 ===Gestión de Competencias===
