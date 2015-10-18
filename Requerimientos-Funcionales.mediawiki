@@ -85,7 +85,8 @@ para cada evento creado en caso de algún inconveniente.
 |SKD_RF_10_5
 |-
 !Requerimiento
-|El sistema será capaz de mostrar una lista con los atletas .
+|El sistema será capaz de mostrar una lista con los atletas que se encuentran inscritos 
+en los distintos eventos.
 |-
 !Prioridad del Requerimiento
 |Alta.
