@@ -265,7 +265,7 @@ Este módulo se encarga de la compra de implementos de karate, eventos, pago de 
 *Entrenador
 |-
 !Disparador 
-|El actor selecciona el botón de -> “Agregar al Carrito” en la lista de productos de compra.
+|El actor selecciona -> “Ver Carrito” -> “Eliminar” en la lista de productos en el carrito de compra.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
