@@ -68,6 +68,18 @@ que se encuentre inscrito.
 |Alta.
 |}
 
+{|
+!ID Requerimiento
+|SKD_RF_10_4
+|-
+!Requerimiento
+|El administrador del sistema será capaz de modificar las asistencias de los atletas 
+para cada evento creado en caso de algún inconveniente.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
 ==Módulo 12==
 ===Gestión de Competencias===
 Este modulo se encarga de gestionar la creación, modificación y eliminación de competencias.
