@@ -27,7 +27,7 @@ El sistema de este proyecto de software tiene como nombre **SAKARATE**, el cual 
 |Alejandro Garcia |      |    |
 |Enrique Nichols|   |  |
 |Robert Galeano|    |    |
-|Jorge Guzmán   |    |  |
+|Jorge Gómez   |    |  |
 |Andreina Betancourt|   |    |
 |Javier Pérez |     |     |
 | Miguel Graterol |     |  |
