@@ -23,7 +23,7 @@ El sistema de este proyecto de software tiene como nombre **SAKARATE**, el cual 
 - Gestión del inventario de implementos.
 
 
- **SAKARATE** se aplicará en: en los Dojos a Distancia destinada para cualquier centro de karate, proporcionando una nueva alternativa  de automatizar el sistema.  
+ **SAKARATE** se aplicará en: los Dojos a Distancia destinada para cualquier centro de karate, proporcionando una nueva alternativa  de automatizar el sistema.  
 
 
 
