@@ -30,8 +30,7 @@ Las funcionalidades del software se listan a continuación:
 
 ### Características del Usuario
 ====
-
-El sistema esta especialmente implementado para los profesionales que estan establecidos en el área de tecnología, quienes laborarán en el desarrollo de los proyectos de software, así como tambien poseerán conocimientos básicos para el manejo de herramientas web y dar a conocer sobre los componentes que establece este proyecto.
+El sistema esta implementado especialmente para apoyar el seguimiento y el control de la gestión de los procesos administrativos cotidianos, llevados a cabo por los administradores y entrenadores de organizaciones y/o Dojos del deporte de Karate-Do.
 
 ###Restricciones
 =====
