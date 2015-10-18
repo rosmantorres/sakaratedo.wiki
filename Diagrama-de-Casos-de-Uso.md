@@ -6,6 +6,5 @@ A continuación se muestran los diagramas de Caso de Uso por módulo:
 
 
  
-[ ![Diagrama de Caso de Uso Modulo 16]([img]http://i.imgur.com/YDKK9Zn.jpg[/img]) ]([img]http://i.imgur.com/YDKK9Zn.jpg[/img]) 
-
  
+ [ ![Diagrama de Caso de Uso Modulo 16](http://i.imgur.com/YDKK9Zn.jpg) ](http://i.imgur.com/YDKK9Zn.jpg)
