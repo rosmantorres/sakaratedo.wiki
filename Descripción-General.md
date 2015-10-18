@@ -10,6 +10,7 @@ El producto de software SAKARATE, es un sistema independiente y no existe una re
 
 Las funcionalidades del software se listan a continuación:
 
+- Gestión ingreso y recuperación de contraseña
 - Gestión de roles y seguridad.
 - Gestión de Organizaciones mundiales
 - Gestión de Dojos.
