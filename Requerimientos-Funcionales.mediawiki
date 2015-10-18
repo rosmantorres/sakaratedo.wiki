@@ -140,6 +140,16 @@ Este modulo se encarga de gestionar los resultados obtenidos por cada atleta en 
 |Alta.
 |}
 
+{|
+!ID Requerimiento
+|SKD_RF_11_5
+|-
+!Requerimiento
+|El administrador del sistema será capaz de modificar los puntos otorgados a cada atleta de acuerdo a cada especialidad, categoría y enfrentamiento. 
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
 
 ==Módulo 12==
 ===Gestión de Competencias===
