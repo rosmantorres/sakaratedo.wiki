@@ -94,8 +94,19 @@ evento seleccionado.
 
 ==Módulo 11==
 ===Gestión de Resultados de Competencias===
-Este modulo se encarga de gestionar la asistencia de cada atleta a los diferentes eventos creados 
-en el sistema.
+Este modulo se encarga de gestionar los resultados obtenidos por cada atleta en las competencias y exámenes de ascensos.
+
+{|
+!ID Requerimiento
+|SKD_RF_11_1
+|-
+!Requerimiento
+|Para la especialidad de Kata el sistema mostrará por categoría los atletas que participarán en cada competencia.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
 
 ==Módulo 12==
 ===Gestión de Competencias===
