@@ -85,7 +85,7 @@ para cada evento creado en caso de algún inconveniente.
 |SKD_RF_10_5
 |-
 !Requerimiento
-|El sistema será capaz de mostrar una lista con los atletas que asistieron al 
+|El sistema será capaz de mostrar una lista con los atletas que asistieron y no asistieron al 
 evento seleccionado.
 |-
 !Prioridad del Requerimiento
