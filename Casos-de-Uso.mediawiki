@@ -44,7 +44,164 @@ En el sistema SA-KARATEDO se ha definido un estándar para el ID de los Casos de
 |}
 
 
+==Modulo 14==
+===Módulo para la gestión de planillas===
+Este módulo se encargará de la creación y diseño de planillas (Inscripción, permisos, vacaciones, retiros, etc.).
 
+
+{|
+!Caso de Uso
+|SKD_CU_14_01_01 Crear Planilla. 
+|-
+!Precondición
+|Sesión iniciada.
+|-
+!Condición Final de Éxito
+|Planilla creada y registrada en la BD.
+|-
+!Condición Final de Fallo
+|Planilla no guardada en la BD.  
+|-
+!Actor Primario
+|*Empleado
+|-
+!Disparador 
+|Seleccionar la opción "Gestión de Planillas" -> "Diseñar Planilla", seleccionar en tipo de planillas "Otros". 
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor Selecciona la opción "Gestión de Planillas" -> "Diseñar Planilla", selecciona en tipo de planillas "Otros".
+# El sistema muestra el formulario para crear la planilla nueva.
+# El actor introduce los siguientes datos: 
+   Nombre del tipo de planilla.
+   Nombre del subtipo de planilla. 
+   Datos necesarios para el diseño (datos del Dojo, del atleta, Competencia, entre otros.)
+# El actor selecciona la opción "Aceptar".
+# El sistema guarda en la BD la planilla creada.
+# El sistema muestra un mensaje de éxito al actor.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+3-A. El actor no introduce el nombre del tipo de planilla.
+  :A1. El sistema le notificará al actor que debe introducir el nombre del tipo de planilla.
+  :A2. Volver al paso 2
+3-B  El actor no introduce el nombre del subtipo de planilla.
+  :B1. El sistema le notificará al actor que debe introducir el nombre del subtipo de planilla.
+  :B2. Volver al paso 2
+3-C  El actor no introduce los datos necesarios para el diseño de la planilla.
+  :C1. El sistema le notificará al actor que debe introducir los datos necesarios para el diseño de la planilla.
+  :C2. Volver al paso 2
+5. Error al guardar la planilla en la BD
+  :A1. Mensaje de error, CU termina.
+  :A2. volver al paso 4.   
+|-
+|}
+
+
+{|
+!Caso de Uso
+|SKD_CU_14_02_02 Diseñar Planilla.
+|-
+!Precondición
+|Sesión iniciada   
+|-
+!Condición Final de Éxito
+|Diseño de planilla creada y registrada en un directorio del sistema.   
+|-
+!Condición Final de Fallo
+|Diseño de planilla no registrada.   
+|-
+!Actor Primario
+|*Empleado
+|-
+!Disparador 
+|Seleccionar la opción "Gestión de Planillas" -> "Diseñar Planilla".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor selecciona la opción "Gestión de Planillas" -> "Diseñar Planilla".
+# El sistema muestra al actor el formulario para el diseño de planilla.
+# El actor selecciona el tipo de planilla.
+# El actor selecciona el subtipo de planilla.
+# El actor selecciona la opción "Aceptar".
+# El sistema abre crystal report, mostrando del lado derecho los datos necesario para que el actor diseñe la planilla.
+# El actor diseña la planilla y le selecciona la opción "Guardar".
+# El sistema guarda la planilla en un directorio.
+# El sistema muestra un mensaje de éxito al actor.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+3-A. El actor no selecciona el tipo de planilla.
+  :A1. El sistema le notifica al actor que debe seleccionar un tipo de planilla.
+  :A2. Volver al paso 2.
+4-A. El actor no selecciona el subtipo de planilla.
+  :A1. El sistema le notifica al actor que debe seleccionar un subtipo de planilla.
+  :A2. Volver al paso 2.
+6-A El sistema no abre crystal report.
+  :A1. El sistema notifica al actor que hubo un error al abrir crystal report.
+  :A2. Volver al paso 5.
+8-A. El sistema no guarda la planilla en un directorio.
+  :A1. Mensaje de error, Cu termina.
+  :A2. Volver al paso 7.  
+|-
+|}
+
+
+{|
+!Caso de Uso
+|SKD_CU_14_03_03 Modificar Planilla.
+|-
+!Precondición
+|Sesión iniciada.   
+|-
+!Condición Final de Éxito
+|Planilla modificada y guardada en la BD.
+|-
+!Condición Final de Fallo
+|Planilla sin modificar en la BD.   
+|-
+!Actor Primario
+|*Empleado
+|-
+!Disparador 
+|Seleccionar la opción "Gestión de Planillas" -> "Consultar Planillas".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor selecciona la opción "Gestión de Planillas" -> "Consultar Planillas".
+# El sistema muestra al actor una tabla con todas las planillas creadas.
+# El actor elije la planilla y selecciona la opción "Modificar".
+# El sistema mostrará el formulario de modificación de planilla que contendrá los siguientes datos:
+   Nombre del tipo de planilla.
+   Nombre del subtipo de planilla.
+   Datos necesarios para el diseño de la planilla.
+# El actor introduce los datos correspondientes.
+# El actor selecciona la opción "Aceptar".
+# El sistema guarda en la BD la planilla modificada.
+# El sistema muestra un mensaje de éxito al actor.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+5-A. El actor no introduce el nombre del tipo de planilla.
+  :A1. El sistema le notificará al actor que debe introducir el nombre del tipo de planilla.
+  :A2. Volver al paso 4
+5-B  El actor no introduce el nombre del subtipo de planilla.
+  :B1. El sistema le notificará al actor que debe introducir el nombre del subtipo de planilla.
+  :B2. Volver al paso 4
+5-C  El actor no introduce los datos necesarios para el diseños de la planilla.
+  :C1. El sistema le notificará al actor que debe introducir los datos necesarios para el diseños de la planilla.
+  :C2. Volver al paso 4
+7. Error al guardar la planilla modificada en la BD
+  :A1. Mensaje de error, CU termina.
+  :A2. volver al paso 6. 
+|-
+|}
 
 ==Modulo 16==
 ===Módulo para la gestión de compra===
