@@ -107,6 +107,39 @@ Este modulo se encarga de gestionar los resultados obtenidos por cada atleta en 
 |Alta.
 |}
 
+{|
+!ID Requerimiento
+|SKD_RF_11_2
+|-
+!Requerimiento
+|Para la especialidad de Kata el sistema almacenará el promedio de los puntajes otorgados por los tres jurados.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_11_3
+|-
+!Requerimiento
+|Para la especialidad de Kumite el sistema será capaz de generar por categoría la lista de enfrentamientos por eventos.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_11_4
+|-
+!Requerimiento
+|Para la especialidad de Kumite el sistema será capaz de acumular los puntos ganados por enfrentamiento.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
 
 ==Módulo 12==
 ===Gestión de Competencias===
