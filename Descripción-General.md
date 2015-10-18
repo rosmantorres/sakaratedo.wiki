@@ -38,5 +38,5 @@ El Sistema Sakarate debe funcionar en un entorno web.
 
 ###Asunciones y Dependencias
 ===
-Para que este sistema pueda poseer la propiedad de  Correcto, se debe tener un servidos con el sistema operativo Wwindows Server que esté más actualizado al momento de utilizarlo, con el manejador de base de datos SQL Server 2012. Para complementar esta caracteristica del Software se asume que los usuarios deben tener activado el JavaScript en cada uno de sus navegadores, ya que si no lo tienen el sistema no podrá ser Correcto. 
+Para que este sistema pueda poseer la propiedad de  Correcto, se debe tener un servidor con el sistema operativo Wwindows Server que esté más actualizado al momento de utilizarlo, con el manejador de base de datos SQL Server 2012. Para complementar esta caracteristica del Software se asume que los usuarios deben tener activado el JavaScript en cada uno de sus navegadores, ya que si no lo tienen el sistema no podrá ser Correcto. 
  
