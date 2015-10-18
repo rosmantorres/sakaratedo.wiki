@@ -6,7 +6,7 @@ A continuación se muestran los diagramas de Caso de Uso por módulo:
 
 ##Módulo 10
 ###Gestión de Asistencia a eventos
-[ ![Diagrama de Caso de Uso Modulo 10](http://i.imgur.com/0obrbtB.jpg) ](http://i.imgur.com/0obrbtB.jpg) 
+[ ![Diagrama de Caso de Uso Modulo 10](http://i.imgur.com/a5xcbzL.jpg) ](http://i.imgur.com/a5xcbzL.jpg) 
  
 Módulo 16
 
