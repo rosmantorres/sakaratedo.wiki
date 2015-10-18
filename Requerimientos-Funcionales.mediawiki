@@ -28,6 +28,22 @@ A continuación se describen los Requerimientos Funcionales asociados al proyect
 |(Alta, Media ó Baja)
 |}
 
+==Módulo 10==
+===Gestión de Asistencias a Eventos===
+Este modulo se encarga de gestionar la asistencia de cada atleta a los diferentes eventos creados 
+en el sistema.
+
+{|
+!ID Requerimiento
+|SKD_RF_10_1
+|-
+!Requerimiento
+|El sistema será capaz de registrar la asistencia de cada atleta por evento.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
 ==Módulo 12==
 ===Gestión de Competencias===
 Este modulo se encarga de gestionar la creación, modificación y eliminación de competencias.
