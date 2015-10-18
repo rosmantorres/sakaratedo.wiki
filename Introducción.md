@@ -1,6 +1,6 @@
 ###Propósito
 ====
-
+Esta documentación por medio del Wwiki tiene como propósito dar a conocer y documentar cada una de las funcionalidades, requerimientos y requisitos del producto informático SAKARATE. La documentación esta especialmente elaborada para los derrolladores del sistema de Software **Sakarate**, además de alguien más que presente algún interés por el mismo.
 
 ###Alcance
 ====
