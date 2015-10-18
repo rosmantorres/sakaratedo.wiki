@@ -74,9 +74,9 @@ Este módulo se encargará de la creación y diseño de planillas (Inscripción,
 # El actor Selecciona la opción "Gestión de Planillas" -> "Diseñar Planilla", selecciona en tipo de planillas "Otros".
 # El sistema muestra el formulario para crear la planilla nueva.
 # El actor introduce los siguientes datos: 
-  *Nombre del tipo de planilla.
-  *Nombre del subtipo de planilla. 
-  *Datos necesarios para el diseño (datos del Dojo, del atleta, Competencia, entre otros.)
+##Nombre del tipo de planilla.
+##Nombre del subtipo de planilla. 
+##Datos necesarios para el diseño (datos del Dojo, del atleta, Competencia, entre otros.)
 # El actor selecciona la opción "Aceptar".
 # El sistema guarda en la BD la planilla creada.
 # El sistema muestra un mensaje de éxito al actor.
@@ -177,9 +177,9 @@ Este módulo se encargará de la creación y diseño de planillas (Inscripción,
 # El sistema muestra al actor una tabla con todas las planillas creadas.
 # El actor elije la planilla y selecciona la opción "Modificar".
 # El sistema mostrará el formulario de modificación de planilla que contendrá los siguientes datos:
-   *Nombre del tipo de planilla.
-   *Nombre del subtipo de planilla.
-   *Datos necesarios para el diseño de la planilla.
+##Nombre del tipo de planilla.
+##Nombre del subtipo de planilla.
+##Datos necesarios para el diseño de la planilla.
 # El actor introduce los datos correspondientes.
 # El actor selecciona la opción "Aceptar".
 # El sistema guarda en la BD la planilla modificada.
