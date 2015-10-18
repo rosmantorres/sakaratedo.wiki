@@ -181,3 +181,62 @@ Este modulo se encarga de gestionar la creación, modificación y eliminación d
 !Prioridad del Requerimiento
 |Alta.
 |}
+
+==Módulo 16==
+===Gestión de Competencias===
+Este modulo se encarga de gestionar la creación, modificación y eliminación de competencias.
+
+{|
+!ID Requerimiento
+|SKD_RF_16_01
+|-
+!Requerimiento
+|El sistema deberá permitir agregar productos al carrito.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_16_02
+|-
+!Requerimiento
+|El sistema deberá permitir ver el carrito para consultar los productos que se han agregado.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_16_03
+|-
+!Requerimiento
+|El sistema deberá permitir eliminar Productos del carrito.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_16_04
+|-
+!Requerimiento
+|El sistema deberá permitir generar compra con los productos del carrito.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_16_05
+|-
+!Requerimiento
+|El sistema deberá permitir consultar los productos que hay para comprar.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
