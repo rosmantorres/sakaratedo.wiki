@@ -16,7 +16,7 @@ El sistema esta especialmente implementado para los profesionales que estan esta
 
 ###Restricciones
 =====
-El sistema debe funcionar en un entorno web.
+El Sistema Sakarate debe funcionar en un entorno web.
 
 ###Asunciones y Dependencias
 ===
