@@ -188,7 +188,7 @@ Este modulo se encarga de gestionar la creación, modificación y eliminación d
 
 {|
 !ID Requerimiento
-|SKD_RF_16_01
+|SKD_RF_16_1
 |-
 !Requerimiento
 |El sistema deberá permitir agregar productos al carrito.
@@ -199,7 +199,7 @@ Este modulo se encarga de gestionar la creación, modificación y eliminación d
 
 {|
 !ID Requerimiento
-|SKD_RF_16_02
+|SKD_RF_16_2
 |-
 !Requerimiento
 |El sistema deberá permitir ver el carrito para consultar los productos que se han agregado.
@@ -210,7 +210,7 @@ Este modulo se encarga de gestionar la creación, modificación y eliminación d
 
 {|
 !ID Requerimiento
-|SKD_RF_16_03
+|SKD_RF_16_3
 |-
 !Requerimiento
 |El sistema deberá permitir eliminar Productos del carrito.
@@ -221,7 +221,7 @@ Este modulo se encarga de gestionar la creación, modificación y eliminación d
 
 {|
 !ID Requerimiento
-|SKD_RF_16_04
+|SKD_RF_16_4
 |-
 !Requerimiento
 |El sistema deberá permitir generar compra con los productos del carrito.
@@ -232,7 +232,7 @@ Este modulo se encarga de gestionar la creación, modificación y eliminación d
 
 {|
 !ID Requerimiento
-|SKD_RF_16_05
+|SKD_RF_16_5
 |-
 !Requerimiento
 |El sistema deberá permitir consultar los productos que hay para comprar.
