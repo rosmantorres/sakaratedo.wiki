@@ -8,6 +8,9 @@ El producto de software SAKARATE, es un sistema independiente y no existe una re
 ###Funciones del Producto
 ====
 
+Las funcionalidades del software se listan a continuación:
+
+
 
 ### Características del Usuario
 ====
