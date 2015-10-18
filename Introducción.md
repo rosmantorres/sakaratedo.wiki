@@ -61,8 +61,6 @@ El sistema de este proyecto de software tiene como nombre **SAKARATE**, el cual 
 
 **Administrador:** El administrador es un empleado de Totem y tiene un rol de administrador del sistema
 
-**Cliente:** El cliente es una persona relacionada a una empresa 
-
 **Atleta:** es una persona que participa en el Dojo para la práctica de karate.
 
 **Entrenador:** es una persona que participa en el Dojo para dar clases de karate.
