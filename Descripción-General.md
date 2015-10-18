@@ -31,7 +31,7 @@ Las funcionalidades del software se listan a continuación:
 ### Características del Usuario
 ====
 
-El sistema esta especialmente implementado para los profesionales que estan establecidos en el área de tecnología, los cuales son los que laborarán en el desarrollo de los proyectos de software, así como tambien poseerán conocimientos básicos para el manejo de herramientas web y los componentes que establece este proyecto.
+El sistema esta especialmente implementado para los profesionales que estan establecidos en el área de tecnología, quienes laborarán en el desarrollo de los proyectos de software, así como tambien poseerán conocimientos básicos para el manejo de herramientas web y dar a conocer sobre los componentes que establece este proyecto.
 
 ###Restricciones
 =====
