@@ -74,9 +74,9 @@ Este módulo se encargará de la creación y diseño de planillas (Inscripción,
 # El actor Selecciona la opción "Gestión de Planillas" -> "Diseñar Planilla", selecciona en tipo de planillas "Otros".
 # El sistema muestra el formulario para crear la planilla nueva.
 # El actor introduce los siguientes datos: 
-   Nombre del tipo de planilla.
-   Nombre del subtipo de planilla. 
-   Datos necesarios para el diseño (datos del Dojo, del atleta, Competencia, entre otros.)
+*Nombre del tipo de planilla.
+*Nombre del subtipo de planilla. 
+*Datos necesarios para el diseño (datos del Dojo, del atleta, Competencia, entre otros.)
 # El actor selecciona la opción "Aceptar".
 # El sistema guarda en la BD la planilla creada.
 # El sistema muestra un mensaje de éxito al actor.
@@ -85,17 +85,17 @@ Este módulo se encargará de la creación y diseño de planillas (Inscripción,
 |-
 |colspan="2"|
 3-A. El actor no introduce el nombre del tipo de planilla.
-  :A1. El sistema le notificará al actor que debe introducir el nombre del tipo de planilla.
-  :A2. Volver al paso 2
-3-B  El actor no introduce el nombre del subtipo de planilla.
-  :B1. El sistema le notificará al actor que debe introducir el nombre del subtipo de planilla.
-  :B2. Volver al paso 2
-3-C  El actor no introduce los datos necesarios para el diseño de la planilla.
-  :C1. El sistema le notificará al actor que debe introducir los datos necesarios para el diseño de la planilla.
-  :C2. Volver al paso 2
-5. Error al guardar la planilla en la BD
-  :A1. Mensaje de error, CU termina.
-  :A2. volver al paso 4.   
+:A1. El sistema le notificará al actor que debe introducir el nombre del tipo de planilla.
+:A2. Volver al paso 2
+:3-B  El actor no introduce el nombre del subtipo de planilla.
+:B1. El sistema le notificará al actor que debe introducir el nombre del subtipo de planilla.
+:B2. Volver al paso 2
+:3-C  El actor no introduce los datos necesarios para el diseño de la planilla.
+:C1. El sistema le notificará al actor que debe introducir los datos necesarios para el diseño de la planilla.
+:C2. Volver al paso 2
+:5-A. Error al guardar la planilla en la BD
+:A1. Mensaje de error, CU termina.
+:A2. volver al paso 4.   
 |-
 |}
 
