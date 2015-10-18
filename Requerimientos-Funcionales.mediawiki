@@ -80,6 +80,17 @@ para cada evento creado en caso de algún inconveniente.
 |Alta.
 |}
 
+{|
+!ID Requerimiento
+|SKD_RF_10_5
+|-
+!Requerimiento
+|El sistema será capaz de mostrar una lista con los atletas .
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
 ==Módulo 12==
 ===Gestión de Competencias===
 Este modulo se encarga de gestionar la creación, modificación y eliminación de competencias.
