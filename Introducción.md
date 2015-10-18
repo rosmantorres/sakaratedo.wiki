@@ -4,25 +4,9 @@ Esta documentación por medio del Wiki tiene como propósito dar a conocer y doc
 
 ###Alcance
 ====
-El sistema de este proyecto de software tiene como nombre **SAKARATE**, el cual tiene las siguientes funcionalidades:
+El sistema de este proyecto de software tiene como nombre **SAKARATE**, el cual esta enfocado a automatizar los procesos necesarios para los Dojos, los cuales se pueden determinar por a gestion de las planillas, inventarios , matriculas, entre otras más. La gestión de compra en el sistema permitirá que sea solicitada por cada Entrenador o Atleta que este en un Dojo en específico.El producto infrmática también permitirá consultar reportes necesarios para que el usuario este al tanto de cierta información que solicite. Los procesos contables de cada Dojo también serán registrados para llevar un historico de las ganancias y pérdidas que se esten realizando y poder asi llevar un control de la empresa. La asistencia de los atletas o entrenadores a los eventos que se estén efectuando forman parte para llevar el control de la participacion de los miembros, como también se gestionará los tipos de eventos que se puedan aplicar para cada Dojo. En la participación de los atletas también es importante de llevar un histórico de las cintas que estan obteniendo con sus respectivas restricciones, a medida del tiempo.
 
-- Gestión  de roles y seguridad.
-- Gestión  de Organizaciones mundiales
-- Gestión de Dojos.
-- Gestión  de cintas por organizaciones.
-- Gestión  de usuarios, los cuales pueden ser Atletas, Representantes y contactos.
-- Consulta de los atletas.
-- Gestión de restricciones de cintas y eventos
-- Gestión de tipos de eventos.
-- Gestión de Asistencias a eventos.
-- Gestión de Resultados de competencias.
-- Gestión de la contabilidad del Dojo.
-- Gestión de Reportes del Dojo.
-- Gestión para las planillas.
-- Gestión de compra.
-- Gestión del inventario de implementos.
-
-
+ 
  **SAKARATE** se aplicará en: los Dojos a Distancia destinada para cualquier centro de karate, proporcionando una nueva alternativa  de automatizar el sistema.  
 
 
