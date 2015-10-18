@@ -195,8 +195,8 @@ Este modulo se encarga de gestionar la creación, modificación y eliminación d
 |}
 
 ==Módulo 16==
-===Gestión de Competencias===
-Este modulo se encarga de gestionar la creación, modificación y eliminación de competencias.
+===Módulo para la gestión de compra===
+Este módulo se encarga de la compra de implementos de karate, eventos, pago de matricula, articulos deportivos.
 
 {|
 !ID Requerimiento
