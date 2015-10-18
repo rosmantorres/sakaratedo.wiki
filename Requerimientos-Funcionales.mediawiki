@@ -167,7 +167,7 @@ Este modulo se encarga de gestionar los resultados obtenidos por cada atleta en 
 |SKD_RF_11_7
 |-
 !Requerimiento
-|Para la especialidad de examen de ascenso el sistema mostrara por categoría los atletas que presentaran el examen.
+|Para la especialidad de examen de ascenso el sistema mostrará por categoría los atletas que presentarán el examen.
 |-
 !Prioridad del Requerimiento
 |Alta.
