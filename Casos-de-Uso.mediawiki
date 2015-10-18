@@ -246,6 +246,53 @@ Este módulo se encarga de la compra de implementos de karate, eventos, pago de 
 |}
 
 
+{|
+!Caso de Uso
+|SKD_CU_16_02_02 Ver Carrito
+|-
+!Precondición
+|Iniciar Sesión.  
+|-
+!Condición Final de Éxito
+|El sistema le muestra los productos disponibles del sistema de inventario.   
+|-
+!Condición Final de Fallo
+|: El sistema no puede mostrar los productos que se han agregado al carrito.   
+|-
+!Actor Primario
+|*Atleta 
+*Entrenador
+*Administrador
+|-
+!Disparador 
+|El actor selecciona el botón de -> “Ver Carrito” en el panel principal.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El Actor selecciona la opción “Ver carrito” del menú.
+# El sistema despliega la pantalla de productos que hay en el carrito con la información de la cantidad de cada uno, foto y el subtotal de la compra. EL CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-A. El Actor no ha iniciado sesión. 
+:A1. Caso de Uso SKD_CU_01_01_01. 
+:A2. El caso de uso termina.
+2-B El Actor selecciona la opción “Generar Compra”.
+:B1. Caso de Uso SKD_CU_16_04_04.
+:B2. El caso de uso termina.
+2-C El Actor selecciona la opción “Eliminar”.
+:C1. Caso de Uso SKD_CU_16_03_03.
+:C2. El Caso de Uso termina.
+2-D El Actor modifica la cantidad de unidades de un producto.
+:D1. Verificar que exista esa cantidad disponible en el inventario.
+:D2. Modificar cantidad de unidades de ese producto en el carrito.
+:D3. Actualizar subtotal de la compra.
+:D4. El CU termina.  
+|-
+|}
+
 
 {|
 !Caso de Uso
