@@ -34,9 +34,6 @@ El sistema de este proyecto de software tiene como nombre **SAKARATE**, el cual 
 #### Entrega 1
 | Nombre        | Responsabilidad           | Modulo  |
 | ------------- |:-------------:| -----:|
-|Minerva Verdugo| Gestión de compra    |  16| 
-| Sandra Villamizar| Gestión de compra      |     16|
-|Teddy Sears | Gestión de compra  |  16| 
 |Maria Vargas|       |    |
 | Scheryl Palencia  |   | |
 | Alberto Da Silva |    |   |
@@ -53,6 +50,9 @@ El sistema de este proyecto de software tiene como nombre **SAKARATE**, el cual 
 | Armando Hernández|     |     |
 |Alexandra Pérez  |   |  |
 |Jose Andara |     |    |
+|Minerva Verdugo| Gestión de compra    |  16| 
+|Sandra Villamizar| Gestión de compra      |     16|
+|Teddy Sears | Gestión de compra  |  16| 
 
 
 ###Definiciones, Acrónimos y Abreviaciones
