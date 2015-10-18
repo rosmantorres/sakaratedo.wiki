@@ -151,6 +151,18 @@ Este modulo se encarga de gestionar los resultados obtenidos por cada atleta en 
 |Alta.
 |}
 
+{|
+!ID Requerimiento
+|SKD_RF_11_6
+|-
+!Requerimiento
+|El sistema será capaz de generar la tabla de resultados por especialidad en base a la categoría.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+
 ==Módulo 12==
 ===Gestión de Competencias===
 Este modulo se encarga de gestionar la creación, modificación y eliminación de competencias.
