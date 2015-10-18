@@ -44,6 +44,30 @@ en el sistema.
 |Alta.
 |}
 
+{|
+!ID Requerimiento
+|SKD_RF_10_2
+|-
+!Requerimiento
+|El sistema será capaz de mostrar si el atleta justifico su inasistencia a través de las distintas 
+planillas cargadas en el sistema.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_10_3
+|-
+!Requerimiento
+|El sistema sumara 10 puntos a cada atleta por la asistencia a los eventos en los 
+que se encuentre inscrito.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
 ==Módulo 12==
 ===Gestión de Competencias===
 Este modulo se encarga de gestionar la creación, modificación y eliminación de competencias.
