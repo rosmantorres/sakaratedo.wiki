@@ -27,8 +27,8 @@ El sistema de este proyecto de software tiene como nombre **SA-KARATEDO**, el cu
 |Alejandro Garcia |      |    |
 |Enrique Nichols|   |  |
 |Robert Galeano|    |    |
-|Jorge Gómez   |    |  |
-|Andreina Betancourt|   |    |
+|Jorge Gómez   | Gestión de Asistencia a Eventos - Gestión de Resultados de Competencias | 10 - 11 |
+|Andreina Betancourt| Gestión de Asistencia a Eventos - Gestión de Resultados de Competencias | 10 - 11 |
 |Javier Pérez |     |     |
 | Miguel Graterol |     |  |
 | Armando Hernández|     |     |
