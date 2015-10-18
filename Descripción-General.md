@@ -10,6 +10,21 @@ El producto de software SAKARATE, es un sistema independiente y no existe una re
 
 Las funcionalidades del software se listan a continuación:
 
+Gestión de roles y seguridad.
+Gestión de Organizaciones mundiales
+Gestión de Dojos.
+Gestión de cintas por organizaciones.
+Gestión de usuarios, los cuales pueden ser Atletas, Representantes y contactos.
+Consulta de los atletas.
+Gestión de restricciones de cintas y eventos
+Gestión de tipos de eventos.
+Gestión de Asistencias a eventos.
+Gestión de Resultados de competencias.
+Gestión de la contabilidad del Dojo.
+Gestión de Reportes del Dojo.
+Gestión para las planillas.
+Gestión de compra.
+Gestión del inventario de implementos.
 
 
 ### Características del Usuario
