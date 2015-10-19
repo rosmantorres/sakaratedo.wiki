@@ -20,6 +20,7 @@
    + [Especificación de Estándares][estandarrnf]
 * [Casos de uso][casosuso]
    + [Especificación de Estándares][estandarcasosuso]
+   + [MÓDULO 14][casosusomodulo14]
 * [Diagramas de Caso de Uso][diagramasuso]
    
 
@@ -52,7 +53,7 @@
 
 [casosuso]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso
 [estandarcasosuso]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#especificaci%C3%B3n-de-est%C3%A1ndares
-
+[casosusomodulo14]:https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#modulo-14
 [casosusomodulo16]: https://github.com/rosmantorres/sakaratedo/wiki/M%C3%93DULO-16:-Casos-De-Uso
 [diagramasuso]: https://github.com/rosmantorres/sakaratedo/wiki/Diagrama-de-Casos-de-Uso
  
