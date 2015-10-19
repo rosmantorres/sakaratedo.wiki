@@ -228,6 +228,177 @@ Este módulo se encargará de la gestión de planillas de inscripción, retiro, 
 |-
 |}
 
+
+{|
+!Caso de Uso
+|SKD_CU_14_05_05 Activar planilla creada o solicitada. 
+|-
+!Precondición
+|Se debe haber creado o solicitado la planilla previamente.
+|-
+!Condición Final de Éxito
+|Estado de planilla se modifica a “Activo”.
+|-
+!Condición Final de Fallo
+|Activación de planilla no exitosa.  
+|-
+!Actor Primario
+|*Administrador.
+*Atleta.
+|-
+!Disparador 
+|El actor selecciona la opción de “Consultar Planillas”.  
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor selecciona la opción de “Consultar Planillas”.
+# El sistema despliega una lista con todas las planillas cargadas en el sistema.
+# El actor  presiona el botón “Inactivar” en la planilla que desea habilitar.
+# El sistema  muestra un mensaje: “Está seguro que desea Activar la planilla”.
+# El actor presiona el botón de “Si”.
+# El sistema almacena el cambio de status.
+# El sistema muestra el cambio del status “Activar”.
+# El sistema se regresa al paso número 2: El caso de uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+5-A. El actor selecciona la opción “No”.
+:A1. El sistema regresa al paso número 2.
+:A2. Caso de uso termina.
+|-
+|}
+
+
+{|
+!Caso de Uso
+|SKD_CU_14_05_06 Inactivar planilla creada o solicitada.
+|-
+!Precondición
+|Se debe haber creado o solicitado la planilla previamente.
+|-
+!Condición Final de Éxito
+| Estado de planilla se modifica a “Inactivo”.
+|-
+!Condición Final de Fallo
+|La  planilla no se inactivo exitosa.  
+|-
+!Actor Primario
+|*Administrador.
+*Atleta.
+|-
+!Disparador 
+|El actor selecciona la opción de “Consultar Planillas”.  
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor selecciona la opción de “Consultar Planillas”.
+# El sistema despliega una lista con todas las planillas cargadas en el sistema.
+# El actor  presiona el botón “Activar” en la planilla que desea deshabilitar.
+# El sistema  muestra un mensaje: “Está seguro que desea Inactivar la planilla”.
+# El actor presiona el botón de “Si”.
+# El sistema almacena el cambio de status.
+# El sistema muestra el cambio del status “Inactiva”.
+# El sistema se regresa al paso número 2: El caso de uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+5-A. El actor selecciona la opción “No”.
+:A1. El sistema regresa al paso número 2.
+:A2. Caso de uso termina.
+|-
+|}
+
+
+{|
+!Caso de Uso
+|SKD_CU_14_05_07 Modificar Información de planilla.
+|-
+!Precondición
+|Se debe haber solicitado la planilla previamente.
+|-
+!Condición Final de Éxito
+|Se ha modificado  la planilla exitosamente.
+|-
+!Condición Final de Fallo
+|No se pudo modificar la planilla.
+|-
+!Actor Primario
+|*Atleta.
+|-
+!Disparador 
+|El actor selecciona la opción de “Consultar Planillas”.   
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor selecciona la opción “Consultar Planillas”.
+# El sistema despliega una lista con todas las planillas cargadas en el sistema.
+# El actor presiona el botón “Modificar” de la planilla que desea alterar.
+# El sistema  muestra un mensaje “Está seguro que desea modificar  la planilla”.
+# El actor presiona el botón de “Si”.
+# El sistema despliega un formulario con los campos requeridos.
+# El actor ingresa la información que desea modificar, correspondiente a cada campo desplegado.
+# El actor selecciona “Editar”
+# El sistema almacena los datos de la planilla que fueron  modificados.
+# El sistema muestra un mensaje “La planilla fue modificado exitosamente”. 
+# El sistema se regresa al paso numero 2: El caso de uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+5-A. El actor presiona el botón “No”.
+:A.1 El sistema regresa al paso número 2.
+:A.2 Caso de uso termina.
+:8-A. El actor presiona el botón “Cancelar”.          
+:A.1 El sistema regresa al paso número 2. 
+:A.2 Caso de uso termina.
+:9-A. El sistema muestra el mensaje: “Campos Vacíos”.          
+:A.1 El sistema regresa al paso número 6. 
+:A.2 Caso de uso termina.
+|-
+|}
+
+
+{|
+!Caso de Uso
+|SKD_CU_14_05_08 Imprimir planilla.
+|-
+!Precondición
+|Se debe haber creado y  solicitado la planilla previamente.
+|-
+!Condición Final de Éxito
+|Planilla impresa exitosamente.
+|-
+!Condición Final de Fallo
+|No se imprime la planilla.
+|-
+!Actor Primario
+|*Atleta.
+*Instructor
+|-
+!Disparador 
+|El actor selecciona la opción de “Consultar Planillas”.   
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor selecciona la opción “Consultar Planillas”.
+# El sistema despliega una lista con todas las planillas cargadas en el sistema.
+# El actor presiona  la opción “Imprimir” en la planilla que desea obtener.
+# El sistema imprime planilla en pantalla.
+# El sistema se regresa al paso número 2: El caso de uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+|-
+|}
+
+
 ==Modulo 16==
 ===Módulo para la gestión de compra===
 Este módulo se encarga de la compra de implementos de karate, eventos, pago de matricula, articulos deportivos.
