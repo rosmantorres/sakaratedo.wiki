@@ -10,7 +10,7 @@ A continuación se muestran los diagramas de Caso de Uso por módulo:
  
 ##Módulo 11
 ###Gestión de Resultados de Competencias
-[ ![Diagrama de Caso de Uso Modulo 11](http://i.imgur.com/2tKJksg.jpg) ](http://i.imgur.com/2tKJksg.jpg) 
+[ ![Diagrama de Caso de Uso Modulo 11](http://i.imgur.com/NH3N9Ox.jpg) ](http://i.imgur.com/NH3N9Ox.jpg) 
  
 Módulo 16
 
