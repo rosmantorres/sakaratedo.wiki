@@ -347,6 +347,50 @@ Este modulo se encargará de gestionar las planillas de inscripción, retiro, va
 |Alta.
 |}
 
+{|
+!ID Requerimiento
+|SKD_RF_14_5
+|-
+!Requerimiento
+|El sistema deberá permitir activar las planillas creadas o planillas solicitadas.                                     
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_14_6
+|-
+!Requerimiento
+|El sistema deberá permitir inactivar las planillas creadas o planillas solicitadas.                                         
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_14_7
+|-
+!Requerimiento
+|El sistema deberá permitir modificar la información  suministrada en una planilla solicitada.                                    
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_14_8
+|-
+!Requerimiento
+|El sistema deberá permitir la impresión de la planilla.                                   
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
 ==Módulo 16==
 ===Módulo para la gestión de compra===
 Este módulo se encarga de la compra de implementos de karate, eventos, pago de matricula, articulos deportivos.
