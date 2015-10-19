@@ -22,7 +22,8 @@
    + [Especificación de Estándares][estandarcasosuso]
    + [MÓDULO 14][casosusomodulo14]
 * [Diagramas de Caso de Uso][diagramasuso]
-   
+   + [Especificación de Estándares][estandarcasosuso]
+   + [MÓDULO 14][diagramasusomodulo14]
 
 [intro]: https://github.com/rosmantorres/sakaratedo/wiki/Introducci%C3%B3n
 [proposito]: https://github.com/rosmantorres/sakaratedo/wiki/Introducci%C3%B3n#prop%C3%B3sito
