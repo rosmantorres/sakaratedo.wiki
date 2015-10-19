@@ -299,6 +299,54 @@ Este modulo se encarga de gestionar la creación, modificación y eliminación d
 |Alta.
 |}
 
+==Módulo 14==
+===Módulo para la gestión de planillas===
+Este modulo se encargará de gestionar las planillas de inscripción, retiro, vacaciones o permisos, etc.
+
+{|
+!ID Requerimiento
+|SKD_RF_14_1
+|-
+!Requerimiento
+|El sistema deberá permitir el registro de una nueva planilla, almacenando la siguiente información: tipo de planilla, nombre de la planilla y los datos requeridos para su creación. 
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_14_2
+|-
+!Requerimiento
+|El sistema deberá permitir consultar las planillas creadas.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_14_3
+|-
+!Requerimiento
+|El sistema deberá permitir la modificación de una planilla creada. Se podrá modificar la siguiente información: tipo de planilla, nombre de la planilla y datos requeridos para su creación.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_14_4
+|-
+!Requerimiento
+|El sistema deberá permitir el diseño de la planilla por medio de Crystal Reports, mostrando los datos necesarios para su diseño.     
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
 ==Módulo 16==
 ===Módulo para la gestión de compra===
 Este módulo se encarga de la compra de implementos de karate, eventos, pago de matricula, articulos deportivos.
