@@ -46,160 +46,185 @@ En el sistema SA-KARATEDO se ha definido un estándar para el ID de los Casos de
 
 ==Modulo 14==
 ===Módulo para la gestión de planillas===
-Este módulo se encargará de la creación y diseño de planillas (Inscripción, permisos, vacaciones, retiros, etc.).
-
+Este módulo se encargará de la gestión de planillas de inscripción, retiro, vacaciones o permisos, etc.
 
 {|
 !Caso de Uso
-|SKD_CU_14_01_01 Crear Planilla. 
+|SKD_CU_14_01_01 Registrar Planilla. 
 |-
 !Precondición
-|Sesión iniciada.
+|Se debe haber iniciado sesión por el administrador.
 |-
 !Condición Final de Éxito
-|Planilla creada y registrada en la BD.
+|Se ha registrado la planilla exitosamente.
 |-
 !Condición Final de Fallo
-|Planilla no guardada en la BD.  
+|No se pudo registrar la planilla.  
 |-
 !Actor Primario
-|*Empleado
+|*Administrador.
 |-
 !Disparador 
-|Seleccionar la opción "Gestión de Planillas" -> "Diseñar Planilla", seleccionar en tipo de planillas "Otros". 
+|El actor presiona la opción “Registrar Planilla”.  
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-# El actor Selecciona la opción "Gestión de Planillas" -> "Diseñar Planilla", selecciona en tipo de planillas "Otros".
-# El sistema muestra el formulario para crear la planilla nueva.
-# El actor introduce los siguientes datos: 
-##Nombre del tipo de planilla.
-##Nombre del subtipo de planilla. 
-##Datos necesarios para el diseño (datos del Dojo, del atleta, Competencia, entre otros.)
-# El actor selecciona la opción "Aceptar".
-# El sistema guarda en la BD la planilla creada.
-# El sistema muestra un mensaje de éxito al actor.
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-3-A. El actor no introduce el nombre del tipo de planilla.
-:A1. El sistema le notificará al actor que debe introducir el nombre del tipo de planilla.
-:A2. Volver al paso 2
-3-B  El actor no introduce el nombre del subtipo de planilla.
-:B1. El sistema le notificará al actor que debe introducir el nombre del subtipo de planilla.
-:B2. Volver al paso 2
-3-C  El actor no introduce los datos necesarios para el diseño de la planilla.
-:C1. El sistema le notificará al actor que debe introducir los datos necesarios para el diseño de la planilla.
-:C2. Volver al paso 2
-5-A. Error al guardar la planilla en la BD
-:A1. Mensaje de error, CU termina.
-:A2. volver al paso 4.   
-|-
-|}
-
-
-{|
-!Caso de Uso
-|SKD_CU_14_02_02 Diseñar Planilla.
-|-
-!Precondición
-|Sesión iniciada   
-|-
-!Condición Final de Éxito
-|Diseño de planilla creada y registrada en un directorio del sistema.   
-|-
-!Condición Final de Fallo
-|Diseño de planilla no registrada.   
-|-
-!Actor Primario
-|*Empleado
-|-
-!Disparador 
-|Seleccionar la opción "Gestión de Planillas" -> "Diseñar Planilla".
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-# El actor selecciona la opción "Gestión de Planillas" -> "Diseñar Planilla".
-# El sistema muestra al actor el formulario para el diseño de planilla.
+# El actor presiona la opción “Registrar Planilla”.
+# El sistema despliega la interfaz de registro de planilla.
 # El actor selecciona el tipo de planilla.
-# El actor selecciona el subtipo de planilla.
-# El actor selecciona la opción "Aceptar".
-# El sistema abre crystal report, mostrando del lado derecho los datos necesario para que el actor diseñe la planilla.
-# El actor diseña la planilla y le selecciona la opción "Guardar".
-# El sistema guarda la planilla en un directorio.
-# El sistema muestra un mensaje de éxito al actor.
+# El actor introduce el nombre de la planilla.
+# El actor selecciona los datos necesarios para la creación de la planilla.
+# El actor selecciona la opción "Registrar".
+# El sistema almacena la información de la planilla.
+# El sistema muestra el mensaje: “Su planilla se registró exitosamente”.
+# El sistema despliega la interfaz “Consultar Planillas”: El Caso de Uso termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-3-A. El actor no selecciona el tipo de planilla.
-:A1. El sistema le notifica al actor que debe seleccionar un tipo de planilla.
-:A2. Volver al paso 2.
-4-A. El actor no selecciona el subtipo de planilla.
-:A1. El sistema le notifica al actor que debe seleccionar un subtipo de planilla.
-:A2. Volver al paso 2.
-6-A El sistema no abre crystal report.
-:A1. El sistema notifica al actor que hubo un error al abrir crystal report.
-:A2. Volver al paso 5.
-8-A. El sistema no guarda la planilla en un directorio.
-:A1. Mensaje de error, Cu termina.
-:A2. Volver al paso 7.  
+3-A. El actor selecciona la opción “otros”.
+:A1. El sistema despliega el campo “nombre tipo de planilla”.
+:A2. El actor introduce el nombre del tipo de planilla.
+:A3. El sistema regresa al paso número 4.
+:A4. Caso de uso termina.
+6-A. El actor presiona el botón “Cancelar”.          
+:A1. El sistema despliega la interfaz “Consultar Planillas”. 
+:A2. Caso de uso termina.
+7-A. El sistema muestra el mensaje: “No seleccionó tipo de planilla”.
+:A1. El sistema regresa al paso número 2. 
+:A2. Caso de uso termina.
+7-B. El sistema muestra el mensaje: “No completo el campo nombre de planilla”.
+:B1. El sistema regresa al paso número 2. 
+:B2. Caso de uso termina.
+7-C. El sistema muestra el mensaje: “No completó el campo nombre tipo planilla”.
+:C1. El sistema regresa al paso número 2. 
+:C2. Caso de uso termina.
 |-
 |}
 
 
 {|
 !Caso de Uso
-|SKD_CU_14_03_03 Modificar Planilla.
+|SKD_CU_14_02_02: Consultar planillas creadas.
 |-
 !Precondición
-|Sesión iniciada.   
+|Se debe haber registrado la planilla   
 |-
 !Condición Final de Éxito
-|Planilla modificada y guardada en la BD.
+|Se realiza la consulta de la información de la planilla exitosamente.   
 |-
 !Condición Final de Fallo
-|Planilla sin modificar en la BD.   
+|No se pudo realizar la consulta de la información de la  planilla.   
 |-
 !Actor Primario
-|*Empleado
+|*Administrador.
 |-
 !Disparador 
-|Seleccionar la opción "Gestión de Planillas" -> "Consultar Planillas".
+|El actor selecciona la opción de “Consultar Planillas”. 
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-# El actor selecciona la opción "Gestión de Planillas" -> "Consultar Planillas".
-# El sistema muestra al actor una tabla con todas las planillas creadas.
-# El actor elije la planilla y selecciona la opción "Modificar".
-# El sistema mostrará el formulario de modificación de planilla que contendrá los siguientes datos:
-##Nombre del tipo de planilla.
-##Nombre del subtipo de planilla.
-##Datos necesarios para el diseño de la planilla.
-# El actor introduce los datos correspondientes.
-# El actor selecciona la opción "Aceptar".
-# El sistema guarda en la BD la planilla modificada.
-# El sistema muestra un mensaje de éxito al actor.
+# El actor selecciona la opción de “Consultar Planillas”.
+# El sistema despliega una lista con todas las planillas creadas, mostrando el nombre de la planilla, el tipo de planilla y los datos necesarios.
+# El caso de uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|  
+|-
+|}
+
+
+{|
+!Caso de Uso
+|SKD_CU_14_03_03: Modificar planilla creada.
+|-
+!Precondición
+|Se debe haber registrado la planilla previamente.   
+|-
+!Condición Final de Éxito
+|Se ha modificado  la planilla exitosamente.
+|-
+!Condición Final de Fallo
+|No se pudo modificar la planilla.   
+|-
+!Actor Primario
+|*Administrador.
+|-
+!Disparador 
+|El actor selecciona la opción de “Consultar Planillas”. 
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor selecciona la opción “Consultar Planillas”.
+# El sistema despliega una lista con todas las planillas cargadas en el sistema.
+# El actor presiona el botón “Modificar” de la plantilla que desea alterar.
+# El sistema  muestra un mensaje “Está seguro que desea modificar  la información de la planilla”.
+# El actor presiona el botón de “Si”.
+# El sistema despliega un formulario con los campos requeridos.
+# El actor ingresa la información correspondiente a cada campo desplegado.
+# El actor selecciona “Editar”
+# El sistema almacena los datos modificados.
+# El sistema muestra un mensaje “La planilla fue modificado exitosamente”. 
+# El sistema se regresa al paso numero 2: El caso de uso termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-5-A. El actor no introduce el nombre del tipo de planilla.
-:A1. El sistema le notificará al actor que debe introducir el nombre del tipo de planilla.
-:A2. Volver al paso 4
-5-B  El actor no introduce el nombre del subtipo de planilla.
-:B1. El sistema le notificará al actor que debe introducir el nombre del subtipo de planilla.
-:B2. Volver al paso 4
-5-C  El actor no introduce los datos necesarios para el diseños de la planilla.
-:C1. El sistema le notificará al actor que debe introducir los datos necesarios para el diseños de la planilla.
-:C2. Volver al paso 4
-7. Error al guardar la planilla modificada en la BD
-:A1. Mensaje de error, CU termina.
-:A2. volver al paso 6. 
+5-A. El actor presiona el botón “No”.
+:A1. El sistema regresa al paso número 2.
+:A2. Caso de uso termina.
+8-A. El actor presiona el botón “No”.          
+:A1. El sistema regresa al paso número 2. 
+:A2. Caso de uso termina.
+9-.A. El sistema muestra el mensaje: “Campos vacíos”.          
+:A1. El sistema regresa al paso número 6. 
+:A2. Caso de uso termina.
+|-
+|}
+
+
+{|
+!Caso de Uso
+|SKD_CU_14_04_04: Diseñar Planilla.
+|-
+!Precondición
+|Se debe haber registrado la planilla previamente.   
+|-
+!Condición Final de Éxito
+|Se ha diseñado la planilla exitosamente.   
+|-
+!Condición Final de Fallo
+|No se pudo diseñar la planilla.   
+|-
+!Actor Primario
+|*Administrador.
+|-
+!Disparador 
+|El actor selecciona la opción de “Consultar Planillas”. 
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor selecciona la opción “Consultar Planillas”.
+# El sistema despliega una lista con todas las planillas cargadas en el sistema.
+# El actor presiona el botón “Diseñar” de la planilla que desea crear.
+# El sistema abrirá la herramienta Crystal Reports, mostrando del lado derecho los datos necesarios para que el actor diseñe la planilla.
+# El actor diseña la planilla y presiona la opción “Guardar”.
+# El sistema almacena el formato de la planilla diseñada.
+# El sistema muestra un mensaje “El diseño de la planilla fue guardado exitosamente”. 
+# El sistema se regresa al paso numero 2: El caso de uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|  
+5-A. El actor presiona el botón “Cerrar”.
+:A1. El sistema no almacena la planilla diseñada.
+:A2. El sistema regresa al paso número 2.
+:A3. Caso de uso termina.
 |-
 |}
 
