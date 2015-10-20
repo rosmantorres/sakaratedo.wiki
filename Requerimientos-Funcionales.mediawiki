@@ -28,6 +28,21 @@ A continuación se describen los Requerimientos Funcionales asociados al proyect
 |(Alta, Media ó Baja)
 |}
 
+==Módulo 3==
+===Gestión de Organizaciones Mundiales===
+Este modulo se encarga de gestionar las Organizaciones Mundiales.
+
+{|
+!ID Requerimiento
+|SKD_RF_3_1
+|-
+!Requerimiento
+|El Sistema proporcionara un menú inicial donde se encuentre el nombre de las organizaciones divididas según los estados del país.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
 ==Módulo 10==
 ===Gestión de Asistencias a Eventos===
 Este modulo se encarga de gestionar la asistencia de cada atleta a los diferentes eventos creados 
