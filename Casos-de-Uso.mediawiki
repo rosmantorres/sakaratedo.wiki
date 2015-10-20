@@ -157,7 +157,7 @@ Este módulo se encargara de gestionar la creación, modificación y eliminació
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El actor selecciona la opción “Eventos” → “Eventos y Competencias” → "Gestión de → "Listar Competencia" → "Eliminar Competencia"..
+#El actor selecciona la opción “Eventos” → “Eventos y Competencias” → "Gestión de → "Listar Competencia" → "Eliminar Competencia".
 #El sistema muestra la ventana de confirmación de eliminación.
 #El actor presiona el botón "Eliminar".
 #Se elimina la competencia de base de datos. Se muestra un mensaje de operación exitosa. El actor es redireccionado a la pantalla lista de competencias. El CU termina. 
