@@ -15,11 +15,11 @@ A continuación se describen los Requerimientos No Funcionales asociados al proy
 
 {|
 !ID Requerimiento
-|SKD_RNF_1
+|SKD_RNF_(Número de requerimiento)
 |-
 !Requerimiento
-|El sistema deberá procesar las consultas a la base de datos en un tiempo no mayor a dos segundos.
+| El sistema deberá (Información del requerimiento).
 |-
 !Prioridad del Requerimiento
-|Alta
+|Alta, media o baja.
 |}
