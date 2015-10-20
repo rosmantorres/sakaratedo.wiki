@@ -132,45 +132,7 @@ Este módulo se encargara de gestionar la creación, modificación y eliminació
 |-
 |}
 
-{|
-!Caso de Uso
-|SKD_CU_12_3_3 Eliminar Competencia 
-|-
-!Precondición
-|*Iniciar Sesión.
-*Registrar Organización.
-*Registrar Evento
-*Crear Competencia.
-|-
-!Condición Final de Éxito
-|Eliminación de la competencia exitosamente, eliminado de base de datos. 
-|-
-!Condición Final de Fallo
-|Competencia no eliminada.
-|-
-!Actor Primario
-|*(Actor(es)).
-|-
-!Disparador 
-|Seleccionar la opción “Eventos” → “Eventos y Competencias” → "Gestión de Competencias" → "Listar Competencia" → "Eliminar Competencia".
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#El actor selecciona la opción “Eventos” → “Eventos y Competencias” → "Gestión de → "Listar Competencia" → "Eliminar Competencia".
-#El sistema muestra la ventana de confirmación de eliminación.
-#El actor presiona el botón "Eliminar".
-#Se elimina la competencia de base de datos. Se muestra un mensaje de operación exitosa. El actor es redireccionado a la pantalla lista de competencias. El CU termina. 
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-1-A. La competencia posee un estado de “En Desarrollo” o “Finalizada”.
-:A1. El sistema muestra un mensaje de alerta "No se ha podido eliminar la competencia". El CU Termina.
-2-A. El actor ha presionado el botón de "Cancelar".
-:A1. El actor es redireccionado a la pantalla de lista de competencias. El CU termina.
-|-
-|}
+
 
 
 ==Modulo 14==
