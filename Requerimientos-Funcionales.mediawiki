@@ -3,7 +3,7 @@ __NOTOC__
 
 En el sistema SA-KARATEDO se ha definido un estándar para el ID de los Requerimientos Funcionales, el cual se explica a continuación:
 
-'''Requerimientos Funcionales: '''
+'''Requerimientos FuncionalesPRUEBA: '''
 
 (Siglas del Proyecto)_RF_(Número de Módulo)_(Número de Requerimiento)
 
