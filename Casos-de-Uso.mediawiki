@@ -798,7 +798,9 @@ Este módulo se encarga de la compra de implementos de karate, eventos, pago de 
 :D1. Verificar que exista esa cantidad disponible en el inventario.
 :D2. Modificar cantidad de unidades de ese producto en el carrito.
 :D3. Actualizar subtotal de la compra.
-:D4. El CU termina.  
+:D4. El CU termina. 
+2-F El Actor selecciona la opción de "Detallar producto"
+:F1. Caso de Uso SKD_CU_16_06_06. 
 |-
 |}
 
@@ -919,7 +921,43 @@ Este módulo se encarga de la compra de implementos de karate, eventos, pago de 
 |-
 |colspan="2"|
 2-A. El actor presiona el botón de Agregar al carrito.
-:A1. Invocar al caso de uso SKD_CU_16_01_01. 
+:A1. Invocar al caso de uso SKD_CU_16_01_01.
+2-B El actor presiona el botón de "Detallar Producto"
+:B1. Invocar al caso de uso SKD_CU_16_06_06. 
+|-
+|}
+
+
+{|
+!Caso de Uso
+|SKD_CU_16_06_06 Detallar produco
+|-
+!Precondición
+|El producto debe estar en la consulta de productos a comprar.   
+|-
+!Condición Final de Éxito
+|El producto logra ser detallado.   
+|-
+!Condición Final de Fallo
+|El producto no logra ser es detallado.    
+|-
+!Actor Primario
+|*Atleta 
+*Entrenador
+*Administrador
+|-
+!Disparador 
+|El usuario presiona el botón ->”Detallar Producto”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor selecciona la opción de “Detallar Producto” al lado del producto en específico.
+# El sistema le muestra el detalle del producto con la foto, cantidad disponible y especificaciones particulares del mismo. El caso de uso termina. 
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
 |-
 |}
  
