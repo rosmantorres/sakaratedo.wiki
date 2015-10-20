@@ -273,7 +273,7 @@ Este módulo se encargará de la gestión de planillas de inscripción, retiro, 
 
 {|
 !Caso de Uso
-|SKD_CU_14_05_06 Inactivar planilla creada o solicitada.
+|SKD_CU_14_06_06 Inactivar planilla creada o solicitada.
 |-
 !Precondición
 |Se debe haber creado o solicitado la planilla previamente.
@@ -315,7 +315,7 @@ Este módulo se encargará de la gestión de planillas de inscripción, retiro, 
 
 {|
 !Caso de Uso
-|SKD_CU_14_05_07 Modificar Información de planilla.
+|SKD_CU_14_07_07 Modificar Información de planilla.
 |-
 !Precondición
 |Se debe haber solicitado la planilla previamente.
@@ -365,7 +365,7 @@ Este módulo se encargará de la gestión de planillas de inscripción, retiro, 
 
 {|
 !Caso de Uso
-|SKD_CU_14_05_08 Imprimir planilla.
+|SKD_CU_14_08_08 Imprimir planilla.
 |-
 !Precondición
 |Se debe haber creado y  solicitado la planilla previamente.
@@ -391,6 +391,188 @@ Este módulo se encargará de la gestión de planillas de inscripción, retiro, 
 # El actor presiona  la opción “Imprimir” en la planilla que desea obtener.
 # El sistema imprime planilla en pantalla.
 # El sistema se regresa al paso número 2: El caso de uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+|-
+|}
+
+
+{|
+!Caso de Uso
+|SKD_CU_14_09_09 Consultar planillas solicitadas.
+|-
+!Precondición
+|Se debe haber solicitado la planilla.
+|-
+!Condición Final de Éxito
+|Se realiza la consulta de la información de la planilla exitosamente.
+|-
+!Condición Final de Fallo
+|No se pudo realizar la consulta de la información de la planilla.
+|-
+!Actor Primario
+|*Atleta.
+|-
+!Disparador 
+|El actor selecciona la opción de “Consultar Planillas”.   
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor selecciona la opción de “Consultar Planillas”.
+# El sistema despliega una lista con todas las planillas creadas, mostrando el nombre de la planilla, el tipo de planilla y fecha de creación.
+# El caso de uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+|-
+|}
+
+
+{|
+!Caso de Uso
+|SKD_CU_14_10_10 Solicitar planilla..
+|-
+!Precondición
+|Se debe haber creado la planilla previamente.
+|-
+!Condición Final de Éxito
+|Se ha solicitado la planilla exitosamente.
+|-
+!Condición Final de Fallo
+|No se pudo solicitar la planilla.
+|-
+!Actor Primario
+|*Atleta.
+|-
+!Disparador 
+|El actor selecciona la opción de “Solicitar la Planilla”.    
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor selecciona la opción de “Solicitar Planilla”.
+# El sistema despliega la interfaz Solicitar Planilla.
+# El sistema muestra las opciones de tipos de planillas existentes.
+# El actor selecciona el tipo de planilla.
+# El sistema despliega un listado de planillas, según el tipo que se seleccionó. 
+# El actor presiona el botón “Solicitar” en la planilla que desea adquirir.
+# El sistema despliega la pantalla Solicitud de Planilla.
+# El actor llenará los datos requeridos.
+# El actor presiona el botón  “Aceptar”.
+# El sistema llenara los datos automáticamente.
+# El sistema almacena la información correspondiente.
+# El sistema muestra un mensaje “La Solicitud de la planilla fue exitosa”. 
+# El sistema se regresa a la interfaz “Consultar Planillas”: El caso de uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+8-A. El sistema muestra el mensaje “Campos Vacios”.          
+:A.1 El sistema regresa al paso número 2. 
+:A.2 Caso de uso termina.
+10-A. El actor presiona el botón “Cancelar”.
+:A.1 El sistema regresa al paso número 2. 
+:C.2 Caso de uso termina.
+|-
+|}
+
+
+{|
+!Caso de Uso
+|SKD_CU_14_11_11 Consultar planilla de inscripción.
+|-
+!Precondición
+|Se debe haber iniciado sesión.
+|-
+!Condición Final de Éxito
+|Se realiza la consulta de la información de la planilla exitosamente.
+|-
+!Condición Final de Fallo
+|No se pudo realizar la consulta de la información de la planilla.
+|-
+!Actor Primario
+|*Atleta.
+|-
+!Disparador 
+|El actor selecciona la opción de “Consultar Inscripción”.   
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor selecciona la opción de “Consultar Inscripción”.
+# El sistema despliega la planilla de inscripción, con los datos llenos automáticamente.
+# El caso de uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+|-
+|}
+
+
+{|
+!Caso de Uso
+|SKD_CU_14_12_12 Consultar carnet.
+|-
+!Precondición
+|Se debe haber iniciado sesión.
+|-
+!Condición Final de Éxito
+|Se realiza la consulta de la información del carnet exitosamente.
+|-
+!Condición Final de Fallo
+|No se pudo realizar la consulta de la información del carnet.
+|-
+!Actor Primario
+|*Atleta.
+|-
+!Disparador 
+|El actor selecciona la opción de “Consultar Carnet”.   
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor selecciona la opción de “Consultar Inscripción”.
+# El sistema despliega el carnet, con los datos automáticamente.
+# El caso de uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+|-
+|}
+
+
+
+{|
+!Caso de Uso
+|SKD_CU_14_13_13 Consultar planillas solicitadas de un Dojo.
+|-
+!Precondición
+|Se debe haber iniciado sesión.
+|-
+!Condición Final de Éxito
+|Se realiza la consulta de la información de las planillas exitosamente.
+|-
+!Condición Final de Fallo
+|No se pudo realizar la consulta de la información de las planillas.
+|-
+!Actor Primario
+|*Instructor.
+|-
+!Disparador 
+|El actor selecciona la opción de “Consultar Planillas”.  
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor selecciona la opción de “Consultar Planillas”.
+# El sistema despliega una lista con todas las planillas solicitadas en un Dojo, mostrando la matrícula, nombre de la planilla, el tipo de planilla y fecha de creación.
+# El caso de uso termina.
 |-
 !colspan="2"|Extensiones
 |-
