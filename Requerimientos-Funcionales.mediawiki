@@ -519,3 +519,14 @@ Este módulo se encarga de la compra de implementos de karate, eventos, pago de 
 !Prioridad del Requerimiento
 |Alta.
 |}
+
+{|
+!ID Requerimiento
+|SKD_RF_16_6
+|-
+!Requerimiento
+|El sistema deberá permitir detallar la información de un producto a ser consultado tanto en el carrito como en la lista de consulta de productos.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
