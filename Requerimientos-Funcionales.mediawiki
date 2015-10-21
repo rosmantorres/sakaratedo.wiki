@@ -548,7 +548,7 @@ Este módulo se encarga de la gestión de los implementos deportivos en el inven
 |SKD_RF_15_08
 |-
 !Requerimiento
-|Los usuarios pueden consultar la información de los implementos que se encuentran en el inventario.                                                                
+|Los atletas pueden consultar la información de los implementos que se encuentran en el inventario.                                                                
 |-
 !Prioridad del Requerimiento
 |Alta.
