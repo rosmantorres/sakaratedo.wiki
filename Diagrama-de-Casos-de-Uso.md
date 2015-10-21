@@ -4,14 +4,6 @@ A continuación se muestran los diagramas de Caso de Uso por módulo:
 ###(Caso de Uso)
 [ ![Diagrama de Caso de Uso Modulo (Número de Módulo)](http://i.imgur.com/(Imagen Exportada de imgur.com) =300x) ](http://imgur.com/(Imagen Exportada de imgur.com)) 
 
-##Módulo 10
-###Gestión de Asistencias a eventos
-[ ![Diagrama de Caso de Uso Modulo 10](http://i.imgur.com/Qg8hrnl.jpg) ](http://i.imgur.com/Qg8hrnl.jpg) 
- 
-##Módulo 11
-###Gestión de Resultados de Competencias
-[ ![Diagrama de Caso de Uso Modulo 11](http://i.imgur.com/jbOXxuj.jpg) ](http://i.imgur.com/jbOXxuj.jpg) 
-
 ##Módulo 14
 ###Gestión de Planillas.
 [ ![Diagrama de Caso de Uso Modulo 14](http://imgur.com/mEf39mP.jpg =300x) ](http://imgur.com/mEf39mP.jpg)
