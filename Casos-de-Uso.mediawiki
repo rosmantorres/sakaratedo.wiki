@@ -771,7 +771,6 @@ Este módulo se encarga de la compra de implementos de karate, eventos, pago de 
 !Actor Primario
 |*Atleta 
 *Entrenador
-*Administrador
 |-
 !Disparador 
 |El actor selecciona el botón de -> “Ver Carrito” en el panel principal.
