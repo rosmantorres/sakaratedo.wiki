@@ -734,7 +734,6 @@ Este módulo se encarga de la compra de implementos de karate, eventos, pago de 
 !Actor Primario
 |*Atleta 
 *Entrenador
-*Administrador
 |-
 !Disparador 
 |El actor selecciona el botón de -> “Agregar al Carrito” en la lista de productos de compra.
@@ -772,7 +771,6 @@ Este módulo se encarga de la compra de implementos de karate, eventos, pago de 
 !Actor Primario
 |*Atleta 
 *Entrenador
-*Administrador
 |-
 !Disparador 
 |El actor selecciona el botón de -> “Ver Carrito” en el panel principal.
@@ -822,7 +820,6 @@ Este módulo se encarga de la compra de implementos de karate, eventos, pago de 
 !Actor Primario
 |*Atleta 
 *Entrenador
-*Administrador
 |-
 !Disparador 
 |El actor selecciona -> “Ver Carrito” -> “Eliminar” en la lista de productos en el carrito de compra.
@@ -846,7 +843,7 @@ Este módulo se encarga de la compra de implementos de karate, eventos, pago de 
 
 {|
 !Caso de Uso
-|SKD_CU_16_04_04 Generar Compra 
+|SKD_CU_16_04_04 Registrar Pago 
 |-
 !Precondición
 |Se debe tener al menos un producto asociado al carrito.   
@@ -860,7 +857,6 @@ Este módulo se encarga de la compra de implementos de karate, eventos, pago de 
 !Actor Primario
 |*Atleta 
 *Entrenador
-*Administrador
 |-
 !Disparador 
 |El actor selecciona el botón de “Procesar Compra”.
@@ -909,7 +905,6 @@ Este módulo se encarga de la compra de implementos de karate, eventos, pago de 
 !Actor Primario
 |*Atleta 
 *Entrenador
-*Administrador
 |-
 !Disparador 
 |El actor selecciona el botón de -> “Consultar Productos” para comprar.
@@ -947,7 +942,6 @@ Este módulo se encarga de la compra de implementos de karate, eventos, pago de 
 !Actor Primario
 |*Atleta 
 *Entrenador
-*Administrador
 |-
 !Disparador 
 |El usuario presiona el botón ->”Detallar Producto”.
