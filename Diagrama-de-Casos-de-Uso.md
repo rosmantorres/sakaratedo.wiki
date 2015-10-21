@@ -15,4 +15,4 @@ A continuación se muestran los diagramas de Caso de Uso por módulo:
 ##Módulo 16
 ###Gestión de Compra.
 
-[ ![Diagrama de Caso de Uso Modulo 2](http://i.imgur.com/kkm8nFD.jpg) ](http://i.imgur.com/kkm8nFD.jpg)
+[ ![Diagrama de Caso de Uso Modulo 2](]http://i.imgur.com/mWpk8zL.png) ](http://i.imgur.com/mWpk8zL.png)
