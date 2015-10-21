@@ -12,6 +12,7 @@ A continuación se muestran los diagramas de Caso de Uso por módulo:
 ###Gestión de Planillas.
 [ ![Diagrama de Caso de Uso Modulo 14](http://imgur.com/mEf39mP.jpg =300x) ](http://imgur.com/mEf39mP.jpg)
  
-Módulo 16
+##Módulo 16
+###Gestión de Compra.
 
 [ ![Diagrama de Caso de Uso Modulo 2](http://i.imgur.com/kkm8nFD.jpg) ](http://i.imgur.com/kkm8nFD.jpg)
