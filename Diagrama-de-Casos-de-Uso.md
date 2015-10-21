@@ -15,7 +15,7 @@ A continuación se muestran los diagramas de Caso de Uso por módulo:
 
 ##Módulo 15
 ###Gestión de inventario
-[ ![Diagrama de Caso de Uso Modulo 15](http://imgur.com/cK41zV8.jpg)]
+ ![Diagrama de Caso de Uso Modulo 15](http://imgur.com/cK41zV8.jpg)
 
  
 ##Módulo 16
