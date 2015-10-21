@@ -462,6 +462,98 @@ Este modulo se encargará de gestionar las planillas de inscripción, retiro, va
 |}
 
 
+==Módulo 15==
+===Módulo para la gestión de inventario===
+Este módulo se encarga de la gestión de los implementos deportivos en el inventario. 
+
+{|
+!ID Requerimiento
+|SKD_RF_15_01
+|-
+!Requerimiento
+|El sistema deberá permitir agregar implementos deportivos.                                                                        
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_15_02
+|-
+!Requerimiento
+|El sistema deberá permitir modificar implementos deportivos.                                                                        
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_15_03
+|-
+!Requerimiento
+|El sistema deberá permitir eliminar implementos deportivos.                                                                       
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_15_04
+|-
+!Requerimiento
+|El sistema podrá buscar los implementos por descripción.                                                                      
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_15_05
+|-
+!Requerimiento
+|El sistema deberá mostrar la cantidad de los implementos deportivos que posee según la ubicación(DOJO).                                                                     
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_15_06
+|-
+!Requerimiento
+|El sistema deberá alertar al momento de que un implemento esté por terminarse, para notificarle al entrenador/administrador encargado.                                                                 
+|-
+!Prioridad del Requerimiento
+|Media.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_15_07
+|-
+!Requerimiento
+|El sistema deberá tener diferentes tipos de implementos dentro del inventario.                                                                
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_15_08
+|-
+!Requerimiento
+|Los usuarios pueden consultar la información de los implementos que se encuentran en el inventario.                                                                
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
 ==Módulo 16==
 ===Módulo para la gestión de compra===
 Este módulo se encarga de la compra de implementos de karate, eventos, pago de matricula, articulos deportivos.
