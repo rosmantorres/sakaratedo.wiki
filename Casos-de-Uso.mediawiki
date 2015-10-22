@@ -472,7 +472,7 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |No se muestra el dojo ni su organización.
 |-
 !Actor Primario
-|Atleta.
+|*Atleta.
 |-
 !Disparador 
 | El actor selecciona la opción de “Consultar Mi Dojo”.
@@ -492,7 +492,7 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |}
 {|
 !Caso de Uso
-|SKD_CU_7_2_2 Consultar el historial de asistencias a competencias del atleta.
+|SKD_CU_7_2_2 Consultar el historial de asistencia a competencias del atleta.
 |-
 !Precondición
 |*Conexión de red
@@ -505,7 +505,7 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |No se muestra el historial de las asistencias a las competencias.
 |-
 !Actor Primario
-|Atleta.
+|*Atleta.
 |-
 !Disparador 
 | El actor selecciona la opción de “Consultar Competencias” → “Competencias Asistidas”.
@@ -515,7 +515,7 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |colspan="2"|
 #El actor selecciona la opción de “Consultar Competencias” → “Competencias Asistidas”.
 #El sistema despliega una lista con todas las competencias asistidas del atleta cargadas.
-#El actor presiona el evento que desea consultar(o detallar) y presiona el botón “Ver”.
+#El actor presiona el evento que desea consultar y presiona el botón “Ver”.
 #El sistema muestra los datos de la competencia, como fecha, locación, contrincante y lugar que ocupo el atleta en la misma. El CU termina.
 |-
 !colspan="2"|Extensiones
@@ -540,7 +540,7 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |No se muestra el historial de las cintas del atleta.
 |-
 !Actor Primario
-|Atleta.
+|*Atleta.
 |-
 !Disparador 
 | El actor selecciona la opción de “Consultar Mis Cintas”.
@@ -550,7 +550,7 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |colspan="2"|
 #El actor selecciona la opción de “Consultar Mis Cintas”.
 #El sistema despliega una lista con todas las cintas del atleta cargadas.
-#El actor presiona el evento que desea consultar(o detallar) y presiona el botón “Ver”.
+#El actor presiona el evento que desea consultar y presiona el botón “Ver”.
 #El sistema muestra los datos de las cintas, como el color de la cinta y la fecha en que paso a esa cinta. El CU termina.
 |-
 !colspan="2"|Extensiones
@@ -562,7 +562,7 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |}
 {|
 !Caso de Uso
-|SKD_CU_7_3_3 Consultar el historial de los pagos de mensualidad del atleta.
+|SKD_CU_7_4_4 Consultar el historial de los pagos de matrícula del atleta.
 |-
 !Precondición
 |*Conexión de red
@@ -575,7 +575,7 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |No se muestra el historial de los pagos mensuales del atleta.
 |-
 !Actor Primario
-|Atleta.
+|*Atleta.
 |-
 !Disparador 
 | El actor selecciona la opción de “Consultar Mis Pagos” → “Pagos de Mensualidad”.
@@ -585,7 +585,7 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |colspan="2"|
 #El actor selecciona la opción de “Consultar Mis Pagos” → “Pagos de Mensualidad”.
 #El sistema despliega una lista con todos los pagos mensuales cargados del atleta.
-#El actor presiona el evento que desea consultar(o detallar) y presiona el botón “Ver”.
+#El actor presiona el evento que desea consultar y presiona el botón “Ver”.
 #El sistema muestra los datos de los pagos mensuales, como el monto y la fecha de realización del pago. El CU termina.
 |-
 !colspan="2"|Extensiones
@@ -597,7 +597,7 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |}
 {|
 !Caso de Uso
-|SKD_CU_7_3_3 Consultar el historial de los pagos del atleta para competencias.
+|SKD_CU_7_5_5 Consultar el historial de pagos para competencias del atleta.
 |-
 !Precondición
 |*Conexión de red
@@ -610,7 +610,7 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |No se muestra el historial de pagos de competencias  del atleta.
 |-
 !Actor Primario
-|Atleta.
+|*Atleta.
 |-
 !Disparador 
 | El actor selecciona la opción de “Consultar Mis Pagos” → “Pagos de Competencias”.
@@ -620,8 +620,8 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |colspan="2"|
 #El actor selecciona la opción de “Consultar Mis Pagos”  → “Pagos de Competencias”.
 #El sistema despliega una lista con todos los pagos  a competencias cargados del atleta.
-#El actor presiona el evento que desea consultar(o detallar) y presiona el botón “Ver”.
-#El sistema muestra los datos de los pagos a competencias, como fecha y monto del pago realizado.El CU termina.
+#El actor presiona el evento que desea consultar y presiona el botón “Ver”.
+#El sistema muestra los datos de los pagos a competencias, como fecha y monto del pago realizado.. El CU termina.
 |-
 !colspan="2"|Extensiones
 |-
@@ -632,7 +632,7 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |}
 {|
 !Caso de Uso
-|SKD_CU_7_1_1 Consultar el horario de práctica del atleta
+|SKD_CU_7_6_6 Consultar el horario de práctica del atleta
 |-
 !Precondición
 |*Conexión de red
@@ -645,7 +645,7 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |No se muestra el horario de práctica del atleta.
 |-
 !Actor Primario
-|Atleta.
+|*Atleta.
 |-
 !Disparador 
 | El actor selecciona la opción de “Consultar Mi Horario”.
@@ -654,7 +654,7 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |-
 |colspan="2"|
 #El actor selecciona la opción de “Consultar Mi Horario”.
-#El actor presiona el evento que desea consultar(o detallar) y presiona el botón “Ver”.
+#El actor presiona el evento que desea consultar y presiona el botón “Ver”.
 #El sistema despliega los datos de los horarios de práctica, como el profesor que imparte la práctica, la hora y el salón. El CU termina.
 |-
 !colspan="2"|Extensiones
@@ -666,7 +666,7 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |}
 {|
 !Caso de Uso
-|SKD_CU_7_7_7 Consultar el historial de competencias inscritas del atleta.
+|SKD_CU_7_7_7 Consultar el historial de las competencias inscritas del atleta.
 |-
 !Precondición
 |*Conexión de red
@@ -679,7 +679,7 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |No se muestra el historial de las competencias inscritas del atleta.
 |-
 !Actor Primario
-|Atleta.
+|*Atleta.
 |-
 !Disparador 
 | El actor selecciona la opción de “Consultar Competencias” → “Competencias Inscritas”.
@@ -689,7 +689,7 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |colspan="2"|
 #El actor selecciona la opción de “Consultar Competencias” → “Competencias Inscritas”.
 #El sistema despliega una lista con todas las competencias inscritas del atleta cargadas.
-#El actor presiona el evento que desea consultar(o detallar) y presiona el botón “Ver”.
+#El actor presiona el evento que desea consultar y presiona el botón “Ver”.
 #El sistema muestra los datos de la competencia, como fecha, locación y contrincante. El CU termina.
 |-
 !colspan="2"|Extensiones
