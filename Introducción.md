@@ -27,10 +27,10 @@ El sistema de este proyecto de software tiene como nombre **SA-KARATEDO**, el cu
 |Alejandro Garcia |      |    |
 |Enrique Nichols|   |  |
 |Robert Galeano|    |    |
+|German Pérez |   Gestión de Tipos de eventos y Horarios  |  9   |
+| Miguel Graterol | Gestión de Tipos de eventos y Horarios  |  9   |
 |Jorge Gómez   | Gestión de Asistencia a Eventos - Gestión de Resultados de Competencias | 10 - 11 |
 |Andreina Betancourt| Gestión de Asistencia a Eventos - Gestión de Resultados de Competencias | 10 - 11 |
-|Javier Pérez |     |     |
-| Miguel Graterol |     |  |
 | Armando Hernández|     |     |
 |Alexandra Pérez  |   |  |
 |Jose Andara |     |    |
