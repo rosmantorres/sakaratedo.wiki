@@ -598,6 +598,7 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 {|
 !Caso de Uso
 |SKD_CU_7_3_3 Consultar el historial de los pagos del atleta para competencias.
+|-
 !Precondición
 |*Conexión de red
 *Inicio de sesión con rol Atleta.
