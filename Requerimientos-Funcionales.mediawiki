@@ -43,6 +43,122 @@ Este modulo se encarga de gestionar las Organizaciones Mundiales.
 |Alta.
 |}
 
+{|
+!ID Requerimiento
+|SKD_RF_3_2
+|-
+!Requerimiento
+|El Sistema proporcionara un formulario donde se mostrara la información correspondiente a la organización seleccionada detallando el nombre, la dirección base, teléfonos, emails y nombres del administrador.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_3_3
+|-
+!Requerimiento
+|El Sistema contara con un listado de visualización para el usuario de la técnica (Kata) que cada una de las organizaciones apruebe.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_3_4
+|-
+!Requerimiento
+|El Sistema deberá permitir al administrador la agregación de organizaciones y técnicas.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_3_5
+|-
+!Requerimiento
+|El Sistema deberá permitir al administrador la eliminación de las organizaciones y por consecuencia de las técnicas y los dojos asociados a dicha organización.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_3_6
+|-
+!Requerimiento
+|El Sistema deberá permitir al administrador la modificación de las organizaciones y técnicas registradas que considere necesarias.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+
+==Módulo 5==
+===Gestión de Cintas por Organizaciones===
+Este modulo se encarga de gestionar las cintas por organizaciones.
+
+{|
+!ID Requerimiento
+|SKD_RF_5_1
+|-
+!Requerimiento
+|El Sistema permitirá la visualización y búsqueda de cintas por organización.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_5_2
+|-
+!Requerimiento
+|El Sistema dictara la clasificación general por rango que debe tener cada cinta por organización.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_5_3
+|-
+!Requerimiento
+|El administrador del sistema podrá modificar las cintas, rangos, descripción.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_5_4
+|-
+!Requerimiento
+|El Sistema permitirá al administrador añadir nuevas cintas.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_5_5
+|-
+!Requerimiento
+|El Sistema permitirá al administrador la eliminación de cintas.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+
 ==Módulo 10==
 ===Gestión de Asistencias a Eventos===
 Este modulo se encarga de gestionar la asistencia de cada atleta a los diferentes eventos creados 
