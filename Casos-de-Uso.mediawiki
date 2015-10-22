@@ -496,7 +496,7 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |-
 !Precondición
 |*Conexión de red
- *Inicio de sesión con rol Atleta.
+*Inicio de sesión con rol Atleta.
 |-
 !Condición Final de Éxito
 |Visualización del historial de las competencias a las cual ha asistido el atleta.
