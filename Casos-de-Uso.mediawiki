@@ -463,7 +463,7 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |-
 !Precondición
 |*Conexión de red
- *Inicio de sesión con rol Atleta.
+*Inicio de sesión con rol Atleta.
 |-
 !Condición Final de Éxito
 |Visualización de los nombres del dojo y su organización.
@@ -531,7 +531,7 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |-
 !Precondición
 |*Conexión de red
- *Inicio de sesión con rol Atleta.
+*Inicio de sesión con rol Atleta.
 |-
 !Condición Final de Éxito
 |Visualización del historial de las cintas del atleta.
@@ -566,7 +566,7 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |-
 !Precondición
 |*Conexión de red
- *Inicio de sesión con rol Atleta.
+*Inicio de sesión con rol Atleta.
 |-
 !Condición Final de Éxito
 |Visualización del historial de los pagos de mensualidad del atleta.
@@ -600,7 +600,7 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |SKD_CU_7_3_3 Consultar el historial de los pagos del atleta para competencias.
 !Precondición
 |*Conexión de red
- *Inicio de sesión con rol Atleta.
+*Inicio de sesión con rol Atleta.
 |-
 !Condición Final de Éxito
 |Visualización del historial de los pagos  para competencias del atleta.
@@ -635,7 +635,7 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |-
 !Precondición
 |*Conexión de red
- *Inicio de sesión con rol Atleta.
+*Inicio de sesión con rol Atleta.
 |-
 !Condición Final de Éxito
 |Visualización del horario de práctica del atleta.
@@ -669,7 +669,7 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |-
 !Precondición
 |*Conexión de red
- *Inicio de sesión con rol Atleta.
+*Inicio de sesión con rol Atleta.
 |-
 !Condición Final de Éxito
 |Visualización del historial de las competencias en las cual está inscrito el atleta.
