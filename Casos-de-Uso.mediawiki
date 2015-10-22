@@ -263,6 +263,197 @@ Este módulo se encargara de gestionar la visualizacion, creación, modificació
 |-
 |}
 
+==Módulo 5==
+===Gestión de Cintas===
+Este módulo se encargara de gestionar la visualizacion, creación, modificación y eliminación de las Cintas de las organizaciones.
+
+
+{|
+!Caso de Uso
+|SKD_CU_5_1_1 Visualización y busqueda de cintas por organizacion 
+|-
+!Precondición
+|*Conexión de red
+*Registro previo de Cintas.
+|-
+!Condición Final de Éxito
+|Visualización de las cintas. 
+|-
+!Condición Final de Fallo
+|No se muestran las cintas.
+|-
+!Actor Primario
+|*(Actor(es)).
+|-
+!Disparador 
+|Seleccionar la opción “Organizaciones” →”Ver organizaciones” →”Seleccionar Estado” →”seleccionar Organización” →”Ver cintas”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario seleccionar la opción “Organizaciones” →”Ver organizaciones” →”Seleccionar Estado” ” →”seleccionar Organización” →”Ver cintas”.
+#El sistema despliega una nueva pantalla con la información referente a las cintas (rangos, color). El CU termina. 
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1-A. La organización seleccionada no tiene cintas asignadas.
+:A1. El sistema muestra un mensaje informativo “La organización seleccionada no tiene cintas asignadas”. El CU Termina.
+|-
+|}
+
+{|
+!Caso de Uso
+|SKD_CU_5_2_2 Visualización de rangos por cintas 
+|-
+!Precondición
+|*Conexión de red
+*Registro previo de Cintas.
+|-
+!Condición Final de Éxito
+|Visualización de los rangos de cada cinta. 
+|-
+!Condición Final de Fallo
+|No se muestran los rangos de las cintas.
+|-
+!Actor Primario
+|*(Actor(es)).
+|-
+!Disparador 
+|Seleccionar la opción “Organizaciones” →”Ver organizaciones” →”Seleccionar Estado” →”seleccionar Organización” →”Seleccionar cinta”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario seleccionar la opción “Organizaciones” →”Ver organizaciones” →”Seleccionar Estado” ” →”seleccionar Organización” →”Seleccionar cintas”→ ”Ver rangos”.
+#El sistema despliega una nueva pantalla con la información referente a las cintas (rangos, color). El CU termina. 
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1-A. La organización seleccionada no tiene cintas asignadas.
+:A1. El sistema muestra un mensaje informativo “La organización seleccionada no tiene cintas asignadas”. El CU Termina.
+|-
+|}
+
+{|
+!Caso de Uso
+|SKD_CU_5_3_3 Modificar cintas 
+|-
+!Precondición
+|*Conexión de red
+*Registro previo de Cintas.
+*El usuario debe registrarse como administrador.
+|-
+!Condición Final de Éxito
+|Modificacion de la cinta. 
+|-
+!Condición Final de Fallo
+|No se modifica la cinta.
+|-
+!Actor Primario
+|*(Actor(es)).
+|-
+!Disparador 
+|Seleccionar la opción “Organizaciones” →”Ver organizaciones” →”Seleccionar Estado” →”seleccionar Organización” →”Seleccionar cinta”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario seleccionar la opción “Organizaciones” →”Ver organizaciones” →”Seleccionar Estado” →”seleccionar Organización” →”Seleccionar cintas”→ ”Modificar Cinta”
+#El sistema despliega una pantalla de modificación, donde se seleccionara la cinta a modificar.
+#Se procede a modificar algunos de los campos de la pantalla de cambios.
+#El administrador confirma que desea modificar la cinta seleccionada al presionar aceptar.
+#Se validan las modificaciones.
+#El sistema muestra un mensaje de “Modificado Exitosamente” .El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-A. La organización seleccionada no tiene cintas asignadas
+:A1. El sistema muestra un mensaje informativo “La organización seleccionada no tiene cintas asignadas”. El CU Termina.
+5-A. Modificacion invalida.
+:A1. El sistema muestra un mensaje informativo “Formato invalido. Por favor reintroduzca sus cambios.”.
+|-
+|}
+
+{|
+!Caso de Uso
+|SKD_CU_5_4_4 Añadir cintas 
+|-
+!Precondición
+|*Conexión de red
+*Registro previo de Cintas.
+*El usuario debe registrarse como administrador.
+|-
+!Condición Final de Éxito
+|Añadir un registro nuevo de cinta. 
+|-
+!Condición Final de Fallo
+|No se añaden cintas.
+|-
+!Actor Primario
+|*(Actor(es)).
+|-
+!Disparador 
+|Seleccionar la opción “Organizaciones” →”Ver organizaciones” →”Seleccionar Estado” →”seleccionar Organización” →”Añadir Cinta”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario seleccionar la opción “Organizaciones” →”Ver organizaciones” →”Seleccionar Estado” →”seleccionar Organización” → ”Añadir Cinta”
+#El sistema despliega el formulario con los datos concernientes para agregar una nueva cinta (rangos, color, entre otros).
+#El administrador completa el formulario y presiona aceptar.
+#Se validan los campos.
+#El sistema muestra un mensaje de “agregado Exitosamente” .El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-A. La cinta no se puede añadir.
+:A1. El sistema muestra un mensaje informativo “Introduzca todos los datos requeridos”.
+5-A. Formato invalido.
+:A1. El sistema muestra un mensaje informativo “Formato invalido. Por favor reintroduzca los datos.”.
+|-
+|}
+
+{|
+!Caso de Uso
+|SKD_CU_5_5_5 Eliminar cintas 
+|-
+!Precondición
+|*Conexión de red
+*Registro previo de Cintas.
+*El usuario debe registrarse como administrador.
+|-
+!Condición Final de Éxito
+|Eliminar un registro de cinta. 
+|-
+!Condición Final de Fallo
+|No se elimina la cinta.
+|-
+!Actor Primario
+|*(Actor(es)).
+|-
+!Disparador 
+|Seleccionar la opción “Organizaciones” →”Ver organizaciones” →”Seleccionar Estado” →”seleccionar Organización” →”Seleccionar Cinta ”→”Eliminar Cinta”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario seleccionar la opción “Organizaciones” →”Ver organizaciones” →”Seleccionar Estado” →”seleccionar Organización”→ ”Seleccionar Cinta”→ ”Eliminar Cinta”
+#El sistema despliega una pantalla de eliminación, donde se seleccionara la cinta a borrar
+#El administrador confirma que desea eliminar la cinta seleccionada al presionar aceptar.
+#El sistema muestra un mensaje de “Eliminado Exitosamente” .El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+3-A. Eliminacion cancelada.
+:A1. El sistema muestra un mensaje informativo “La cinta no ha sido eliminada”.
+|-
+|}
+
 ==Módulo 12==
 ===Gestión de Competencias===
 Este módulo se encargara de gestionar la creación, modificación y eliminación de competencias.
