@@ -1140,8 +1140,7 @@ Este módulo se encarga de la gestión de implementos deportivos en el inventari
 |El implemento deportivo no se ha agregado exitosamente. 
 |-
 !Actor Primario
-|*Entrenador
-*Administrador.
+|*(Actor(es))
 |-
 !Disparador 
 |El actor le da click al botón de agregar.   
@@ -1152,16 +1151,54 @@ Este módulo se encarga de la gestión de implementos deportivos en el inventari
 #El actor selecciona la opción “Mercancía” → “Inventario” → “Agregar implemento deportivo”.
 #El sistema muestra el formulario de creación de implemento deportivo.
 #El actor introduce la información necesaria para crear el implemento deportivo y presiona el botón “Agregar”.
-#El sistema valida que todos los campos introducidos por el actor sean correctos y se registra el implemento deportivo en la base de datos. Se muestra un mensaje de operación exitosa. El actor es redireccionado a la pantalla de inventario. 
-#El Caso de Uso termina.
+#El sistema valida que todos los campos introducidos por el actor sean correctos y se registra el implemento deportivo en la base de datos. Se muestra un mensaje de operación exitosa. El actor es redireccionado a la pantalla de consultar inventario. El Caso de Uso termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-1-A. El actor no ha ingresado ningún valor en los campos del formulario de creación.
-:A1. El sistema despliega una notificación indicando que los campos no deben estar  vacíos.  El CU Termina.     
-2-A. El actor ha presionado el botón de "Cancelar".
-:A1. El actor es redireccionado a la pantalla de inventario. El CU termina.
+2-A. El actor no ha ingresado ningún valor en los campos del formulario de creación.
+:A1. El sistema despliega una notificación indicando que los campos no deben estar  vacíos.  El Caso de Uso Termina.     
+3-A. El actor ha presionado el botón de "Cancelar".
+:A1. El actor es redireccionado a la pantalla de consultar inventario. El Caso de Uso termina.
+|-
+|}
+
+{|
+!Caso de Uso
+|SDK_CU_15_03_03 Eliminar implemento deportivo.
+|-
+!Precondición
+|El usuario debe haber iniciado sesión en el sistema.
+|-
+!Condición Final de Éxito
+|El implemento deportivo ha sido eliminado exitosamente.
+|-
+!Condición Final de Fallo
+|El implemento deportivo no se ha eliminado.
+|-
+!Actor Primario
+|*(Actor(es))
+|-
+!Disparador 
+|El actor le da click al botón de eliminar.   
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El actor selecciona la opción “Mercancía” → “Inventario”.
+#El actor selecciona el Dojo con su ubicación de preferencia..
+#El actor presiona el botón “Consultar”.
+#El sistema despliega una lista con todo el inventario solicitado en un Dojo, mostrando el nombre, tipo, marca, talla, color, cantidad, precio, monto total(cantidad*precio) del implemento deportivo.
+#El actor se ubica en el implemento deportivo a eliminar.
+#El actor presiona el botón “Eliminar” identificado con el icono de una X.
+#El actor presiona el botón “Aceptar” para confirmar su eliminación.
+#Se muestra un mensaje de operación exitosa. El actor es redireccionado a la pantalla de consultar inventario. El Caso de Uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+3-A. El actor ha presionado el botón de "Cancelar".
+:A1. El actor es redireccionado a la pantalla de consultar inventario. El Caso de Uso termina.
 |-
 |}
 
