@@ -15,7 +15,7 @@
    + [Especificación de Estándares][estandarrf]
    + [MÓDULO 3][requerimientosmodulo3]
    + [MÓDULO 12][requerimientosmodulo12]
-   + [MODULO 13]([requerimientosmodulo13]: https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#m%C3%B3dulo-13)
+   + [MODULO 13][requerimientosmodulo13]
    + [MÓDULO 14][requerimientosmodulo14]
    + [MÓDULO 16][requerimientosmodulo16]
    
