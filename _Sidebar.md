@@ -15,6 +15,7 @@
    + [Especificación de Estándares][estandarrf]
    + [MÓDULO 3][requerimientosmodulo3]
    + [MÓDULO 5][requerimientosmodulo5]
+   + [MÓDULO 7][requerimientosmodulo7]
    + [MÓDULO 12][requerimientosmodulo12]
    + [MODULO 13][requerimientosmodulo13]
    + [MÓDULO 14][requerimientosmodulo14]
@@ -24,6 +25,7 @@
    + [Especificación de Estándares][estandarrnf]
 * [Casos de uso][casosuso]
    + [Especificación de Estándares][estandarcasosuso]
+   + [MÓDULO 7][casosusomodulo7]
    + [MÓDULO 14][casosusomodulo14]
 * [Diagramas de Caso de Uso][diagramasuso]
    + [MÓDULO 14][diagramasusomodulo14]
@@ -49,6 +51,7 @@
 [estandarrf]: https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#especificaci%C3%B3n-de-est%C3%A1ndares
 [requerimientosmodulo3]: https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#m%C3%B3dulo-3
 [requerimientosmodulo5]: https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#m%C3%B3dulo-5
+[requerimientosmodulo7]: https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#m%C3%B3dulo-7
 [requerimientosmodulo12]: https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#m%C3%B3dulo-12
 [requerimientosmodulo13]: https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#m%C3%B3dulo-13
 [requerimientosmodulo14]:https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#m%C3%B3dulo-14
@@ -60,6 +63,7 @@
 
 [casosuso]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso
 [estandarcasosuso]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#especificaci%C3%B3n-de-est%C3%A1ndares
+[casosusomodulo7]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#m%C3%B3dulo-7
 [casosusomodulo14]:https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#modulo-14
 [casosusomodulo16]: https://github.com/rosmantorres/sakaratedo/wiki/M%C3%93DULO-16:-Casos-De-Uso
 [diagramasuso]: https://github.com/rosmantorres/sakaratedo/wiki/Diagrama-de-Casos-de-Uso
