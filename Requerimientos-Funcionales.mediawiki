@@ -314,6 +314,80 @@ Este modulo se encarga de gestionar la creación, modificación y eliminación d
 |Alta.
 |}
 
+==Módulo 13==
+===Gestión de Reportes===
+Este modulo se encarga de gestionar los reportes del sistema .
+
+{|
+!ID Requerimiento
+|SKD_RF_13_1
+|-
+!Requerimiento
+|Permitirá exportar cada uno de los reportes realizados a un formato pdf de manera que exista la posibilidad de poder imprimirse.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_13_2
+|-
+!Requerimiento
+|Se podrá realizar un manejo de estadísticas de campeonatos ganados por atleta en los reportes que lo requieran para una mejor visualización de los datos.
+
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_13_3
+|-
+!Requerimiento
+|Permitirá visualizar una lista de morosos por número de meses y por atleta.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_13_4
+|-
+!Requerimiento
+|Permitirá visualizar los pagos de matrículas y mensualidades por atleta.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_13_5
+|-
+!Requerimiento
+|Permitirá visualizar qué cintas fueron asignadas a cual atleta, discriminadas por kyu.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_13_6
+|-
+!Requerimiento
+|Permitirá visualizar las cintas que han sido asignadas por atleta.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+
+
 ==Módulo 14==
 ===Módulo para la gestión de planillas===
 Este modulo se encargará de gestionar las planillas de inscripción, retiro, vacaciones o permisos, etc.
