@@ -454,6 +454,251 @@ Este módulo se encargara de gestionar la visualizacion, creación, modificació
 |-
 |}
 
+==Módulo 7==
+===Consulta para los atletas ===
+Este módulo se encarga de mostrar información de interés a los atletas.
+{|
+!Caso de Uso
+|SKD_CU_7_1_1 Consultar la organización y dojo a la que pertenece el atleta
+|-
+!Precondición
+|*Conexión de red
+ *Inicio de sesión con rol Atleta.
+|-
+!Condición Final de Éxito
+|Visualización de los nombres del dojo y su organización.
+|-
+!Condición Final de Fallo
+|No se muestra el dojo ni su organización.
+|-
+!Actor Primario
+|Atleta.
+|-
+!Disparador 
+| El actor selecciona la opción de “Consultar Mi Dojo”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El actor selecciona la opción de “Consultar Mi Dojo”.
+#El sistema despliega los datos del dojo y de su organización. El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El actor presiona el botón de “Regresar”.
+#Se regresa a la página principal del actor. El CU termina.
+|-
+|}
+{|
+!Caso de Uso
+|SKD_CU_7_2_2 Consultar el historial de asistencias a competencias del atleta.
+|-
+!Precondición
+|*Conexión de red
+ *Inicio de sesión con rol Atleta.
+|-
+!Condición Final de Éxito
+|Visualización del historial de las competencias a las cual ha asistido el atleta.
+|-
+!Condición Final de Fallo
+|No se muestra el historial de las asistencias a las competencias.
+|-
+!Actor Primario
+|Atleta.
+|-
+!Disparador 
+| El actor selecciona la opción de “Consultar Competencias” → “Competencias Asistidas”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El actor selecciona la opción de “Consultar Competencias” → “Competencias Asistidas”.
+#El sistema despliega una lista con todas las competencias asistidas del atleta cargadas.
+#El actor presiona el evento que desea consultar(o detallar) y presiona el botón “Ver”.
+#El sistema muestra los datos de la competencia, como fecha, locación, contrincante y lugar que ocupo el atleta en la misma. El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El actor presiona el botón de “Regresar”.
+#Se regresa a la página principal del actor. El CU termina.
+|-
+|}
+{|
+!Caso de Uso
+|SKD_CU_7_3_3 Consultar el historial de las cintas del atleta
+|-
+!Precondición
+|*Conexión de red
+ *Inicio de sesión con rol Atleta.
+|-
+!Condición Final de Éxito
+|Visualización del historial de las cintas del atleta.
+|-
+!Condición Final de Fallo
+|No se muestra el historial de las cintas del atleta.
+|-
+!Actor Primario
+|Atleta.
+|-
+!Disparador 
+| El actor selecciona la opción de “Consultar Mis Cintas”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El actor selecciona la opción de “Consultar Mis Cintas”.
+#El sistema despliega una lista con todas las cintas del atleta cargadas.
+#El actor presiona el evento que desea consultar(o detallar) y presiona el botón “Ver”.
+#El sistema muestra los datos de las cintas, como el color de la cinta y la fecha en que paso a esa cinta. El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El actor presiona el botón de “Regresar”.
+#Se regresa a la página principal del actor. El CU termina.
+|-
+|}
+{|
+!Caso de Uso
+|SKD_CU_7_3_3 Consultar el historial de los pagos de mensualidad del atleta.
+|-
+!Precondición
+|*Conexión de red
+ *Inicio de sesión con rol Atleta.
+|-
+!Condición Final de Éxito
+|Visualización del historial de los pagos de mensualidad del atleta.
+|-
+!Condición Final de Fallo
+|No se muestra el historial de los pagos mensuales del atleta.
+|-
+!Actor Primario
+|Atleta.
+|-
+!Disparador 
+| El actor selecciona la opción de “Consultar Mis Pagos” → “Pagos de Mensualidad”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El actor selecciona la opción de “Consultar Mis Pagos” → “Pagos de Mensualidad”.
+#El sistema despliega una lista con todos los pagos mensuales cargados del atleta.
+#El actor presiona el evento que desea consultar(o detallar) y presiona el botón “Ver”.
+#El sistema muestra los datos de los pagos mensuales, como el monto y la fecha de realización del pago. El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El actor presiona el botón de “Regresar”.
+#Se regresa a la página principal del actor. El CU termina.
+|-
+|}
+{|
+!Caso de Uso
+|SKD_CU_7_3_3 Consultar el historial de los pagos del atleta para competencias.
+!Precondición
+|*Conexión de red
+ *Inicio de sesión con rol Atleta.
+|-
+!Condición Final de Éxito
+|Visualización del historial de los pagos  para competencias del atleta.
+|-
+!Condición Final de Fallo
+|No se muestra el historial de pagos de competencias  del atleta.
+|-
+!Actor Primario
+|Atleta.
+|-
+!Disparador 
+| El actor selecciona la opción de “Consultar Mis Pagos” → “Pagos de Competencias”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El actor selecciona la opción de “Consultar Mis Pagos”  → “Pagos de Competencias”.
+#El sistema despliega una lista con todos los pagos  a competencias cargados del atleta.
+#El actor presiona el evento que desea consultar(o detallar) y presiona el botón “Ver”.
+#El sistema muestra los datos de los pagos a competencias, como fecha y monto del pago realizado.. El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El actor presiona el botón de “Regresar”.
+#Se regresa a la página principal del actor. El CU termina.
+|-
+|}
+{|
+!Caso de Uso
+|SKD_CU_7_1_1 Consultar el horario de práctica del atleta
+|-
+!Precondición
+|*Conexión de red
+ *Inicio de sesión con rol Atleta.
+|-
+!Condición Final de Éxito
+|Visualización del horario de práctica del atleta.
+|-
+!Condición Final de Fallo
+|No se muestra el horario de práctica del atleta.
+|-
+!Actor Primario
+|Atleta.
+|-
+!Disparador 
+| El actor selecciona la opción de “Consultar Mi Horario”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El actor selecciona la opción de “Consultar Mi Horario”.
+#El actor presiona el evento que desea consultar(o detallar) y presiona el botón “Ver”.
+#El sistema despliega los datos de los horarios de práctica, como el profesor que imparte la practica, la hora y el salón. El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El actor presiona el botón de “Regresar”.
+#Se regresa a la página principal del actor. El CU termina.
+|-
+|}
+{|
+!Caso de Uso
+|SKD_CU_7_7_7 Consultar el historial de competencias inscritas del atleta.
+|-
+!Precondición
+|*Conexión de red
+ *Inicio de sesión con rol Atleta.
+|-
+!Condición Final de Éxito
+|Visualización del historial de las competencias en las cual está inscrito el atleta.
+|-
+!Condición Final de Fallo
+|No se muestra el historial de las competencias inscritas del atleta.
+|-
+!Actor Primario
+|Atleta.
+|-
+!Disparador 
+| El actor selecciona la opción de “Consultar Competencias” → “Competencias Inscritas”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El actor selecciona la opción de “Consultar Competencias” → “Competencias Inscritas”.
+#El sistema despliega una lista con todas las competencias inscritas del atleta cargadas.
+#El actor presiona el evento que desea consultar(o detallar) y presiona el botón “Ver”.
+#El sistema muestra los datos de la competencia, como fecha, locación y contrincante. El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El actor presiona el botón de “Regresar”.
+#Se regresa a la página principal del actor. El CU termina.
+|-
+|}
+
 ==Módulo 12==
 ===Gestión de Competencias===
 Este módulo se encargara de gestionar la creación, modificación y eliminación de competencias.
