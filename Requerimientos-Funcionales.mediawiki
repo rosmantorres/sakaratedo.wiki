@@ -158,6 +158,80 @@ Este modulo se encarga de gestionar las cintas por organizaciones.
 |Alta.
 |}
 
+==Módulo 7==
+===Consulta para los atletas ===
+Este módulo se encarga de mostrar información de interés a los atletas.
+{|
+!ID Requerimiento
+|SKD_RF_7_1
+|-
+!Requerimiento
+|El Sistema deberá consultar la organización y dojo a la que pertenece el atleta.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+{|
+!ID Requerimiento
+|SKD_RF_7_2
+|-
+!Requerimiento
+|El Sistema deberá consultar el historial de asistencias a competencias del atleta.	
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+{|
+!ID Requerimiento
+|SKD_RF_7_3
+|-
+!Requerimiento
+|El Sistema deberá consultar el historial de las cintas del atleta.	
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+{|
+!ID Requerimiento
+|SKD_RF_7_4
+|-
+!Requerimiento
+|El Sistema deberá consultar el historial de los pagos de mensualidad del atleta.	
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+{|
+!ID Requerimiento
+|SKD_RF_7_5
+|-
+!Requerimiento
+|El Sistema deberá consultar el historial de los pagos del atleta para competencias.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+{|
+!ID Requerimiento
+|SKD_RF_7_6
+|-
+!Requerimiento
+|El Sistema deberá consultar el horario de práctica del atleta.	
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+{|
+!ID Requerimiento
+|SKD_RF_7_7
+|-
+!Requerimiento
+|El Sistema deberá consultar el historial de inscripción a competencias del atleta.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
 ==Módulo 9==
 ===Gestión de Tipos de Eventos y Horarios===
 Este modulo se encarga de gestionar los diferentes tipos de eventos que se pueden crear con su respectivo horario 
