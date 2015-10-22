@@ -181,6 +181,7 @@ nombre de evento, lugar, tipo de evento (clases especiales, pase de cinta, compe
 |-
 !Requerimiento
 |El sistema debera mostrar una lista con el nombre del evento, el lugar del evento, el tipo de evento y su estado.
+|-
 !Prioridad del Requerimiento
 |Alta.
 |}
@@ -191,6 +192,7 @@ nombre de evento, lugar, tipo de evento (clases especiales, pase de cinta, compe
 |-
 !Requerimiento
 |El sistema debera permitir al administrador modificar los datos o cambiar el estado (activado/desactivado) de un evento.
+|-
 !Prioridad del Requerimiento
 |Alta.
 |}
@@ -201,6 +203,7 @@ nombre de evento, lugar, tipo de evento (clases especiales, pase de cinta, compe
 |-
 !Requerimiento
 |El sistema debera permitir al administrador crear un horario para un evento
+|-
 !Prioridad del Requerimiento
 |Alta.
 |}
