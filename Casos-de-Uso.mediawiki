@@ -621,7 +621,7 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 #El actor selecciona la opción de “Consultar Mis Pagos”  → “Pagos de Competencias”.
 #El sistema despliega una lista con todos los pagos  a competencias cargados del atleta.
 #El actor presiona el evento que desea consultar(o detallar) y presiona el botón “Ver”.
-#El sistema muestra los datos de los pagos a competencias, como fecha y monto del pago realizado.. El CU termina.
+#El sistema muestra los datos de los pagos a competencias, como fecha y monto del pago realizado.El CU termina.
 |-
 !colspan="2"|Extensiones
 |-
@@ -655,7 +655,7 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |colspan="2"|
 #El actor selecciona la opción de “Consultar Mi Horario”.
 #El actor presiona el evento que desea consultar(o detallar) y presiona el botón “Ver”.
-#El sistema despliega los datos de los horarios de práctica, como el profesor que imparte la practica, la hora y el salón. El CU termina.
+#El sistema despliega los datos de los horarios de práctica, como el profesor que imparte la práctica, la hora y el salón. El CU termina.
 |-
 !colspan="2"|Extensiones
 |-
