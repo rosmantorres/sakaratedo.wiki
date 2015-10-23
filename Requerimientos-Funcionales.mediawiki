@@ -810,25 +810,23 @@ Este módulo se encarga de gestionar los reportes del sistema .
 |SKD_RF_13_6
 |-
 !Requerimiento
-|el sistema deberá generar un reporte que indique competencias ganadas o perdidas contra otro atleta en específico, indicando la fecha y en que evento se realizó.
+|El sistema deberá generar un reporte que indique competencias ganadas o perdidas contra otro atleta en específico, indicando la fecha y en que evento se realizó.
 |-
 !Prioridad del Requerimiento
 |Alta.
 |}
 
-{|
 {|
 !ID Requerimiento
 |SKD_RF_13_7
 |-
 !Requerimiento
-|el sistema deberá generar un reporte que permita visualizar qué cintas fueron asignadas a cual atleta, discriminadas por kyu.
+|El sistema deberá generar un reporte que permita visualizar qué cintas fueron asignadas a cual atleta, discriminadas por kyu.
 |-
 !Prioridad del Requerimiento
 |Alta.
 |}
 
-{|
 {|
 !ID Requerimiento
 |SKD_RF_13_8
@@ -879,16 +877,11 @@ Este módulo se encarga de gestionar los reportes del sistema .
 |SKD_RF_13_12
 |-
 !Requerimiento
-|Se podrán descargar las planillas para las evaluaciones para cada kyu.
+|El sistema deberá descargar las planillas para las evaluaciones para cada kyu.
 |-
 !Prioridad del Requerimiento
 |Alta.
 |}
-
-|}
-
-{|
-
 
 ==Módulo 14==
 ===Módulo para la gestión de planillas===
