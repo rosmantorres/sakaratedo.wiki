@@ -547,7 +547,7 @@ Este modulo se encarga de gestionar los resultados obtenidos por cada atleta en 
 |SKD_RF_11_1
 |-
 !Requerimiento
-|Para la especialidad de Kata el sistema mostrará por categoría los atletas que participarán en cada competencia.
+|El sistema debera mostrar por categoría los atletas que participarán en cada competencia, para la especialidad de Kata.
 |-
 !Prioridad del Requerimiento
 |Alta.
@@ -558,7 +558,7 @@ Este modulo se encarga de gestionar los resultados obtenidos por cada atleta en 
 |SKD_RF_11_2
 |-
 !Requerimiento
-|Para la especialidad de Kata el sistema almacenará el promedio de los puntajes otorgados por los tres jurados.
+|El sistema debera almacenar el promedio de los puntajes otorgados por los tres jurados, Para la especialidad de Kata.
 |-
 !Prioridad del Requerimiento
 |Alta.
@@ -569,7 +569,7 @@ Este modulo se encarga de gestionar los resultados obtenidos por cada atleta en 
 |SKD_RF_11_3
 |-
 !Requerimiento
-|Para la especialidad de Kumite el sistema será capaz de generar por categoría la lista de enfrentamientos por eventos.
+|El sistema debera generar por categoría la lista de enfrentamientos por eventos, Para la especialidad de Kumite.
 |-
 !Prioridad del Requerimiento
 |Alta.
@@ -580,7 +580,7 @@ Este modulo se encarga de gestionar los resultados obtenidos por cada atleta en 
 |SKD_RF_11_4
 |-
 !Requerimiento
-|Para la especialidad de Kumite el sistema será capaz de acumular los puntos ganados por enfrentamiento.
+|El sistema debera acumular los puntos ganados por enfrentamiento, Para la especialidad de Kumite.
 |-
 !Prioridad del Requerimiento
 |Alta.
@@ -591,7 +591,7 @@ Este modulo se encarga de gestionar los resultados obtenidos por cada atleta en 
 |SKD_RF_11_5
 |-
 !Requerimiento
-|El administrador del sistema será capaz de modificar los puntos otorgados a cada atleta de acuerdo a cada especialidad, categoría y enfrentamiento. 
+|El sistema debera modificar los puntos otorgados a cada atleta de acuerdo a cada especialidad, categoría y enfrentamiento. 
 |-
 !Prioridad del Requerimiento
 |Alta.
@@ -602,7 +602,7 @@ Este modulo se encarga de gestionar los resultados obtenidos por cada atleta en 
 |SKD_RF_11_6
 |-
 !Requerimiento
-|El sistema será capaz de generar la tabla de resultados por especialidad en base a la categoría.
+|El sistema debera la tabla de resultados por especialidad en base a la categoría.
 |-
 !Prioridad del Requerimiento
 |Alta.
@@ -613,7 +613,7 @@ Este modulo se encarga de gestionar los resultados obtenidos por cada atleta en 
 |SKD_RF_11_7
 |-
 !Requerimiento
-|Para la especialidad de examen de ascenso el sistema mostrará por categoría los atletas que presentarán el examen.
+|El sistema debera mostrar por categoría los atletas que presentarán el examen, Para la especialidad de examen de ascenso.
 |-
 !Prioridad del Requerimiento
 |Alta.
@@ -624,7 +624,7 @@ Este modulo se encarga de gestionar los resultados obtenidos por cada atleta en 
 |SKD_RF_11_8
 |-
 !Requerimiento
-|Para la especialidad de examen de ascenso el sistema almacenará todos los atletas que aprobaron o no.
+|El sistema debera almacenar todos los atletas que aprobaron o no, Para la especialidad de examen de ascenso.
 |-
 !Prioridad del Requerimiento
 |Alta.
