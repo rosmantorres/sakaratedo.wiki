@@ -556,14 +556,14 @@ Este modulo se encarga de gestionar la creación, modificación y eliminación d
 
 ==Módulo 13==
 ===Gestión de Reportes===
-Este modulo se encarga de gestionar los reportes del sistema .
+Este módulo se encarga de gestionar los reportes del sistema .
 
 {|
 !ID Requerimiento
 |SKD_RF_13_1
 |-
 !Requerimiento
-|Permitirá exportar cada uno de los reportes realizados a un formato pdf de manera que exista la posibilidad de poder imprimirse.
+|El sistema deberá permitir exportar cada uno de los reportes realizados en un formato .pdf.
 |-
 !Prioridad del Requerimiento
 |Alta.
@@ -574,7 +574,7 @@ Este modulo se encarga de gestionar los reportes del sistema .
 |SKD_RF_13_2
 |-
 !Requerimiento
-|Se podrá realizar un manejo de estadísticas de campeonatos ganados por atleta en los reportes que lo requieran para una mejor visualización de los datos.
+|El sistema deberá generar un reporte de manejo de estadísticas de campeonatos ganados por atleta.
 
 |-
 !Prioridad del Requerimiento
@@ -586,7 +586,7 @@ Este modulo se encarga de gestionar los reportes del sistema .
 |SKD_RF_13_3
 |-
 !Requerimiento
-|Permitirá visualizar una lista de morosos por número de meses y por atleta.
+|El sistema deberá generar un reporte con la lista de morosos clasificados por la cantidad de meses y con el nombre del atleta.
 |-
 !Prioridad del Requerimiento
 |Alta.
@@ -597,7 +597,7 @@ Este modulo se encarga de gestionar los reportes del sistema .
 |SKD_RF_13_4
 |-
 !Requerimiento
-|Permitirá visualizar los pagos de matrículas y mensualidades por atleta.
+|El sistema deberá generar un reporte que me indique el producto mas vendido y menos vendido en un año en específico.
 |-
 !Prioridad del Requerimiento
 |Alta.
@@ -608,7 +608,7 @@ Este modulo se encarga de gestionar los reportes del sistema .
 |SKD_RF_13_5
 |-
 !Requerimiento
-|Permitirá visualizar qué cintas fueron asignadas a cual atleta, discriminadas por kyu.
+|El sistema deberá generar un reporte que indique el evento con mayor y menor participación, indicando la cantidad de atletas que participan.
 |-
 !Prioridad del Requerimiento
 |Alta.
@@ -619,7 +619,19 @@ Este modulo se encarga de gestionar los reportes del sistema .
 |SKD_RF_13_6
 |-
 !Requerimiento
-|Permitirá visualizar las cintas que han sido asignadas por atleta.
+|el sistema deberá generar un reporte que indique competencias ganadas o perdidas contra otro atleta en específico, indicando la fecha y en que evento se realizó.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+{|
+!ID Requerimiento
+|SKD_RF_13_7
+|-
+!Requerimiento
+|el sistema deberá generar un reporte que permita visualizar qué cintas fueron asignadas a cual atleta, discriminadas por kyu.
 |-
 !Prioridad del Requerimiento
 |Alta.
