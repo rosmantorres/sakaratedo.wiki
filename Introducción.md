@@ -21,9 +21,9 @@ El sistema de este proyecto de software tiene como nombre **SA-KARATEDO**, el cu
 |Maria Vargas|       |    |
 | Scheryl Palencia  |   | |
 | Alberto Da Silva |    |   |
-| Leopoldo Mirabal|      |    |
-|Eduardo Pacheco|  | |
-|Rose Gómez|     |   |
+| Leopoldo Mirabal| Módulo de reportes      | 13 |
+|Eduardo Pacheco| Módulo de reportes |13 |
+|Rose Gómez| Módulo de reportes     | 13 |
 |Alejandro Garcia |      |    |
 |Enrique Nichols|   |  |
 |Robert Galeano|    |    |
