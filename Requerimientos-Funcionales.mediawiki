@@ -484,7 +484,7 @@ en el sistema.
 |SKD_RF_10_1
 |-
 !Requerimiento
-|El sistema será capaz de registrar la asistencia de cada atleta por evento.
+|El sistema debera ser capaz de registrar la asistencia de cada atleta por evento.
 |-
 !Prioridad del Requerimiento
 |Alta.
@@ -495,7 +495,7 @@ en el sistema.
 |SKD_RF_10_2
 |-
 !Requerimiento
-|El sistema será capaz de mostrar si el atleta justifico su inasistencia a través de las distintas 
+|El sistema debera capaz de mostrar si el atleta justifico su inasistencia a través de las distintas 
 planillas cargadas en el sistema.
 |-
 !Prioridad del Requerimiento
@@ -507,7 +507,7 @@ planillas cargadas en el sistema.
 |SKD_RF_10_3
 |-
 !Requerimiento
-|El sistema sumara 10 puntos a cada atleta por la asistencia a los eventos en los 
+|El sistema debera sumar 10 puntos a cada atleta por la asistencia a los eventos en los 
 que se encuentre inscrito.
 |-
 !Prioridad del Requerimiento
@@ -519,7 +519,7 @@ que se encuentre inscrito.
 |SKD_RF_10_4
 |-
 !Requerimiento
-|El administrador del sistema será capaz de modificar las asistencias de los atletas 
+|El sistema debera ser capaz de modificar las asistencias de los atletas 
 para cada evento creado en caso de algún inconveniente.
 |-
 !Prioridad del Requerimiento
@@ -531,7 +531,7 @@ para cada evento creado en caso de algún inconveniente.
 |SKD_RF_10_5
 |-
 !Requerimiento
-|El sistema será capaz de mostrar una lista con los atletas que asistieron y no asistieron al 
+|El sistema debera ser capaz de mostrar una lista con los atletas que asistieron y no asistieron al 
 evento seleccionado.
 |-
 !Prioridad del Requerimiento
