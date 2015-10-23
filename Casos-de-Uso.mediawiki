@@ -454,6 +454,7 @@ Este módulo se encargara de gestionar la visualizacion, creación, modificació
 |-
 |}
 
+
 ==Módulo 7==
 ===Consulta para los atletas ===
 Este módulo se encarga de mostrar información de interés a los atletas.
@@ -519,22 +520,22 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-4.1 El evento es una competencia
-  4.1.1 El sistema mostrará fecha, horario, locación, contrincante y posición del atleta en la competencia.
-  4.1.2 El actor presiona el botón “x” para cerrar la ventana.
-  4.1.3 Se regresa a la página de consultar el historial de asistencia a eventos. El CU termina.
-4.2 El evento es un seminario
-  4.2.1 El sistema mostrará fecha, horario y locación del seminario.
-  4.2.2 El actor presiona el botón “x” para cerrar la ventana.
-  4.2.3 Se regresa a la página de consultar el historial de asistencia a eventos. El CU termina.
-4.3 El evento es un entrenamiento especial
-  4.3.1 El sistema mostrará fecha, horario, profesor y el salón.
-  4.3.2 El actor presiona el botón “x” para cerrar la ventana.
-  4.3.3 Se regresa a la página de consultar el historial de asistencia a eventos. El CU termina.
-4.4 El evento es cualquier otro caso
-  4.4.1 El sistema mostrará fecha, horario y locación.
-  4.4.2 El actor presiona el botón “x” para cerrar la ventana.
-  4.4.3 Se regresa a la página de consultar el historial de asistencia a eventos. El CU termina.
+3-A. El evento es una competencia
+:A1. El sistema mostrará fecha, horario, locación, contrincante y posición del atleta en la competencia.
+:A2. El actor presiona el botón “x” para cerrar la ventana.
+:A3. Se regresa a la página de consultar el historial de asistencia a eventos. El CU termina.
+3-B. El evento es un seminario 
+:B1. El sistema mostrará fecha, horario y locación del seminario.
+:B2. El actor presiona el botón “x” para cerrar la ventana.
+:B3. Se regresa a la página de consultar el historial de asistencia a eventos. El CU termina.
+3-C. El evento es un entrenamiento especial
+:C1. El sistema mostrará fecha, horario, profesor y el salón.
+:C2. El actor presiona el botón “x” para cerrar la ventana.
+:C3. Se regresa a la página de consultar el historial de asistencia a eventos. El CU termina.
+3-D. El evento es cualquier otro caso
+:D1. El sistema mostrará fecha, horario y locación.
+:D2. El actor presiona el botón “x” para cerrar la ventana.
+:D3. Se regresa a la página de consultar el historial de asistencia a eventos. El CU termina.
 |-
 |}
 {|
@@ -568,8 +569,8 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-4.1 El actor presiona el botón “x”.
-  :4.1.1 Se regresa a la página de consultar el historial de asistencia a eventos. El CU termina.
+4-A. El actor presiona el botón “x”.
+:A1. Se regresa a la página de consultar el historial de asistencia a eventos. El CU termina.
 |-
 |}
 {|
@@ -603,8 +604,8 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-4.1 El actor presiona el botón “x”.
-  :4.1.1 Se regresa a la página de consultar el historial de pagos de matrícula. El CU termina.
+4-A. El actor presiona el botón “x”.
+:A1. Se regresa a la página de consultar el historial de pagos de matrícula. El CU termina.
 |-
 |}
 {|
@@ -638,8 +639,8 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-4.1 El actor presiona el botón “x”.
-  :4.1.1 Se regresa a la página de consultar el historial de pagos de eventos. El CU termina.
+4-A. El actor presiona el botón “x”.
+:A1. Se regresa a la página de consultar el historial de pagos de eventos. El CU termina.
 |-
 |}
 {|
@@ -673,8 +674,8 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-4.1 El actor presiona el botón “x”.
-  :4.1.1 Se regresa a la página de consultar horario. El CU termina.
+4-A. El actor presiona el botón “x”.
+:A1. Se regresa a la página de consultar horario. El CU termina.
 |-
 |}
 {|
@@ -708,24 +709,28 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-4.1 El evento es una competencia
-  :4.1.1 El sistema mostrará fecha, horario y locación de la competencia.
-  :4.1.2 El actor presiona el botón “x” para cerrar la ventana.
-  :4.1.3 Se regresa a la página de consultar el historial de eventos inscritos. El CU termina.
-:4.2 El evento es un seminario
-  :4.2.1 El sistema mostrará fecha, horario y locación del seminario.
-  :4.2.2 El actor presiona el botón “x” para cerrar la ventana.
-  :4.2.3 Se regresa a la página de consultar el historial de eventos inscritos. El CU termina.
-:4.3 El evento es un entrenamiento especial
-  :4.3.1 El sistema mostrará fecha, horario, profesor y el salón del entrenamiento.
-  :4.3.2 El actor presiona el botón “x” para cerrar la ventana.
-  :4.3.3 Se regresa a la página de consultar el historial de eventos inscritos. El CU termina.
-:4.4 El evento es cualquier otro caso
-  :4.4.1 El sistema mostrará fecha, horario y locación.
-  :4.4.2 El actor presiona el botón “x” para cerrar la ventana.
-  :4.4.3 Se regresa a la página de consultar el historial de eventos inscritos. El CU termina.
+3-A. El evento es una competencia
+:A1. El sistema mostrará fecha, horario y locación de la competencia.
+:A2. El actor presiona el botón “x” para cerrar la ventana.
+:A3. Se regresa a la página de consultar el historial de eventos inscritos. El CU termina.
+3-B. El evento es un seminario 
+:B1. El sistema mostrará fecha, horario y locación del seminario.
+:B2. El actor presiona el botón “x” para cerrar la ventana.
+:B3. Se regresa a la página de consultar el historial de eventos inscritos. El CU termina.
+3-C. El evento es un entrenamiento especial
+:C1. El sistema mostrará fecha, horario, profesor y el salón.
+:C2. El actor presiona el botón “x” para cerrar la ventana.
+:C3. Se regresa a la página de consultar el historial de eventos inscritos. El CU termina.
+3-D. El evento es cualquier otro caso
+:D1. El sistema mostrará fecha, horario y locación.
+:D2. El actor presiona el botón “x” para cerrar la ventana.
+:D3. Se regresa a la página de consultar el historial de eventos inscritos. El CU termina.
 |-
 |}
+
+
+
+
 ==Módulo 12==
 ===Gestión de Competencias===
 Este módulo se encargara de gestionar la creación, modificación y eliminación de competencias.
