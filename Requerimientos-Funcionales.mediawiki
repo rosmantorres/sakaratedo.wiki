@@ -829,6 +829,65 @@ Este módulo se encarga de gestionar los reportes del sistema .
 |}
 
 {|
+{|
+!ID Requerimiento
+|SKD_RF_13_8
+|-
+!Requerimiento
+|El sistema deberá mostrar un reporte de los dojos asociados (nombre, ubicación,teléfonos,lista de instructores).
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_13_9
+|-
+!Requerimiento
+|El sistema deberá generar un reporte de inventario de accesorios y vestimenta disponibles. 
+
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_13_10
+|-
+!Requerimiento
+|El sistema deberá generar un reporte por cada kyu su programa tecnico necesario incluyendo técnicas de ataque, defensa, kata.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_13_11
+|-
+!Requerimiento
+|El sistema deberá generar un reporte Reporte de Asistencia de los atletas (no se porq es como de la parte de atleta) o por curso.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_13_12
+|-
+!Requerimiento
+|Se podrán descargar las planillas para las evaluaciones para cada kyu.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+|}
+
+{|
 
 
 ==Módulo 14==
