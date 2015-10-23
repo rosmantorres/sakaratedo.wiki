@@ -37,7 +37,7 @@ Este modulo se encarga de gestionar las Organizaciones Mundiales.
 |SKD_RF_3_1
 |-
 !Requerimiento
-|El Sistema proporcionara un menú inicial donde se encuentre el nombre de las organizaciones divididas según los estados del país.
+|El Sistema deberá proporcionar un menú inicial donde se encuentre el nombre de las organizaciones divididas según los estados del país.
 |-
 !Prioridad del Requerimiento
 |Alta.
@@ -48,7 +48,7 @@ Este modulo se encarga de gestionar las Organizaciones Mundiales.
 |SKD_RF_3_2
 |-
 !Requerimiento
-|El Sistema proporcionara un formulario donde se mostrara la información correspondiente a la organización seleccionada detallando el nombre, la dirección base, teléfonos, emails y nombres del administrador.
+|El Sistema deberá proporcionar un formulario donde se mostrara la información correspondiente a la organización seleccionada detallando el nombre, la dirección base, teléfonos, emails y nombres del administrador.
 |-
 !Prioridad del Requerimiento
 |Alta.
@@ -59,7 +59,7 @@ Este modulo se encarga de gestionar las Organizaciones Mundiales.
 |SKD_RF_3_3
 |-
 !Requerimiento
-|El Sistema contara con un listado de visualización para el usuario de la técnica (Kata) que cada una de las organizaciones apruebe.
+|El Sistema deberá contar con un listado de visualización para el usuario de la técnica (Kata) que cada una de las organizaciones apruebe.
 |-
 !Prioridad del Requerimiento
 |Alta.
@@ -108,7 +108,7 @@ Este modulo se encarga de gestionar las cintas por organizaciones.
 |SKD_RF_5_1
 |-
 !Requerimiento
-|El Sistema permitirá la visualización y búsqueda de cintas por organización.
+|El Sistema deberá permitir la visualización y búsqueda de cintas por organización.
 |-
 !Prioridad del Requerimiento
 |Alta.
@@ -119,7 +119,7 @@ Este modulo se encarga de gestionar las cintas por organizaciones.
 |SKD_RF_5_2
 |-
 !Requerimiento
-|El Sistema dictara la clasificación general por rango que debe tener cada cinta por organización.
+|El Sistema deberá dictar la clasificación general por rango que debe tener cada cinta por organización.
 |-
 !Prioridad del Requerimiento
 |Alta.
@@ -130,7 +130,7 @@ Este modulo se encarga de gestionar las cintas por organizaciones.
 |SKD_RF_5_3
 |-
 !Requerimiento
-|El administrador del sistema podrá modificar las cintas, rangos, descripción.
+|El sistema deberá permitir al administrador modificar las cintas, rangos, descripción.
 |-
 !Prioridad del Requerimiento
 |Alta.
@@ -141,7 +141,7 @@ Este modulo se encarga de gestionar las cintas por organizaciones.
 |SKD_RF_5_4
 |-
 !Requerimiento
-|El Sistema permitirá al administrador añadir nuevas cintas.
+|El Sistema deberá permitir al administrador añadir nuevas cintas.
 |-
 !Prioridad del Requerimiento
 |Alta.
@@ -152,7 +152,7 @@ Este modulo se encarga de gestionar las cintas por organizaciones.
 |SKD_RF_5_5
 |-
 !Requerimiento
-|El Sistema permitirá al administrador la eliminación de cintas.
+|El Sistema deberá permitir al administrador la eliminación de cintas.
 |-
 !Prioridad del Requerimiento
 |Alta.
