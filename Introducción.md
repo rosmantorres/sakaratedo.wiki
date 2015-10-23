@@ -27,6 +27,9 @@ El sistema de este proyecto de software tiene como nombre **SA-KARATEDO**, el cu
 |Alejandro Garcia |      |    |
 |Enrique Nichols|   |  |
 |Robert Galeano|    |    |
+|Boris Treccani| Gestion de restricciones de cintas y eventos   |  8  |
+|Istvan Bokor| Gestion de restricciones de cintas y eventos   |  8  |
+|Cesar Rodriguez| Gestion de restricciones de cintas y eventos   |  8  |
 |German Pérez |   Gestión de Tipos de eventos y Horarios  |  9   |
 | Miguel Graterol | Gestión de Tipos de eventos y Horarios  |  9   |
 |Jorge Gómez   | Gestión de Asistencia a Eventos - Gestión de Resultados de Competencias | 10 - 11 |
