@@ -459,7 +459,7 @@ Este módulo se encargara de gestionar la visualizacion, creación, modificació
 Este módulo se encarga de mostrar información de interés a los atletas.
 {|
 !Caso de Uso
-|SKD_CU_7_1_1 Consultar la organización y dojo a la que pertenece el atleta
+|SKD_CU_7_1_1 Consultar la organización y dojo.
 |-
 !Precondición
 |*Conexión de red
@@ -492,7 +492,7 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |}
 {|
 !Caso de Uso
-|SKD_CU_7_2_2 Consultar el historial de asistencia a competencias del atleta.
+|SKD_CU_7_2_2 Consultar el historial de asistencia a competencias.
 |-
 !Precondición
 |*Conexión de red
@@ -527,7 +527,7 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |}
 {|
 !Caso de Uso
-|SKD_CU_7_3_3 Consultar el historial de las cintas del atleta
+|SKD_CU_7_3_3 Consultar el historial de las cintas.
 |-
 !Precondición
 |*Conexión de red
@@ -562,7 +562,7 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |}
 {|
 !Caso de Uso
-|SKD_CU_7_4_4 Consultar el historial de los pagos de matrícula del atleta.
+|SKD_CU_7_4_4 Consultar el historial de los pagos de matrícula.
 |-
 !Precondición
 |*Conexión de red
@@ -632,7 +632,7 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |}
 {|
 !Caso de Uso
-|SKD_CU_7_6_6 Consultar el horario de práctica del atleta
+|SKD_CU_7_6_6 Consultar el horario de práctica.
 |-
 !Precondición
 |*Conexión de red
@@ -666,7 +666,7 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |}
 {|
 !Caso de Uso
-|SKD_CU_7_7_7 Consultar el historial de las competencias inscritas del atleta.
+|SKD_CU_7_7_7 Consultar el historial de las competencias inscritas.
 |-
 !Precondición
 |*Conexión de red
