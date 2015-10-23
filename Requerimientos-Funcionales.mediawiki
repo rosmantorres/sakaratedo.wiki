@@ -1021,7 +1021,7 @@ Este módulo se encarga de la gestión de los implementos deportivos en el inven
 |SKD_RF_15_04
 |-
 !Requerimiento
-|El sistema podrá buscar los implementos por descripción.                                                                      
+|El sistema deberá buscar los implementos por descripción.                                                                      
 |-
 !Prioridad del Requerimiento
 |Alta.
@@ -1032,7 +1032,7 @@ Este módulo se encarga de la gestión de los implementos deportivos en el inven
 |SKD_RF_15_05
 |-
 !Requerimiento
-|El sistema deberá mostrar la cantidad de los implementos deportivos que posee según la ubicación(DOJO).                                                                     
+|El sistema deberá mostrar la cantidad de los implementos deportivos que posee según la ubicación (Dojo).                                                                     
 |-
 !Prioridad del Requerimiento
 |Alta.
@@ -1065,7 +1065,7 @@ Este módulo se encarga de la gestión de los implementos deportivos en el inven
 |SKD_RF_15_08
 |-
 !Requerimiento
-|Los usuarios pueden consultar la información de los implementos que se encuentran en el inventario.                                                                
+|El sistema deberá consultar la información de los implementos que se encuentran en el inventario.                                                                
 |-
 !Prioridad del Requerimiento
 |Alta.
