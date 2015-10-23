@@ -506,21 +506,35 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |*Atleta.
 |-
 !Disparador 
-| El actor selecciona la opción de “Usuarios” → “Consulta Atletas” →  “Consultar Eventos” → “Eventos Asistidos”.
+| El actor selecciona la opción de “Usuarios” → “Consulta Atletas” →  “Consultar Eventos” → “Consultar Eventos Asistidos”.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
 #El actor selecciona la opción de “Usuarios” → “Consulta Atletas” →  “Consultar Eventos” → “Eventos Asistidos”.
-#El sistema despliega una lista con todos eventos asistidos del atleta cargadas.
+#El sistema despliega una lista con todos los eventos asistidos del atleta cargados.
 #El actor presiona en el evento que desea consultar el botón de información “i”.
-#El sistema muestra los datos del evento, como fecha, locación, contrincante y lugar que ocupo el atleta en la misma. El CU termina.
+#El sistema muestra los datos del evento. El CU termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-4.1 El actor presiona el botón “x”.
-4.1.1 Se regresa a la página de consultar el historial de asistencia a eventos. El CU termina.
+4.1 El evento es una competencia
+  4.1.1 El sistema mostrará fecha, horario, locación, contrincante y posición del atleta en la competencia.
+  4.1.2 El actor presiona el botón “x” para cerrar la ventana.
+  4.1.3 Se regresa a la página de consultar el historial de asistencia a eventos. El CU termina.
+4.2 El evento es un seminario
+  4.2.1 El sistema mostrará fecha, horario y locación del seminario.
+  4.2.2 El actor presiona el botón “x” para cerrar la ventana.
+  4.2.3 Se regresa a la página de consultar el historial de asistencia a eventos. El CU termina.
+4.3 El evento es un entrenamiento especial
+  4.3.1 El sistema mostrará fecha, horario, profesor y el salón.
+  4.3.2 El actor presiona el botón “x” para cerrar la ventana.
+  4.3.3 Se regresa a la página de consultar el historial de asistencia a eventos. El CU termina.
+4.4 El evento es cualquier otro caso
+  4.4.1 El sistema mostrará fecha, horario y locación.
+  4.4.2 El actor presiona el botón “x” para cerrar la ventana.
+  4.4.3 Se regresa a la página de consultar el historial de asistencia a eventos. El CU termina.
 |-
 |}
 {|
@@ -555,7 +569,7 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |-
 |colspan="2"|
 4.1 El actor presiona el botón “x”.
-4.1.1 Se regresa a la página de consultar el historial de asistencia a eventos. El CU termina.
+  :4.1.1 Se regresa a la página de consultar el historial de asistencia a eventos. El CU termina.
 |-
 |}
 {|
@@ -590,7 +604,7 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |-
 |colspan="2"|
 4.1 El actor presiona el botón “x”.
-4.1.1 Se regresa a la página de consultar el historial de pagos de matrícula. El CU termina.
+  :4.1.1 Se regresa a la página de consultar el historial de pagos de matrícula. El CU termina.
 |-
 |}
 {|
@@ -625,7 +639,7 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |-
 |colspan="2"|
 4.1 El actor presiona el botón “x”.
-4.1.1 Se regresa a la página de consultar el historial de pagos de eventos. El CU termina.
+  :4.1.1 Se regresa a la página de consultar el historial de pagos de eventos. El CU termina.
 |-
 |}
 {|
@@ -646,21 +660,21 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |*Atleta.
 |-
 !Disparador 
-| El actor selecciona la opción de “Usuarios” → “Consulta Atletas” → “Consultar Mi Horario”.
+| El actor selecciona la opción de “Usuarios” → “Consulta Atletas” → “Consultar Mis Practicas”.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El actor selecciona la opción de “Usuarios” → “Consulta Atletas” → “Consultar Mi Horario”.
-#El sistema despliega una lista con todos los horarios de clases inscritas del atleta.
-#El actor presiona en el horario que desea consultar el botón de información “i”.
-#El sistema despliega los datos de los horarios de práctica, como el profesor que imparte la práctica, la hora, los días y el salón. El CU termina.
+#El actor selecciona la opción de “Usuarios” → “Consulta Atletas” → “Consultar Mis Practicas”.
+#El sistema despliega una lista con todas las prácticas inscritas del atleta.
+#El actor presiona en la práctica que desea consultar el botón de información “i”.
+#El sistema despliega los datos de la práctica, como el profesor que la imparte, la hora, los días y el salón. El CU termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
 4.1 El actor presiona el botón “x”.
-4.1.1 Se regresa a la página de consultar horario. El CU termina.
+  :4.1.1 Se regresa a la página de consultar horario. El CU termina.
 |-
 |}
 {|
@@ -681,25 +695,37 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |*Atleta.
 |-
 !Disparador 
-| El actor selecciona la opción de “Usuarios” → “Consulta Atletas” → “Consultar Eventos” → “Eventos Inscritos”.
+| El actor selecciona la opción de “Usuarios” → “Consulta Atletas” → “Consultar Eventos” → “Consultar Eventos Inscritos”.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El actor selecciona la opción de “Usuarios” → “Consulta Atletas” → “Consultar Eventos” → “Eventos Inscritos”.
+#El actor selecciona la opción de “Usuarios” → “Consulta Atletas” → “Consultar Eventos” → “Consultar Eventos Inscritos”.
 #El sistema despliega una lista con todos los eventos inscritos del atleta cargados.
 #El actor presiona en el evento inscrito que desea consultar el botón de información “i”.
-#El sistema muestra los datos de la competencia, como fecha, hora y locación. El CU termina.
+#El sistema muestra los datos del evento. El CU termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-4.1 El actor presiona el botón “x”.
-4.1.1 Se regresa a la página de consultar horario. El CU termina.
+4.1 El evento es una competencia
+  :4.1.1 El sistema mostrará fecha, horario y locación de la competencia.
+  :4.1.2 El actor presiona el botón “x” para cerrar la ventana.
+  :4.1.3 Se regresa a la página de consultar el historial de eventos inscritos. El CU termina.
+:4.2 El evento es un seminario
+  :4.2.1 El sistema mostrará fecha, horario y locación del seminario.
+  :4.2.2 El actor presiona el botón “x” para cerrar la ventana.
+  :4.2.3 Se regresa a la página de consultar el historial de eventos inscritos. El CU termina.
+:4.3 El evento es un entrenamiento especial
+  :4.3.1 El sistema mostrará fecha, horario, profesor y el salón del entrenamiento.
+  :4.3.2 El actor presiona el botón “x” para cerrar la ventana.
+  :4.3.3 Se regresa a la página de consultar el historial de eventos inscritos. El CU termina.
+:4.4 El evento es cualquier otro caso
+  :4.4.1 El sistema mostrará fecha, horario y locación.
+  :4.4.2 El actor presiona el botón “x” para cerrar la ventana.
+  :4.4.3 Se regresa a la página de consultar el historial de eventos inscritos. El CU termina.
 |-
 |}
-
-
 ==Módulo 12==
 ===Gestión de Competencias===
 Este módulo se encargara de gestionar la creación, modificación y eliminación de competencias.
