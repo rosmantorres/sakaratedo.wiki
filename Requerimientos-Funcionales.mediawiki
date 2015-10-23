@@ -981,14 +981,14 @@ Este modulo se encargará de gestionar las planillas de inscripción, retiro, va
 
 ==Módulo 15==
 ===Módulo para la gestión de inventario===
-Este módulo se encarga de la gestión de los implementos deportivos en el inventario. 
+Este módulo se encarga de la gestión de los implementos en el inventario. 
 
 {|
 !ID Requerimiento
 |SKD_RF_15_01
 |-
 !Requerimiento
-|El sistema deberá permitir agregar implementos deportivos.                                                                        
+|El sistema deberá permitir agregar implementos.                                                                        
 |-
 !Prioridad del Requerimiento
 |Alta.
@@ -999,7 +999,7 @@ Este módulo se encarga de la gestión de los implementos deportivos en el inven
 |SKD_RF_15_02
 |-
 !Requerimiento
-|El sistema deberá permitir modificar implementos deportivos.                                                                        
+|El sistema deberá permitir modificar implementos.                                                                        
 |-
 !Prioridad del Requerimiento
 |Alta.
@@ -1010,7 +1010,7 @@ Este módulo se encarga de la gestión de los implementos deportivos en el inven
 |SKD_RF_15_03
 |-
 !Requerimiento
-|El sistema deberá permitir eliminar implementos deportivos.                                                                       
+|El sistema deberá permitir eliminar implementos.                                                                       
 |-
 !Prioridad del Requerimiento
 |Alta.
@@ -1032,7 +1032,7 @@ Este módulo se encarga de la gestión de los implementos deportivos en el inven
 |SKD_RF_15_05
 |-
 !Requerimiento
-|El sistema deberá mostrar la cantidad de los implementos deportivos que posee según la ubicación (Dojo).                                                                     
+|El sistema deberá mostrar la cantidad de los implementos que posee según la ubicación (Dojo).                                                                     
 |-
 !Prioridad del Requerimiento
 |Alta.
