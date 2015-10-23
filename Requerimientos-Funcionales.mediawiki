@@ -232,6 +232,197 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |Alta.
 |}
 
+==Módulo 8==
+===Gestión de Restriccion de Cintas y Eventos===
+Este modulo se encarga de gestionar las restricciones con sus respectivos para los distintos tipos de eventos que se pueden. Tambien gestiona las condiciones de para el ascenso de cinta y unidades de codigo para la validacion de restricciones.
+
+{|
+!ID Requerimiento
+|SKD_RF_8_1
+|-
+!Requerimiento
+|El sistema debera crear restricciones para los horarios de practicas regulares de los atletas de un dojo con los parametros de rango minimo, rango maximo, edad minima, edad maxima, sexo.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_8_2
+|-
+!Requerimiento
+|El sistema debera consultar los parametros de restriccion (rango minimo, rango maximo, edad minima, edad maxima, sexo) relacionado con los horarios de practicas regulares de los atletas de un dojo.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_8_3
+|-
+!Requerimiento
+|El sistema debera modificar los parametros de restriccion (rango minimo, rango maximo, edad minima, edad maxima, sexo) relacionada a los horarios de practicas regulares de los atletas de un dojo.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_8_4
+|-
+!Requerimiento
+|El sistema debera eliminar las restricciones asociadas (con sus parametros) a un horario regular de los atletas de un dojo.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_8_5
+|-
+!Requerimiento
+|El sistema debera crear las restricciones para sesiones especiales de practica con los parametros: rango minimo, rango maximo, edad minima, edad maxima, sexo, categoria.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_8_6
+|-
+!Requerimiento
+|El sistema debera consultar las restricciones con sus parametros de rango minimo, rango maximo, edad minima, edad maxima, sexo.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_8_7
+|-
+!Requerimiento
+|El sistema debera modificar las restricciones con sus parametros de rango minimo, rango maximo, edad minima, edad maxima, sexo.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_8_8
+|-
+!Requerimiento
+|El sistema debera eliminar las restricciones con sus parametros de rango minimo, rango maximo, edad minima, edad maxima, sexo.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_8_9
+|-
+!Requerimiento
+|El sistema debera crear restricciones de eventos con los parametros: rango minimo, rango maximo, edad minima, edad maxima, sexo, categoria.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_8_10
+|-
+!Requerimiento
+|El sistema debera consultar restricciones de eventos y sus parametros: rango minimo, rango maximo, edad minima, edad maxima, sexo, categoria.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_8_11
+|-
+!Requerimiento
+|El sistema debera modificar restricciones de eventos y sus parametros: rango minimo, rango maximo, edad minima, edad maxima, sexo, categoria.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_8_12
+|-
+!Requerimiento
+|El sistema debera eliminar restricciones de eventos y sus parametros: rango minimo, rango maximo, edad minima, edad maxima, sexo, categoria.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_8_13
+|-
+!Requerimiento
+|El sistema debera crear restricciones de avance de cinta.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_8_14
+|-
+!Requerimiento
+|El sistema debera modificar restricciones de avance de cinta.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_8_15
+|-
+!Requerimiento
+|El sistema debera filtrar atletas dados los parametros del evento u horario, sexo, rango de cintas y rango de edades.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_8_16
+|-
+!Requerimiento
+|El sistema debera filtrar para competencias a los atletas segun los parametros de categoria, rango de cinta, rango de sexo y rango de edades.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_8_17
+|-
+!Requerimiento
+|El sistema debera filtrar para evento de pase de cintas los atletas que cumplan los requisitos minimos de meses, puntajes y horas docentes.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
 ==Módulo 9==
 ===Gestión de Tipos de Eventos y Horarios===
 Este modulo se encarga de gestionar los diferentes tipos de eventos que se pueden crear con su respectivo horario 
