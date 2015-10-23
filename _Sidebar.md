@@ -16,6 +16,7 @@
    + [MÓDULO 3][requerimientosmodulo3]
    + [MÓDULO 5][requerimientosmodulo5]
    + [MÓDULO 7][requerimientosmodulo7]
+   + [MÓDULO 8][requerimientosmodulo8]
    + [MÓDULO 12][requerimientosmodulo12]
    + [MODULO 13][requerimientosmodulo13]
    + [MÓDULO 14][requerimientosmodulo14]
@@ -26,9 +27,11 @@
 * [Casos de uso][casosuso]
    + [Especificación de Estándares][estandarcasosuso]
    + [MÓDULO 7][casosusomodulo7]
+   + [MÓDULO 8][casosusomodulo8]
    + [MÓDULO 14][casosusomodulo14]
 * [Diagramas de Caso de Uso][diagramasuso]
    + [MÓDULO 7][diagramasusomodulo7]
+   + [MÓDULO 8][casosusomodulo8]
    + [MÓDULO 14][diagramasusomodulo14]
 
 [intro]: https://github.com/rosmantorres/sakaratedo/wiki/Introducci%C3%B3n
