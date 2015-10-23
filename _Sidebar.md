@@ -27,11 +27,9 @@
 * [Casos de uso][casosuso]
    + [Especificación de Estándares][estandarcasosuso]
    + [MÓDULO 7][casosusomodulo7]
-   + [MÓDULO 8][casosusomodulo8]
    + [MÓDULO 14][casosusomodulo14]
 * [Diagramas de Caso de Uso][diagramasuso]
    + [MÓDULO 7][diagramasusomodulo7]
-   + [MÓDULO 8][casosusomodulo8]
    + [MÓDULO 14][diagramasusomodulo14]
 
 [intro]: https://github.com/rosmantorres/sakaratedo/wiki/Introducci%C3%B3n
@@ -56,6 +54,7 @@
 [requerimientosmodulo3]: https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#m%C3%B3dulo-3
 [requerimientosmodulo5]: https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#m%C3%B3dulo-5
 [requerimientosmodulo7]: https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#m%C3%B3dulo-7
+[requerimientosmodulo8]: https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#m%C3%B3dulo-8
 [requerimientosmodulo12]: https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#m%C3%B3dulo-12
 [requerimientosmodulo13]: https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#m%C3%B3dulo-13
 [requerimientosmodulo14]:https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#m%C3%B3dulo-14
