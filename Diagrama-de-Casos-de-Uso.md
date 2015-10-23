@@ -4,6 +4,11 @@ A continuación se muestran los diagramas de Caso de Uso por módulo:
 ###(Caso de Uso)
 [ ![Diagrama de Caso de Uso Modulo (Número de Módulo)](http://i.imgur.com/(Imagen Exportada de imgur.com) =300x) ](http://imgur.com/(Imagen Exportada de imgur.com)) 
 
+##Módulo 7
+###Consulta para los atletas.
+[ ![Diagrama de Caso de Uso Modulo 7](http://i.imgur.com/6XmyzJj.png?1 =300x) ] (http://i.imgur.com/6XmyzJj.png?1)
+
+
 ##Módulo 10
 ###Gestión de Asistencias a Eventos.
 [ ![Diagrama de Caso de Uso Modulo 10](http://i.imgur.com/kNsV7Bs.jpg) ](http://i.imgur.com/kNsV7Bs.jpg)
