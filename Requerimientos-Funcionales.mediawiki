@@ -176,7 +176,7 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |SKD_RF_7_2
 |-
 !Requerimiento
-|El Sistema deberá consultar el historial de asistencia a competencias del atleta.	
+|El Sistema deberá consultar el historial de asistencia a eventos del atleta.	
 |-
 !Prioridad del Requerimiento
 |Alta.
@@ -206,7 +206,7 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |SKD_RF_7_5
 |-
 !Requerimiento
-|El Sistema deberá consultar el historial de pagos para competencias del atleta.
+|El Sistema deberá consultar el historial de pagos para eventos del atleta.
 |-
 !Prioridad del Requerimiento
 |Alta.
@@ -226,7 +226,7 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |SKD_RF_7_7
 |-
 !Requerimiento
-|El Sistema deberá consultar el historial de las competencias inscritas del atleta.
+|El Sistema deberá consultar el historial de los eventos inscritos del atleta.
 |-
 !Prioridad del Requerimiento
 |Alta.
