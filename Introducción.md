@@ -21,6 +21,9 @@ El sistema de este proyecto de software tiene como nombre **SA-KARATEDO**, el cu
 |Maria Vargas|       |    |
 | Scheryl Palencia  |   | |
 | Alberto Da Silva |    |   |
+| Jessika Daboin | Módulo de Gestión de Dojos     | 4 |
+| José García | Módulo de Gestión de Dojos     | 4 |
+| Javier Medina | Módulo de Gestión de Dojos     | 4 |
 | Leopoldo Mirabal| Módulo de reportes      | 13 |
 |Eduardo Pacheco| Módulo de reportes |13 |
 |Rose Gómez| Módulo de reportes     | 13 |
