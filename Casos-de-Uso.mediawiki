@@ -1984,6 +1984,47 @@ Este módulo se encarga de la gestión de implementos deportivos en el inventari
 |-
 |}
 
+
+{|
+!Caso de Uso
+|SDK_CU_15_02_02 Modificar implemento deportivo.
+|-
+!Precondición
+|El usuario debe haber iniciado sesión en el sistema.
+|-
+!Condición Final de Éxito
+|El implemento deportivo ha sido modificado exitosamente.
+|-
+!Condición Final de Fallo
+|El implemento deportivo no se ha modificado exitosamente. 
+|-
+!Actor Primario
+|*(Actor(es))
+|-
+!Disparador 
+|El actor le da click al botón de modificar. 
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El actor selecciona la opción “Mercancía” → “Inventario”.
+#El actor selecciona el Dojo con su ubicación de preferencia.
+#El sistema despliega una lista con todo el inventario solicitado en un Dojo, mostrando el nombre, tipo, talla, color, cantidad, precio, monto total(cantidad*precio) del implemento deportivo.
+#El actor presiona el botón “Modificar” identificado con el icono de un lápiz.
+#El actor modifica la información necesaria del implemento deportivo.
+#El sistema valida que todos los campos introducidos por el actor sean correctos y se modifica el implemento deportivo en la base de datos. Se muestra un mensaje de operación exitosa. El actor es redireccionado a la pantalla de inventario.El Caso de Uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+4-A. El actor ha presionado el botón de "Cancelar".
+:A1. El actor es redireccionado a la pantalla de consultar inventario. El Caso de Uso termina.
+5-A. El actor no ha ingresado algún valor en los campos de modificación.
+:A1. A1. El sistema despliega una notificación indicando que los campos no deben estar  vacíos.  El Caso de Uso Termina.      
+|-
+|}
+
+
 {|
 !Caso de Uso
 |SDK_CU_15_03_03 Eliminar implemento deportivo.
@@ -2018,10 +2059,44 @@ Este módulo se encarga de la gestión de implementos deportivos en el inventari
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-3-A. El actor ha presionado el botón de "Cancelar".
+6-A. El actor ha presionado el botón de "Cancelar".
 :A1. El actor es redireccionado a la pantalla de consultar inventario. El Caso de Uso termina.
 |-
 |}
+
+
+{|
+!Caso de Uso
+|SDK_CU_15_08_04 Consultar implemento deportivo.
+|-
+!Precondición
+|El usuario debe haber iniciado sesión en el sistema.
+|-
+!Condición Final de Éxito
+|El implemento deportivo ha sido consultado exitosamente.
+|-
+!Condición Final de Fallo
+|No se ha podido consultar el implemento deportivo.
+|-
+!Actor Primario
+|*(Actor(es))
+|-
+!Disparador 
+|El actor le da click al botón de consultar.  
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El actor selecciona la opción “Mercancía” → “Inventario”.
+#El actor selecciona el  “Dojo” a consultar.
+#El sistema despliega una lista con todo el inventario del Dojo seleccionado, mostrando el nombre, tipo, marca, talla, color, cantidad, precio, monto total(cantidad*precio) del implemento deportivo.El Caso de Uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+|-
+|}
+
 
 ==Modulo 16==
 ===Módulo para la gestión de compra===
