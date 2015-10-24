@@ -13,6 +13,7 @@
    + [Asunciones y Dependencias][asunciones]
 * [Requerimientos Funcionales][requerimientosfuncionales]
    + [Especificación de Estándares][estandarrf]
+   + [MÓDULO 6][requerimientosmodulo6]
    + [MÓDULO 12][requerimientosmodulo12]
 * [Requerimientos No Funcionales][requerimientosnofuncionales]
    + [Especificación de Estándares][estandarrnf]
@@ -39,6 +40,7 @@
 
 [requerimientosfuncionales]: https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales
 [estandarrf]: https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#especificaci%C3%B3n-de-est%C3%A1ndares
+[requerimientosmodulo6]: https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#m%C3%B3dulo-6
 [requerimientosmodulo12]: https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#m%C3%B3dulo-12
 
 [requerimientosnofuncionales]: https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-No-Funcionales
