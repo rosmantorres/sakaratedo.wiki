@@ -15,6 +15,7 @@
    + [Especificación de Estándares][estandarrf]
    + [MÓDULO 3][requerimientosmodulo3]
    + [MÓDULO 5][requerimientosmodulo5]
+   + [MÓDULO 6][requerimientosmodulo5]
    + [MÓDULO 7][requerimientosmodulo7]
    + [MÓDULO 8][requerimientosmodulo8]
    + [MÓDULO 9][requerimientosmodulo9]
@@ -22,7 +23,6 @@
    + [MODULO 13][requerimientosmodulo13]
    + [MÓDULO 14][requerimientosmodulo14]
    + [MÓDULO 16][requerimientosmodulo16]
-   
 * [Requerimientos No Funcionales][requerimientosnofuncionales]
    + [Especificación de Estándares][estandarrnf]
 * [Casos de uso][casosuso]
