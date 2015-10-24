@@ -70,6 +70,7 @@
 
 [casosuso]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso
 [estandarcasosuso]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#especificaci%C3%B3n-de-est%C3%A1ndares
+[casosusomodulo6]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#m%C3%B3dulo-6
 [casosusomodulo7]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#m%C3%B3dulo-7
 [casosusomodulo14]:https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#modulo-14
 [casosusomodulo16]: https://github.com/rosmantorres/sakaratedo/wiki/M%C3%93DULO-16:-Casos-De-Uso
