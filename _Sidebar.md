@@ -15,7 +15,7 @@
    + [Especificación de Estándares][estandarrf]
    + [MÓDULO 3][requerimientosmodulo3]
    + [MÓDULO 5][requerimientosmodulo5]
-   + [MÓDULO 6][requerimientosmodulo5]
+   + [MÓDULO 6][requerimientosmodulo6]
    + [MÓDULO 7][requerimientosmodulo7]
    + [MÓDULO 8][requerimientosmodulo8]
    + [MÓDULO 9][requerimientosmodulo9]
