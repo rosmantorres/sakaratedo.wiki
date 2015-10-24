@@ -27,6 +27,7 @@
    + [Especificación de Estándares][estandarrnf]
 * [Casos de uso][casosuso]
    + [Especificación de Estándares][estandarcasosuso]
+   + [MÓDULO 6][casosusomodulo6]
    + [MÓDULO 7][casosusomodulo7]
    + [MÓDULO 14][casosusomodulo14]
 * [Diagramas de Caso de Uso][diagramasuso]
