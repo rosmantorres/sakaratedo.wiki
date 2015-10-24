@@ -37,9 +37,9 @@ El sistema de este proyecto de software tiene como nombre **SA-KARATEDO**, el cu
 | Miguel Graterol | Gestión de Tipos de eventos y Horarios  |  9   |
 |Jorge Gómez   | Gestión de Asistencia a Eventos - Gestión de Resultados de Competencias | 10 - 11 |
 |Andreina Betancourt| Gestión de Asistencia a Eventos - Gestión de Resultados de Competencias | 10 - 11 |
-| Armando Hernández|     |     |
-|Alexandra Pérez  |   |  |
-|Jose Andara |     |    |
+| Armando Hernández| Gestión de inventario    |  15   |
+|Alexandra Pérez  | Gestión de inventario  | 15 |
+|Jose Andara | Gestión de inventario    |  15  |
 |Minerva Verdugo| Gestión de compra    |  16| 
 |Sandra Villamizar| Gestión de compra      |     16|
 |Teddy Sears | Gestión de compra  |  16| 
