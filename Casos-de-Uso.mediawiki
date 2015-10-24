@@ -737,7 +737,8 @@ Este módulo se encargara de gestionar los tipos de eventos y los horarios de lo
 |SKD_CU_9_1_1 Crear Evento
 |-
 !Precondición
-|El usuario tiene que estar registrado en el sistema como administrador y tener que haber ingresado al mismo.
+|*Iniciar Sesión.
+*Registrar Organización.
 |-
 !Condición Final de Éxito
 |Evento creado. Se guarda en la base de datos.
