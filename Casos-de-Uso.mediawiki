@@ -728,7 +728,74 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |-
 |}
 
+==Módulo 9==
+===Gestión de Tipos de Eventos y Horarios===
+Este módulo se encargara de gestionar los tipos de eventos y los horarios de los mismos.
 
+{|
+!Caso de Uso
+|SKD_CU_9_1_1 Crear Evento
+|-
+!Precondición
+|El usuario tiene que estar registrado en el sistema como administrador y tener que haber ingresado al mismo.
+|-
+!Condición Final de Éxito
+|Evento creado. Se guarda en la base de datos.
+|-
+!Condición Final de Fallo
+|No se pudo crear el Evento ni guardarlo
+|-
+!Actor Primario
+|
+Administrador.
+|-
+!Disparador
+|Seleccionar la opción Gestión de Eventos → Crear Evento
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El Administrador selecciona la opción Gestión de Eventos→ Crear Evento
+#El sistema despliega la interfaz de creación de eventos
+#El Administrador ingresa los datos para crear el evento (Tipo de evento, nombre del evento, ubicación, fecha inicio y fecha fin y una breve Descripción del mismo).
+#El administrador presiona el botón enviar, el sistema valida que todos los campos del formulario están llenos y correctos (no poseen caracteres especiales), se registra el evento en la base de datos. El caso de uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+3-A El administrador envía el formulario de creación de eventos con el campo de tipo de evento vacío
+:A1 Se despliega un mensaje de error.
+:A2 Vuelve al paso 2. 
+
+3-B El administrador envía el formulario de creación de eventos con el campo de nombre del evento vacío
+:B1 Se despliega un mensaje de error.
+:B2 Vuelve al paso 2. El caso de uso termina
+
+3-C El administrador envía el formulario de creación de eventos con el campo descripción vacío
+:C1 Se despliega un mensaje de error.
+:C2 Vuelve al paso 2. 
+
+3-D El administrador envía el formulario de creación de eventos con el campo Ubicación vacío
+:D1 Se despliega un mensaje de error.
+:D2 Vuelve al paso 2.
+
+3-F El administrador envía el formulario de creación de eventos con el campo Ubicación vacío
+:F1 Se despliega un mensaje de error.
+:F2 Vuelve al paso 2.
+
+3-G El administrador envía el formulario de creación de eventos con el campo fecha inicio vacío
+:G1 Se despliega un mensaje de error.
+:G2 Vuelve al paso 2.
+
+3-H El administrador envía el formulario de creación de eventos con el campo fecha fin vacío
+:H1 Se despliega un mensaje de error.
+:H2 Vuelve al paso 2.
+
+4-A El administrador presiona el botón cancelar
+:A1 Vuelta al paso 2. El caso de uso termina.
+|-
+|}
+<br>
 
 
 ==Módulo 12==
