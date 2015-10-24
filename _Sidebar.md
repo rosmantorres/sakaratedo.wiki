@@ -54,6 +54,7 @@
 [estandarrf]: https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#especificaci%C3%B3n-de-est%C3%A1ndares
 [requerimientosmodulo3]: https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#m%C3%B3dulo-3
 [requerimientosmodulo5]: https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#m%C3%B3dulo-5
+[requerimientosmodulo6]: https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#m%C3%B3dulo-6
 [requerimientosmodulo7]: https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#m%C3%B3dulo-7
 [requerimientosmodulo8]: https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#m%C3%B3dulo-8
 [requerimientosmodulo9]: https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#m%C3%B3dulo-9
