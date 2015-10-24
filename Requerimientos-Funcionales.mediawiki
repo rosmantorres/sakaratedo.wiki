@@ -158,6 +158,89 @@ Este modulo se encarga de gestionar las cintas por organizaciones.
 |Alta.
 |}
 
+==Módulo 6==
+===Gestión de usuarios===
+Módulo para la gestión de usuarios, los cuales pueden ser Atletas,
+Representantes, Entrenadores y Administradores.
+
+
+{|
+!ID Requerimiento
+|SKD_RF_6_1
+|-
+!Requerimiento
+|El sistema deberá permitir que un prospecto solicite la inscripción a un Dojo llenando un formulario con los datos pertinentes.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_6_2
+|-
+!Requerimiento
+|El sistema deberá permitir al administrador de Dojo gestionar las solicitudes de inscripción de su Dojo, aceptando o rechazando las mismas.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_6_3
+|-
+!Requerimiento
+|El sistema deberá ser capaz de generar la matrícula de un prospecto una vez aceptada su solicitud de inscripción a un Dojo, convirtiéndolo en un atleta.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_6_4
+|-
+!Requerimiento
+|El sistema deberá ser capaz de notificar vía correo electrónico a un usuario el estado de su solicitud de inscripción una vez que sea aceptada o rechazada.
+|-
+!Prioridad del Requerimiento
+|Baja
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_6_5
+|-
+!Requerimiento
+|El sistema deberá permitir a un administrador ingresar información personal y crear un nombre de usuario para todo atleta, entrenador, representante y administrador en el sistema.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_6_6
+|-
+!Requerimiento
+|El sistema deberá permitir que un administrador modifique la información de los usuarios bajo su dominio.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_6_7
+|-
+!Requerimiento
+|El sistema deberá permitir a un administrador activar y desactivar usuarios bajo su dominio.
+|-
+!Prioridad del Requerimiento
+|Media
+|}
+
 ==Módulo 7==
 ===Consulta para los atletas ===
 Este módulo se encarga de mostrar información de interés a los atletas.
