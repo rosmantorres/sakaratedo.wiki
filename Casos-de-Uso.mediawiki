@@ -454,270 +454,6 @@ Este módulo se encargara de gestionar la visualizacion, creación, modificació
 |-
 |}
 
-==Módulo 6==
-===Gestión de usuarios===
-Módulo para la gestión de usuarios, los cuales pueden ser Atletas,
-Representantes, Entrenadores y Administradores.
-
-{|
-!Caso de Uso
-|SKD_CU_6_1_1 Solicitar inscripción.
-|-
-!Precondición
-|Ninguna.
-|-
-!Condición Final de Éxito
-|Solicitud de inscripción a un Dojo generada. 
-|-
-!Condición Final de Fallo
-|Solicitud de inscripción a un Dojo no generada.
-|-
-!Actor Primario
-|*Prospecto de atleta.
-*Administrador de Dojo.
-|-
-!Disparador 
-|Presionar el link de solicitud de inscripción .
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#El actor presiona el link de solicitud de inscripción  en la página principal.
-#El sistema muestra el formulario de solicitud de inscripción a un Dojo.
-#El actor  selecciona el Dojo al cual desea generar la solicitud de inscripción.
-#El actor rellena los campos del formulario.
-#El sistema valida los datos ingresados en el formulario.
-#El actor presiona el botón de “Procesar Solicitud” para indicar que terminó de ingresar los datos.
-#El sistema genera la solicitud de inscripción y es guardada en la base de datos.
-#El sistema despliega una notificación indicando que el sistema generó la solicitud satisfactoriamente.  El caso de uso termina. 
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-5.A. El actor omitió un campo o ingreso información inválida en el formulario.
-:5.A.1 El sistema alerta sobre el campo inválido identificandolo de color rojo.
-6.A. El sistema no pudo generar o guardar la solicitud por un error.
-:6.A.1 El sistema genera un log con el error generado.
-:6.A.2 El sistema despliega una notificación indicando que no se pudo procesar la solicitud 
-|-
-|}
-
-
-{|
-!Caso de Uso
-|SKD_CU_6_2_2 Procesar solicitud de inscripción.
-|-
-!Precondición
-|*Sesión iniciada en el sistema.
-|-
-!Condición Final de Éxito
-|Solicitud de inscripción aceptada o rechazada.
-|-
-!Condición Final de Fallo
-|Solicitud de inscripción no procesada.
-|-
-!Actor Primario
-|*Administrador de Dojo.
-|-
-!Disparador 
-|Presionar botón de Solicitudes en el menú lateral.
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#El sistema muestra todas las solicitudes de inscripción no procesadas.
-#El actor busca la solicitud que desea consultar y la selecciona.
-#El sistema  muestra la información de la solicitud seleccionada.
-#El actor verifica la información mostrada y a su criterio acepta la solicitud presionando el botón de “Aceptar”.
-#El sistema marca la solicitud como aceptada y procesada.
-#El sistema genera una nueva matrícula y un identificador único de usuario.
-#El sistema genera un código aleatorio.... link
-#El sistema envía un correo electrónico a la cuenta de la persona que realizó la solicitud indicando que la misma fue aceptada y se le anexa un link para crear su nombre de usuario y contraseña.
-#El sistema despliega una notificación indicando que la solicitud fue procesada satisfactoriamente.
-#El sistema muestra nuevamente las solicitudes de inscripción no procesadas. Termina el caso de uso.
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-5.A El actor verifica la información mostrada y a su criterio rechaza la solicitud presionando el botón de “Rechazar”.
-:5.A.1 El sistema marca la solicitud como rechazada y procesada.
-:5.A.2 El sistema envía un correo electrónico a la cuenta de la persona que realizó la solicitud indicando que la misma fue rechazada.
-:5.A.3 El sistema despliega una notificación indicando que la solicitud fue procesada satisfactoriamente.
-:5.A.4 El sistema muestra nuevamente las solicitudes de inscripción no procesadas. Termina el caso de uso.
-5.B  El actor verifica la información mostrada y el usuario aún no quiere procesar la solicitud presiona el botón  “Atrás”.
-:5.B.4 El sistema muestra nuevamente las solicitudes de inscripción no procesadas. Termina el caso de uso.
-|-
-|}
-
-
-{|
-!Caso de Uso
-|SKD_CU_6_5_3 Crear nombre de usuario.
-|-
-!Precondición
-|Solicitud de inscripción generada y aceptada ó Información Personal ingresada en sistema
-|-
-!Condición Final de Éxito
-|Nombre de usuario y contraseña creados.
-|-
-!Condición Final de Fallo
-|Nombre de usuario y contraseña no creados.
-|-
-!Actor Primario
-|*Atleta.
-*Entrenador.
-*Administrador de dojo.
-*Administrador de organización.
-|-
-!Disparador 
-|El actor se dirige al link recibido por correo electrónico.
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#El actor se dirige al link recibido por correo electrónico.
-#El sistema muestra el formulario de creación del usuario mostrando los datos básicos del mismo.
-#El actor ingresa los datos necesarios en el formulario.
-#El sistema valida los datos ingresados por el actor.
-#El actor al terminar de ingresar los datos en el formulario presiona el botón “Crear”.
-#El sistema guarda los datos ingresados por el actor.
-#El sistema despliega una notificación indicando que los datos fueron guardados.
-#El sistema muestra la página inicial de inicio de sesión. Termina el caso de uso
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-4.A  El actor omitió un campo o ingreso información inválida en el formulario.
-:4.A.1 El sistema alerta sobre el campo inválido identificandolo de color rojo.
-5.A El sistema no pudo guardar los datos ingresados por el usuario.
-:5.A.1 El sistema genera el log.
-:5.A.2 El sistema despliega una notificación indicando que no se pudo guardar los datos.
-|-
-|}
-
-{|
-!Caso de Uso
-|SKD_CU_6_6_4 Modificar información de usuario.
-|-
-!Precondición
-|*El administrador debe haber iniciado sesión
-*El perfil de usuario debe existir en el sistema
-|-
-!Condición Final de Éxito
-|Modificación de perfil de usuario realizada.
-|-
-!Condición Final de Fallo
-|Modificación de perfil de usuario no realizada.
-|-
-!Actor Primario
-|*Administrador de Dojo.
-*Administrador de Organización
-|-
-!Disparador 
-|
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#El actor se dirige al link recibido por correo electrónico.
-#El sistema muestra el formulario de creación del usuario mostrando los datos básicos del mismo.
-#El actor ingresa los datos necesarios en el formulario.
-#El sistema valida los datos ingresados por el actor.
-#El actor al terminar de ingresar los datos en el formulario presiona el botón “Crear”.
-#El sistema guarda los datos ingresados por el actor.
-#El sistema despliega una notificación indicando que los datos fueron guardados.
-#El sistema muestra la página inicial de inicio de sesión. Termina el caso de uso
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-4.A  El actor omitió un campo o ingreso información inválida en el formulario.
-:4.A.1 El sistema alerta sobre el campo inválido identificandolo de color rojo.
-5.A El sistema no pudo guardar los datos ingresados por el usuario.
-:5.A.1 El sistema genera el log.
-:5.A.2 El sistema despliega una notificación indicando que no se pudo guardar los datos.
-|-
-|}
-
-{|
-!Caso de Uso
-|SKD_CU_6_7_5 Desactivación de usuario.
-|-
-!Precondición
-|*El administrador debe haber iniciado sesión.
-*El perfil de usuario debe existir en el sistema y estar activo.
-|-
-!Condición Final de Éxito
-|Desactivación de perfil de usuario realizada.
-|-
-!Condición Final de Fallo
-|Desactivación de perfil de usuario no realizada
-|-
-!Actor Primario
-|*Administrador de Dojo.
-*Administrador de Organización.
-|-
-!Disparador 
-|
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#El actor presiona el botón de consulta de usuarios
-#El actor busca el usuario a desactivar
-#El actor presiona el botón ‘Desactivar’
-#El sistema desactiva el usuario.
-#El sistema despliega una notificación indicando que las modificaciones se han hecho definitivas.  
-#El sistema carga la página de consulta de usuarios. El caso de uso termina.
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-3.A. El sistema no pudo generar o guardar la solicitud por un error.
-:3.A.1 El sistema genera un log con el error generado.
-:3.A.2 El sistema despliega una notificación indicando que no se pudo procesar la solicitud 
-|-
-|}
-
-{|
-!Caso de Uso
-|SKD_CU_6_5_6 Ingresar información de persona al sistema.
-|-
-!Precondición
-|*El administrador debe haber iniciado sesión
-|-
-!Condición Final de Éxito
-|Informacion de persona ingresada en el sistema.
-|-
-!Condición Final de Fallo
-|Informacion de persona no ingresada en el sistema .
-|-
-!Actor Primario
-|*Administrador de Dojo.
-*Administrador de Organización.
-|-
-!Disparador 
-|
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#El actor presiona el botón de consulta de usuarios
-#El actor busca el usuario a activar
-#El actor presiona el botón ‘Activar’
-#El sistema activa el usuario.
-#El sistema despliega una notificación indicando que las modificaciones se han hecho definitivas.  
-#El sistema carga la página de consulta de usuarios. El caso de uso termina.
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-3.A. El sistema no pudo generar o guardar la solicitud por un error.
-:3.A.1 El sistema genera un log con el error generado.
-:3.A.2 El sistema despliega una notificación indicando que no se pudo procesar la solicitud  
-|-
-|}
-
 
 ==Módulo 7==
 ===Consulta para los atletas ===
@@ -1062,6 +798,89 @@ Administrador.
 |}
 <br>
 
+{|
+!Caso de Uso
+|SKD_CU_9_3_3 Consultar Evento
+|-
+!Precondición
+|*Iniciar Sesión.
+*Registrar Organización.
+*Registrar Evento
+|-
+!Condición Final de Éxito
+|Despliegue de la interfaz en donde se muestra toda la información general con respecto al evento consultado
+|-
+!Condición Final de Fallo
+|No existe el evento.
+|-
+!Actor Primario
+|
+Administrador, Usuario
+|-
+!Disparador
+|Seleccionar la opción Gestión de eventos→ Lista de Eventos → Seleccionar Evento
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El administrador o el usuario selecciona la opción Gestión de eventos→ Lista de Eventos → Seleccionar Evento
+#El sistema despliega una interfaz en donde se muestra toda la información pertinente al evento seleccionado. El caso de uso termina.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-A El evento no existe
+:A1 Vuelve al paso 1. El caso de uso termina
+|-
+|}
+<br>
+
+{|
+!Caso de Uso
+|SKD_CU_9_4_4 Modificar Evento
+|-
+!Precondición
+|*Iniciar Sesión.
+*Registrar Organización.
+*Registrar Evento
+|-
+!Condición Final de Éxito
+|Información del Evento seleccionado ha sido modificada y guardada en la base de datos correctamente
+|-
+!Condición Final de Fallo
+|Información del Evento seleccionado no pudo ser modificada exitosamente.
+|-
+!Actor Primario
+|
+Administrador
+|-
+!Disparador
+|Seleccionar la opción Gestión de eventos→ Lista de Eventos → Seleccionar Evento
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El administrador selecciona la opción Gestión de eventos→ Lista de Eventos → Seleccionar Evento
+#El sistema despliega una interfaz en donde se muestra el evento seleccionado.
+#El administrador selecciona la opción de Modificar.
+#El administrador  modifica toda la información que se necesite cambiar sobre el evento.
+#El administrador selecciona la opción Guardar.
+#El administrador guarda las modificaciones del evento y actualiza la información en la base de datos. El caso de uso termina
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+5-A El administrador envía el formulario de modificar proyectos con un campo vacío
+:A1 Se despliega un mensaje de error.
+:A2 Vuelve al paso 2. 
+
+5-B El administrador presiona el botón cancelar
+:B1 Vuelta al paso 2. El caso de uso termina.
+|-
+|}
+<br>
 
 ==Módulo 12==
 ===Gestión de Competencias===
