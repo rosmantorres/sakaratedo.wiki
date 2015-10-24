@@ -680,17 +680,17 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |}
 {|
 !Caso de Uso
-|SKD_CU_7_7_7 Consultar el historial de las competencias inscritas.
+|SKD_CU_7_7_7 Consultar el historial de los eventos inscritos.
 |-
 !Precondición
 |*Conexión de red
 *Inicio de sesión con rol Atleta.
 |-
 !Condición Final de Éxito
-|Visualización del historial de las competencias en las cual está inscrito el atleta.
+|Visualización del historial de los eventos en los cuales está inscrito el atleta.
 |-
 !Condición Final de Fallo
-|No se muestra el historial de las competencias inscritas del atleta.
+|No se muestra el historial de los eventos inscritos del atleta.
 |-
 !Actor Primario
 |*Atleta.
