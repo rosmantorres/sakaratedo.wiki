@@ -6,7 +6,7 @@ A continuación se muestran los diagramas de Caso de Uso por módulo:
 
 ##Módulo 7
 ###Consulta para los atletas.
-[ ![Diagrama de Caso de Uso Modulo 7](http://i.imgur.com/6XmyzJj.png?1 =300x) ] (http://i.imgur.com/6XmyzJj.png?1)
+[ ![Diagrama de Caso de Uso Modulo 7](http://i.imgur.com/WyhQlVs.png?1 =300x) ] (http://i.imgur.com/WyhQlVs.png?1)
 
 
 ##Módulo 10
