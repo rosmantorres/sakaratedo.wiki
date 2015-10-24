@@ -19,7 +19,7 @@
    + [Especificación de Estándares][estandarrnf]
 * [Casos de uso][casosuso]
    + [Especificación de Estándares][estandarcasosuso]
-   + [Módulo 6][casosusomodulo6]
+   + [MÓDULO 6][casosusomodulo6]
 * [Diagramas de Caso de Uso][diagramasuso]
 
 [intro]: https://github.com/rosmantorres/sakaratedo/wiki/Introducci%C3%B3n
