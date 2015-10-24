@@ -22,6 +22,7 @@
    + [MÓDULO 12][requerimientosmodulo12]
    + [MODULO 13][requerimientosmodulo13]
    + [MÓDULO 14][requerimientosmodulo14]
+   + [MÓDULO 15][requerimientosmodulo15]
    + [MÓDULO 16][requerimientosmodulo16]
 * [Requerimientos No Funcionales][requerimientosnofuncionales]
    + [Especificación de Estándares][estandarrnf]
@@ -62,6 +63,7 @@
 [requerimientosmodulo12]: https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#m%C3%B3dulo-12
 [requerimientosmodulo13]: https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#m%C3%B3dulo-13
 [requerimientosmodulo14]:https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#m%C3%B3dulo-14
+[requerimientosmodulo14]:https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#m%C3%B3dulo-15
 [requerimientosmodulo16]:https://github.com/rosmantorres/sakaratedo/wiki/M%C3%93DULO-16
 
 
