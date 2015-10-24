@@ -99,6 +99,76 @@ Este modulo se encarga de gestionar las Organizaciones Mundiales.
 |}
 
 
+==Módulo 4==
+===Gestión de Dojos===
+Este modulo se encarga de gestionar los Dojos.
+
+{|
+!ID Requerimiento
+|SKD_RF_4_1
+|-
+!Requerimiento
+|El Sistema deberá permitir al administrador la agregación de Dojos y Reglas Internas.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_4_2
+|-
+!Requerimiento
+|El Sistema deberá proporcionar un formulario donde se mostrara la información correspondiente al Dojo seleccionado, detallando el rif, nombre, dirección, teléfonos, emails, estilo y nombre del administrador.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_4_3
+|-
+!Requerimiento
+|El Sistema deberá permitir al administrador la eliminación de los Dojos y por consecuencia de los reglamentos asociados a dicho Dojo.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_4_4
+|-
+!Requerimiento
+|El Sistema deberá permitir al administrador la modificación de los Dojos y reglamentos internos registrados que considere necesarios.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_4_5
+|-
+!Requerimiento
+|El Sistema deberá permitir la visualización de un listado de los Dojos según su status, Rif, nombre y/o ubicación (País, Estado o Ciudad).
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_4_6
+|-
+!Requerimiento
+|El Sistema deberá permitir al administrador la modificación del status de los Dojos registrados que considere necesarios.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
 ==Módulo 5==
 ===Gestión de Cintas por Organizaciones===
 Este modulo se encarga de gestionar las cintas por organizaciones.
