@@ -433,8 +433,8 @@ en el sistema.
 |SKD_RF_9_1
 |-
 !Requerimiento
-|El sistema debera permitir al administrador crear un evento tanto para una organizacion o como para un dojo en especifico. Los datos del evento seran los siguientes: 
-nombre de evento, lugar, tipo de evento (clases especiales, pase de cinta, competencias, seminarios) y las fecha de inicio y fin del evento.
+|El sistema deberá permitir al administrador crear un evento tanto para una organización o como para un dojo en especifico. Los datos del evento serán los siguientes: 
+nombre de evento, ubicación del evento, tipo de evento (clases especiales, pase de cinta, competencias, seminarios),las fecha de inicio y fin del evento y por ultimo una breve descripción del evento
 |-
 !Prioridad del Requerimiento
 |Alta.
@@ -445,7 +445,7 @@ nombre de evento, lugar, tipo de evento (clases especiales, pase de cinta, compe
 |SKD_RF_9_2
 |-
 !Requerimiento
-|El sistema debera mostrar una lista con el nombre del evento, el lugar del evento, el tipo de evento y su estado.
+|El sistema deberá permitir al administrador crear tipos de eventos directamente en el formulario de creación de eventos de manera opcional, en caso de que exista un evento nuevo que no exista en el sistema.
 |-
 !Prioridad del Requerimiento
 |Alta.
@@ -456,7 +456,7 @@ nombre de evento, lugar, tipo de evento (clases especiales, pase de cinta, compe
 |SKD_RF_9_3
 |-
 !Requerimiento
-|El sistema debera permitir al administrador modificar los datos o cambiar el estado (activado/desactivado) de un evento.
+|El sistema deberá permitir al administrado consultar los eventos existentes segun el status de los mismos (activo/inactivo), ademas de poder consultar todos los datos referentes al evento de manera detallada.
 |-
 !Prioridad del Requerimiento
 |Alta.
@@ -467,7 +467,40 @@ nombre de evento, lugar, tipo de evento (clases especiales, pase de cinta, compe
 |SKD_RF_9_4
 |-
 !Requerimiento
-|El sistema debera permitir al administrador crear un horario para un evento
+|El sistema deberá permitir al administrador modificar los datos del evento, los cuales son el tipo de evento, descripción, ubicación, fecha de inicio y fecha fin.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_9_5
+|-
+!Requerimiento
+|El sistema deberá permitir al administrador modificar el estado de un evento, ya sea activarlo o desactivarlo.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_9_6
+|-
+!Requerimiento
+|El sistema deberá permitir al administrador crear el horario del evento el cual puede sera manejado por un rango de fechas (fecha inicio y fin) y los días tendrán las horas a las cuales se le asignaran las restricciones correspondientes del evento.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_9_7
+|-
+!Requerimiento
+|El sistema deberá permitir al administrador modificar el horario del evento el cual puede sera manejado por un rango de fechas (fecha inicio y fin).
 |-
 !Prioridad del Requerimiento
 |Alta.
