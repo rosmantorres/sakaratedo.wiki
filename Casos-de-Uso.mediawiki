@@ -2702,7 +2702,7 @@ Este módulo se encarga de la compra de implementos de karate, eventos, pago de 
 
 {|
 !Caso de Uso
-|SKD_CU_16_06_06 Detallar produco
+|SKD_CU_16_06_06 Detallar producto
 |-
 !Precondición
 |El producto debe estar en la consulta de productos a comprar.   
