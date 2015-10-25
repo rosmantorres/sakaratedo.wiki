@@ -782,7 +782,7 @@ Este modulo se encarga de gestionar la creación, modificación y eliminación d
 |SKD_RF_12_1
 |-
 !Requerimiento
-|El sistema deberá permitir crear competencias de las cuales serán responsables una o mas organizaciones.
+|El sistema deberá permitir agregar competencias de las cuales serán responsables una o mas organizaciones.
 |-
 !Prioridad del Requerimiento
 |Alta.
