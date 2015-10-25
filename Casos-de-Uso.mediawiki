@@ -2762,5 +2762,7 @@ Este módulo se encarga de la compra de implementos de karate, eventos, pago de 
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
+2-A. El actor presiona el botón de Agregar al carrito.
+:A1. Invocar al caso de uso SKD_CU_16_01_01.
 |-
 |} 
