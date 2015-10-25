@@ -21,6 +21,9 @@ El sistema de este proyecto de software tiene como nombre **SA-KARATEDO**, el cu
 |Maria Vargas|       |    |
 | Scheryl Palencia  |   | |
 | Alberto Da Silva |    |   |
+| Jose Angel Soto | Módulo de Gestión de Organizaciones - Módulo de Gestión de Cintas  | 3 - 5 |
+| Diana Moreno | Módulo de Gestión de Organizaciones - Módulo de Gestión de Cintas  | 3 - 5 |
+| Yuneth Molina | Módulo de Gestión de Organizaciones - Módulo de Gestión de Cintas  | 3 - 5 |
 | Jessika Daboin | Módulo de Gestión de Dojos     | 4 |
 | José García | Módulo de Gestión de Dojos     | 4 |
 | Javier Medina | Módulo de Gestión de Dojos     | 4 |
