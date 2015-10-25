@@ -870,7 +870,7 @@ Este modulo se encarga de gestionar la creación, modificación y eliminación d
 |SKD_RF_12_9
 |-
 !Requerimiento
-|El sistema deberá permitir listar las competencias existentes.
+|El sistema deberá permitir consultar las competencias existentes.
 |-
 !Prioridad del Requerimiento
 |Alta.
