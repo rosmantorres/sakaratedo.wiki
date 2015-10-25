@@ -21,9 +21,9 @@ El sistema de este proyecto de software tiene como nombre **SA-KARATEDO**, el cu
 | Christian Vidal | Módulo de Ingreso y Recuperacón de Contraseña - Módulo de Gestión de Roles y Seguridad  | 1 - 2 |
 | Rafael Perdomo | Módulo de Ingreso y Recuperacón de Contraseña - Módulo de Gestión de Roles y Seguridad  | 1 - 2 |
 | Manuel Goncalves | Módulo de Ingreso y Recuperacón de Contraseña - Módulo de Gestión de Roles y Seguridad  | 1 - 2 |
-|Maria Vargas|       |    |
-| Scheryl Palencia  |   | |
-| Alberto Da Silva |    |   |
+|Maria Vargas| Módulo de Gestión de planillas  | 14 |
+| Scheryl Palencia  | Módulo de Gestión de planillas    | 14 |
+| Alberto Da Silva | Módulo de Gestión de planillas      | 14 |
 | Jose Angel Soto | Módulo de Gestión de Organizaciones - Módulo de Gestión de Cintas  | 3 - 5 |
 | Diana Moreno | Módulo de Gestión de Organizaciones - Módulo de Gestión de Cintas  | 3 - 5 |
 | Yuneth Molina | Módulo de Gestión de Organizaciones - Módulo de Gestión de Cintas  | 3 - 5 |
