@@ -2571,7 +2571,7 @@ Este módulo se encarga de la compra de implementos de karate, eventos, pago de 
 :D1. Verificar que exista esa cantidad disponible en el inventario.
 :D2. Modificar cantidad de unidades de ese producto en el carrito.
 :D3. Actualizar subtotal de la compra.
-:D4. El CU termina. 
+:D4. El caso de uso termina. 
 2-F El Actor selecciona la opción de "Detallar producto"
 :F1. Caso de Uso SKD_CU_16_06_06. 
 |-
@@ -2731,4 +2731,38 @@ Este módulo se encarga de la compra de implementos de karate, eventos, pago de 
 |colspan="2"|
 |-
 |}
- 
+
+
+{|
+!Caso de Uso
+|SKD_CU_16_07_07 Consultar mensualidades morosas
+|-
+!Precondición
+|El producto debe estar en la consulta de productos a comprar.   
+|-
+!Condición Final de Éxito
+|Las mensualidades morosas logran ser consultadas.   
+|-
+!Condición Final de Fallo
+|Las mensualidades morosas no logran ser consultadas.    
+|-
+!Actor Primario
+|*Atleta 
+*Entrenador
+|-
+!Disparador 
+|El usuario presiona el botón ->”Mensualidades morosas”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor selecciona la opción de “Mensualidades morosas” en el menú.
+# El sistema le muestra todas las morosidades que tiene, indicando fecha de retraso, monto y el mes correspondiente. El caso de uso termina. 
+|-
+!colspan="2"|Extensiones
+2-A. El actor presiona el botón de Agregar al carrito.
+:A1. Invocar al caso de uso SKD_CU_16_01_01.
+|-
+|colspan="2"|
+|-
+|} 
