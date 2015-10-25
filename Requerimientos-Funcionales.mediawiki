@@ -28,6 +28,65 @@ A continuación se describen los Requerimientos Funcionales asociados al proyect
 |(Alta, Media ó Baja)
 |}
 
+==Módulo 1==
+===Ingreso y Recuperación de Contraseñas===
+Módulo encargado de el ingreso y la recuperación de la contraseña.
+
+{|
+!ID Requerimiento
+|SKD_RF_1_1
+|-
+!Requerimiento
+|El sistema deberá autentificar al usuario para que este pueda ingresar al sistema. 
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_1_2
+|-
+!Requerimiento
+|El sistema deberá  permitir el ingreso del usuario.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_1_3
+|-
+!Requerimiento
+|El sistema deberá  permitir al usuario restablecer una contraseña olvidada.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_1_4
+|-
+!Requerimiento
+|El sistema deberá  enviar un link a la cuenta de correos registrada para el restablecimiento de la contraseña.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_1_5
+|-
+!Requerimiento
+|El sistema deberá permitir cerrar la sesión a un usuario o administrador.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
 ==Módulo 3==
 ===Gestión de Organizaciones Mundiales===
 Módulo encargado de gestionar las Organizaciones Mundiales.
