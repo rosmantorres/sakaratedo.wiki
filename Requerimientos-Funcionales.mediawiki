@@ -870,7 +870,7 @@ Este modulo se encarga de gestionar la creación, modificación y eliminación d
 |SKD_RF_12_9
 |-
 !Requerimiento
-|El sistema deberá permitir listar y buscar las competencias existentes.
+|El sistema deberá permitir listar las competencias existentes.
 |-
 !Prioridad del Requerimiento
 |Alta.
@@ -879,6 +879,17 @@ Este modulo se encarga de gestionar la creación, modificación y eliminación d
 {|
 !ID Requerimiento
 |SKD_RF_12_10
+|-
+!Requerimiento
+|El sistema deberá permitir buscar las competencias existentes.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_12_11
 |-
 !Requerimiento
 |El sistema deberá permitir asignar un estado de bloqueo a toda aquella competencia ya iniciada.
