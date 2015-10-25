@@ -646,7 +646,7 @@ Este módulo se encargará de gestionar la visualización, creación, modificaci
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El actor presiona la opción de Listar Dojos Activos.
+#El actor presiona la opción de Listar Dojos y luego mueve el switch al status Activo.
 #El sistema muestra la lista de Dojos Activos. El caso de uso termina.
 |-
 !colspan="2"|Extensiones
@@ -681,7 +681,7 @@ Este módulo se encargará de gestionar la visualización, creación, modificaci
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El actor presiona la opción de Listar Dojos Inactivos.
+#El actor presiona la opción de Listar Dojos y luego mueve el switch al status Inactivo.
 #El sistema muestra la lista de Dojos Activos. El caso de uso termina.
 |-
 !colspan="2"|Extensiones
