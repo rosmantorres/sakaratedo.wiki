@@ -542,7 +542,7 @@ en el sistema.
 |SKD_RF_9_1
 |-
 !Requerimiento
-|El sistema deberá permitir al administrador crear un evento tanto para una organización o como para un dojo en especifico. Los datos del evento serán los siguientes: 
+|El sistema deberá permitir al administrador crear un evento. Los datos del evento serán los siguientes: 
 nombre de evento, ubicación del evento, tipo de evento (clases especiales, pase de cinta, competencias, seminarios),las fecha de inicio y fin del evento y por ultimo una breve descripción del evento
 |-
 !Prioridad del Requerimiento
