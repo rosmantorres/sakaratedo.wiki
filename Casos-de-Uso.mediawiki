@@ -86,6 +86,87 @@ del usuario.
 |-
 |}
 
+{|
+!Caso de Uso
+|SKD_CU_1_3_2  Restablecer Contraseña 
+|-
+!Precondición
+|*Conexión de red.
+* Ingresar a la página de inicio del sistema.
+|-
+!Condición Final de Éxito
+|Restablecer de forma exitosa  la contraseña. 
+|-
+!Condición Final de Fallo
+|Fallo al restablecer la contraseña.
+|-
+!Actor Primario
+|*(Actor(es)).
+|-
+!Disparador 
+|El usuario selecciona el link de ¿Olvidaste tu contraseña?.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario coloca su correo en el campo indicado
+#El sistema valida el correo
+#El sistema envía correo con link para restablecer contraseña 
+#El usuario recibe el correo
+#El usuario  ingresa al link
+#El sistema muestra por pantalla que se ingrese la nueva contraseña  
+#El usuario introduce la nueva contraseña
+#El sistema solicita que se ingrese nuevamente la contraseña 
+#El usuario introduce la contraseña 
+#El sistema valida que ambas contraseñas coinciden
+#El sistema registra en la Base de Datos la nueva clave asociada al usuario. 
+#El sistema muestra un mensaje de cambio de contraseña exitoso. El CU Termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-A. El correo introducido por el usuario no es válido. 	
+:A1. El sistema muestra un mensaje indicando que el correo no es válido. El CU Termina.
+7-A. La contraseña introducida no cumple con el formato correspondiente.	
+:A1. El sistema muestra un mensaje indicando el formato que debe tener la contraseña. El CU Termina.
+|-
+|}
+
+{|
+!Caso de Uso
+|SKD_CU_1_5_3 Cerrar Sesión 
+|-
+!Precondición
+|*Conexión de red.
+*El usuario o administrador debió haber iniciado la sesión.
+|-
+!Condición Final de Éxito
+|El usuario o administrador cerró la sesión de manera exitosa.
+|-
+!Condición Final de Fallo
+|El usuario o administrador no pudo cerrar la sesión del sistema.
+|-
+!Actor Primario
+|*(Actor(es)).
+|-
+!Disparador 
+|Seleccionar el botón Cerrar Sesión.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario o administrador selecciona el botón de cerrar sesión.
+#El sistema despliega la pantalla de Inicio de Sesión del sistema. El CU Termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-A. El sistema no pudo cerrar la sesión
+:A1. Mostrar mensaje de error: " No se pudo cerrar la sesión. Intente
+nuevamente."
+:A2. Volver al paso 1.
+|-
+|}
 
 ==Módulo 3==
 ===Gestión de Organizaciones===
