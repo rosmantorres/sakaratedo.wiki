@@ -1541,7 +1541,7 @@ Este módulo se encargara de gestionar la creación, modificación y eliminació
 
 {|
 !Caso de Uso
-|SKD_CU_12_1_1 Crear Competencia 
+|SKD_CU_12_1_1 Agregar Competencia 
 |-
 !Precondición
 |*Iniciar Sesión.
@@ -1558,14 +1558,14 @@ Este módulo se encargara de gestionar la creación, modificación y eliminació
 |*(Actor(es)).
 |-
 !Disparador 
-|Seleccionar la opción “Eventos” → “Eventos y Competencias” → "Gestión de Competencias" → "Crear Competencia".
+|Seleccionar la opción “Eventos” → “Eventos y Competencias” → "Gestión de Competencias" → "Agregar  Competencia".
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El actor selecciona la opción “Eventos” → “Eventos y Competencias” → "Gestión de Competencias" → "Crear Competencia".
-#El sistema muestra el formulario de creación de competencia.
-#El actor introduce la información necesaria para crear la competencia y presiona el botón "Crear".
+#El actor selecciona la opción “Eventos” → “Eventos y Competencias” → "Gestión de Competencias" → "Agregar Competencia".
+#El sistema muestra el formulario de agregar de competencia.
+#El actor introduce la información necesaria para agregar la competencia y presiona el botón "Crear".
 #El sistema valida que todos los campos introducidos por el actor sean correctos y se registra la competencia en base de datos con estado "Por Iniciarse". Se muestra un mensaje de operación exitosa. El actor es redireccionado a la pantalla lista de competencias. El CU termina. 
 |-
 !colspan="2"|Extensiones
@@ -1573,7 +1573,7 @@ Este módulo se encargara de gestionar la creación, modificación y eliminació
 |colspan="2"|
 1-A. El actor no ha seleccionado un evento anteriormente.
 :A1. El sistema muestra un mensaje de alerta "No se ha seleccionado un evento". El CU Termina.
-2-A. El actor no ha ingresado ningún valor en los campos del formulario de creación.
+2-A. El actor no ha ingresado ningún valor en los campos del formulario de agregar.
 :A1. El sistema despliega una notificación indicando que los campos no deben estar vacíos. El CU Termina.
 3-A. El actor ha presionado el botón de "Cancelar".
 :A1. El actor es redireccionado a la pantalla de lista de competencias. El CU termina.
@@ -1647,7 +1647,7 @@ Este módulo se encargara de gestionar la creación, modificación y eliminació
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El actor selecciona la opción “Eventos” → “Eventos y Competencias” → "Gestión de → "Listar Competencia" → "Eliminar Competencia".
+#El actor selecciona la opción “Eventos” → “Eventos y Competencias” → "Gestión de → "Listar Competencia" → "Eliminar Competencia"..
 #El sistema muestra la ventana de confirmación de eliminación.
 #El actor presiona el botón "Eliminar".
 #Se elimina la competencia de base de datos. Se muestra un mensaje de operación exitosa. El actor es redireccionado a la pantalla lista de competencias. El CU termina. 
@@ -1659,6 +1659,74 @@ Este módulo se encargara de gestionar la creación, modificación y eliminació
 :A1. El sistema muestra un mensaje de alerta "No se ha podido eliminar la competencia". El CU Termina.
 2-A. El actor ha presionado el botón de "Cancelar".
 :A1. El actor es redireccionado a la pantalla de lista de competencias. El CU termina.
+|-
+|}
+
+{|
+!Caso de Uso
+|SKD_CU_12_9_4 Listar Competencia 
+|-
+!Precondición
+|*Iniciar Sesión.
+*Registrar Organización.
+*Registrar Evento
+*Crear Competencia.
+|-
+!Condición Final de Éxito
+|Lista de las competencias realizada exitosamente. 
+|-
+!Condición Final de Fallo
+|Lista no realizada.
+|-
+!Actor Primario
+|*(Actor(es)).
+|-
+!Disparador 
+|Seleccionar la opción “Eventos” → “Eventos y Competencias” → "Gestión de Competencias" → "Listar Competencia".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El actor selecciona la opción “Eventos” → “Eventos y Competencias” → "Gestión de → "Listar Competencia".
+#El sistema muestra la tabla con las competencias registradas.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+|-
+|}
+
+{|
+!Caso de Uso
+|SKD_CU_12_10_5 Consultar Competencia 
+|-
+!Precondición
+|*Iniciar Sesión.
+*Registrar Organización.
+*Registrar Evento
+*Crear Competencia.
+|-
+!Condición Final de Éxito
+|Consulta de la competencia realizada exitosamente. 
+|-
+!Condición Final de Fallo
+|Lista no realizada.
+|-
+!Actor Primario
+|*(Actor(es)).
+|-
+!Disparador 
+|Seleccionar la opción “Eventos” → “Eventos y Competencias” → "Gestión de Competencias" → "Listar Competencia".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El actor selecciona la opción “Eventos” → “Eventos y Competencias” → "Gestión de Competencias” → "Listar Competencia"→ "Información de Competencias".
+#El sistema muestra la información de la competencia seleccionada.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
 |-
 |}
 
