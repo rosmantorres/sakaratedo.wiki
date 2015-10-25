@@ -29,7 +29,9 @@
    + [Especificación de Estándares][estandarrnf]
 * [Casos de uso][casosuso]
    + [Especificación de Estándares][estandarcasosuso]
+   + [MÓDULO 3][casosusomodulo3]
    + [MÓDULO 4][casosusomodulo4]
+   + [MÓDULO 5][casosusomodulo5]
    + [MÓDULO 6][casosusomodulo6]
    + [MÓDULO 7][casosusomodulo7]
    + [MÓDULO 14][casosusomodulo14]
@@ -75,7 +77,9 @@
 
 [casosuso]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso
 [estandarcasosuso]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#especificaci%C3%B3n-de-est%C3%A1ndares
+[casosusomodulo3]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#m%C3%B3dulo-3
 [casosusomodulo4]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#m%C3%B3dulo-4
+[casosusomodulo5]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#m%C3%B3dulo-5
 [casosusomodulo7]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#m%C3%B3dulo-7
 [casosusomodulo6]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#m%C3%B3dulo-6
 [casosusomodulo14]:https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#modulo-14
