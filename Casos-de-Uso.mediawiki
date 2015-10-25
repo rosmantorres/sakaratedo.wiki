@@ -2736,7 +2736,7 @@ Este módulo se encarga de la compra de implementos de karate, eventos, pago de 
 |SKD_CU_16_05_05 Consultar Productos Disponibles 
 |-
 !Precondición
-|Debe existir al menos un producto en el inventario.   
+|Debe existir al menos un producto en el inventario y haber iniciado sesión.   
 |-
 !Condición Final de Éxito
 |Los productos fueron consultados.   
