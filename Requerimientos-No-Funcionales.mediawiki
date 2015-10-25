@@ -109,7 +109,7 @@ A continuación se describen los Requerimientos No Funcionales asociados al proy
 
 {|
 !ID Requerimiento
-|SKD_RNF_7
+|SKD_RNF_8
 |-
 !Requerimiento
 |Se usará el framework de Microsoft .NET para el desarrollo del sistema, usando como lenguajes principales asp.net y c#.
