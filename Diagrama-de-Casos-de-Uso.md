@@ -6,7 +6,7 @@ A continuación se muestran los diagramas de Caso de Uso por módulo:
 
 ##Módulo 1
 ###Ingreso de sesión y recuperación de contraseña.
-[ ![Diagrama de Caso de Uso Modulo 1](http://imgur.com/6Z3V74A =300x) ] (http://imgur.com/6Z3V74A)
+[ ![Diagrama de Caso de Uso Modulo 1](http://i.imgur.com/xrllUf6.png =300x) ] (http://i.imgur.com/xrllUf6.png)
 
 ##Módulo 2
 ###Gestión de roles y seguridad
