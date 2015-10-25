@@ -138,7 +138,7 @@ del usuario.
 |-
 !Precondición
 |*Conexión de red.
-*El usuario o administrador debió haber iniciado la sesión.
+*El usuario debió haber iniciado la sesión.
 |-
 !Condición Final de Éxito
 |El usuario o administrador cerró la sesión de manera exitosa.
@@ -162,8 +162,48 @@ del usuario.
 |-
 |colspan="2"|
 2-A. El sistema no pudo cerrar la sesión
-:A1. Mostrar mensaje de error: " No se pudo cerrar la sesión. Intente
-nuevamente."
+:A1. Mostrar mensaje de error: " No se pudo cerrar la sesión. Intente nuevamente."
+:A2. Volver al paso 1.
+|-
+|}
+
+==Módulo 2==
+===Gestión de Roles y Seguridad===
+Este módulo se encargara de definir los roles y sus privilegios.
+
+{|
+!Caso de Uso
+|SKD_CU_2_1_1 Cambio de rol
+|-
+!Precondición
+|*Conexión de red.
+*El usuario debió haber iniciado la sesión.
+|-
+!Condición Final de Éxito
+|El usuario de rol de manera exitosa.
+|-
+!Condición Final de Fallo
+|El usuario no pudo cambiar de rol.
+|-
+!Actor Primario
+|*(Actor(es)).
+|-
+!Disparador 
+|Seleccionar el link del perfil del usuario.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario selecciona el link del perfil.
+#El sistema despliega la pantalla de cambio de rol.
+#El usuario escoge el rol al que quiere cambiar.
+#El sistema muestra pantalla principal con el rol escogido. El CU Termina
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+3-A. El sistema no pudo cambiar de rol.
+:A1. Mostrar mensaje de error: " No se pudo cambiar de rol. Intente nuevamente."
 :A2. Volver al paso 1.
 |-
 |}
