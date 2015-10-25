@@ -775,14 +775,14 @@ Este modulo se encarga de gestionar los resultados obtenidos por cada atleta en 
 
 ==Módulo 12==
 ===Gestión de Competencias===
-Este modulo se encarga de gestionar la creación, modificación y eliminación de competencias.
+Este módulo se encarga de gestionar la creación, modificación y eliminación de competencias.
 
 {|
 !ID Requerimiento
 |SKD_RF_12_1
 |-
 !Requerimiento
-|El sistema deberá permitir agregar competencias de las cuales serán responsables una o mas organizaciones.
+|El sistema deberá permitir agregar competencias de las cuales serán responsables una o más organizaciones.
 |-
 !Prioridad del Requerimiento
 |Alta.
