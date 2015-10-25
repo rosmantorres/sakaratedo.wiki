@@ -1345,3 +1345,14 @@ Este módulo se encarga de la compra de implementos de karate, eventos, pago de 
 !Prioridad del Requerimiento
 |Alta.
 |}
+
+{|
+!ID Requerimiento
+|SKD_RF_16_7
+|-
+!Requerimiento
+|El sistema deberá permitir consultar las mensualidades morosas que se tengan y poder agregarlas al carrito para ser pagadas.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
