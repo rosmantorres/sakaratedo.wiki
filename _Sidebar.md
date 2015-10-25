@@ -14,6 +14,7 @@
 * [Requerimientos Funcionales][requerimientosfuncionales]
    + [Especificación de Estándares][estandarrf]
    + [MÓDULO 1][requerimientosmodulo1]
+   + [MÓDULO 2][requerimientosmodulo2]
    + [MÓDULO 3][requerimientosmodulo3]
    + [MÓDULO 4][requerimientosmodulo4]
    + [MÓDULO 5][requerimientosmodulo5]
@@ -30,6 +31,8 @@
    + [Especificación de Estándares][estandarrnf]
 * [Casos de uso][casosuso]
    + [Especificación de Estándares][estandarcasosuso]
+   + [MÓDULO 1][casosusomodulo1]
+   + [MÓDULO 2][casosusomodulo2]
    + [MÓDULO 3][casosusomodulo3]
    + [MÓDULO 4][casosusomodulo4]
    + [MÓDULO 5][casosusomodulo5]
@@ -60,6 +63,7 @@
 [requerimientosfuncionales]: https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales
 [estandarrf]: https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#especificaci%C3%B3n-de-est%C3%A1ndares
 [requerimientosmodulo1]: https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#m%C3%B3dulo-1
+[requerimientosmodulo2]: https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#m%C3%B3dulo-2
 [requerimientosmodulo3]: https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#m%C3%B3dulo-3
 [requerimientosmodulo4]: https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#m%C3%B3dulo-4
 [requerimientosmodulo5]: https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#m%C3%B3dulo-5
@@ -79,6 +83,8 @@
 
 [casosuso]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso
 [estandarcasosuso]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#especificaci%C3%B3n-de-est%C3%A1ndares
+[casosusomodulo1]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#m%C3%B3dulo-1
+[casosusomodulo2]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#m%C3%B3dulo-2
 [casosusomodulo3]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#m%C3%B3dulo-3
 [casosusomodulo4]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#m%C3%B3dulo-4
 [casosusomodulo5]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#m%C3%B3dulo-5
