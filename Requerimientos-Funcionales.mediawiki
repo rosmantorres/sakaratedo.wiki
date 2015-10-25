@@ -30,7 +30,7 @@ A continuación se describen los Requerimientos Funcionales asociados al proyect
 
 ==Módulo 3==
 ===Gestión de Organizaciones Mundiales===
-Este modulo se encarga de gestionar las Organizaciones Mundiales.
+Módulo encargado de gestionar las Organizaciones Mundiales.
 
 {|
 !ID Requerimiento
@@ -171,7 +171,7 @@ Este módulo se encarga de gestionar los Dojos.
 
 ==Módulo 5==
 ===Gestión de Cintas por Organizaciones===
-Este modulo se encarga de gestionar las cintas por organizaciones.
+Módulo encargado de gestionar las cintas por organizaciones.
 
 {|
 !ID Requerimiento
