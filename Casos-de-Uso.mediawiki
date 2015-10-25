@@ -43,6 +43,50 @@ En el sistema SA-KARATEDO se ha definido un estándar para el ID de los Casos de
 |-
 |}
 
+==Módulo 1==
+===Ingreso y Recuperación de Contraseña===
+Este módulo se encargara del ingreso y la recuperación de la contraseña.
+
+{|
+!Caso de Uso
+|SKD_CU_1_1_1 Inicio de Sesión 
+|-
+!Precondición
+|*Conexión de red.
+* Ingresar a la página de inicio del sistema.
+|-
+!Condición Final de Éxito
+|Inicio de sesión exitoso. 
+|-
+!Condición Final de Fallo
+| Error en el inicio de sesión.
+|-
+!Actor Primario
+|*(Actor(es)).
+|-
+!Disparador 
+|El usuario ingresa a la página.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario ingresa correo y contraseña.
+#El usuario selecciona la opción de iniciar sesión.
+#El sistema verifica la existencia del usuario en el sistema y permite el ingreso
+del usuario.
+#El sistema muestra la interfaz correspondiente según el rol. El Caso de Uso termina. 
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1-A. El usuario no ingresa los campos requeridos. 
+:A1. El sistema muestra un mensaje de error solicitando que se completen los campos. El CU Termina.
+2-A. El usuario ingresa correo y/o contraseña no válidos.
+:A2. El sistema muestra un mensaje de error notificando que el correo y/o contraseña no son válidos. El CU Termina.
+|-
+|}
+
+
 ==Módulo 3==
 ===Gestión de Organizaciones===
 Este módulo se encargara de gestionar la visualizacion, creación, modificación y eliminación de las Organizaciones.
