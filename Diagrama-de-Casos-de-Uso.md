@@ -4,6 +4,14 @@ A continuación se muestran los diagramas de Caso de Uso por módulo:
 ###(Caso de Uso)
 [ ![Diagrama de Caso de Uso Modulo (Número de Módulo)](http://i.imgur.com/(Imagen Exportada de imgur.com) =300x) ](http://imgur.com/(Imagen Exportada de imgur.com)) 
 
+##Módulo 1
+###Ingreso de sesión y recuperación de contraseña.
+[ ![Diagrama de Caso de Uso Modulo 1](http://imgur.com/6Z3V74A =300x) ] (http://imgur.com/6Z3V74A)
+
+##Módulo 2
+###Gestión de roles y seguridad
+[ ![Diagrama de Caso de Uso Modulo 1](http://imgur.com/6tC21LC =300x) ] (http://imgur.com/6tC21LC)
+
 ##Módulo 7
 ###Consulta para los atletas.
 [ ![Diagrama de Caso de Uso Modulo 7](http://i.imgur.com/WyhQlVs.png?1 =300x) ] (http://i.imgur.com/WyhQlVs.png?1)
