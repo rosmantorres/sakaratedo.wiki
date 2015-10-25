@@ -101,7 +101,7 @@ Este modulo se encarga de gestionar las Organizaciones Mundiales.
 
 ==Módulo 4==
 ===Gestión de Dojos===
-Este modulo se encarga de gestionar los Dojos.
+Este módulo se encarga de gestionar los Dojos.
 
 {|
 !ID Requerimiento
@@ -119,7 +119,7 @@ Este modulo se encarga de gestionar los Dojos.
 |SKD_RF_4_2
 |-
 !Requerimiento
-|El Sistema deberá proporcionar un formulario donde se mostrara la información correspondiente al Dojo seleccionado, detallando el rif, nombre, dirección, teléfonos, emails, estilo y nombre del administrador.
+|El Sistema deberá proporcionar un formulario donde se mostrará la información correspondiente al Dojo seleccionado, detallando el rif, nombre, dirección, teléfonos, emails, estilo y nombre del administrador.
 |-
 !Prioridad del Requerimiento
 |Alta.
