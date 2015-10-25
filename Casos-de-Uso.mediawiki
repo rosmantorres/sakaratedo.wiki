@@ -263,14 +263,361 @@ Este módulo se encargara de gestionar la visualizacion, creación, modificació
 |-
 |}
 
+==Módulo 4==
+===Gestión de Dojos===
+Este módulo se encargará de gestionar la visualización, creación, modificación y eliminación de los Dojos.
+
+{|
+!Caso de Uso
+|SKD_CU_4_1_1 Agregar Nuevo Dojo.
+|-
+!Precondición
+|*El administrador debe haber iniciado sesión
+|-
+!Condición Final de Éxito
+|El Dojo ha sido agregado con éxito.
+|-
+!Condición Final de Fallo
+|El Dojo no ha sido agregado.
+|-
+!Actor Primario
+|*Administrador de Organización
+|-
+!Disparador 
+|El actor presiona la opción de Agregar Dojo.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El sistema muestra el formulario de creación del Dojo mostrando los datos básicos que se requieren del mismo.
+#El actor llena el formulario con la información solicitada.
+#El sistema valida los datos ingresados por el actor.
+#El actor al terminar de ingresar los datos en el formulario presiona el botón “Agregar”.
+#El sistema guarda los datos ingresados por el actor.
+#El sistema despliega una notificación indicando que los datos fueron guardados.
+#El sistema muestra la página inicial de inicio de sesión. Termina el caso de uso
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+4.A  El actor omitió un campo o ingreso información inválida en el formulario.
+:4.A.1 El sistema alerta sobre el campo inválido identificándolo de color rojo.
+5.A El sistema no pudo guardar los datos ingresados por el usuario.
+:5.A.1 El sistema genera el log.
+:5.A.2 El sistema despliega una notificación indicando que no se pudo guardar los datos.
+|-
+|}
+
+{|
+!Caso de Uso
+|SKD_CU_4_2_2 Información del Dojo.
+|-
+!Precondición
+|*El administrador debe haber iniciado sesión
+*El Dojo debe existir en el sistema
+|-
+!Condición Final de Éxito
+|El Dojo ha sido mostrado con éxito.
+|-
+!Condición Final de Fallo
+|El Dojo no ha sido mostrado.
+|-
+!Actor Primario
+|*Actor(es)
+|-
+!Disparador 
+|El actor presiona la opción de información del Dojo.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El sistema muestra un formulario del Dojo mostrando los datos básicos del mismo. Termina el caso de uso
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1.1El sistema no pudo mostrar la información.
+1.2El sistema genera un log con el error generado.
+1.3El Sistema informa que no pudo ser procesada la solicitud.
+|-
+|}
+
+{|
+!Caso de Uso
+|SKD_CU_4_3_3 Eliminar Dojo
+|-
+!Precondición
+|*El administrador debe haber iniciado sesión.
+*El Dojo debe existir en el sistema
+|-
+!Condición Final de Éxito
+|Se eliminó un Dojo Exitosamente. 
+|-
+!Condición Final de Fallo
+|No se eliminó el Dojo.
+|-
+!Actor Primario
+|*Administrador de Organización.
+|-
+!Disparador 
+|Seleccionar la opción “Eliminar”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario seleccionar la opción “Eliminar”
+#El sistema muestra un mensaje de confirmación de la acción eliminar.
+#El administrador confirma que desea eliminar el Dojo seleccionado al presionar aceptar.
+#El sistema muestra un mensaje de “Eliminado Exitosamente” .El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+3-A. Eliminación cancelada.
+:A1. El sistema muestra un mensaje informativo “El Dojo no ha sido eliminada”.
+|-
+|}
+
+{|
+!Caso de Uso
+|SKD_CU_4_4_4* Modificar información del Dojo.
+|-
+!Precondición
+|*El administrador debe haber iniciado sesión
+*El Dojo debe existir en el sistema
+|-
+!Condición Final de Éxito
+|Modificación del Dojo realizada.
+|-
+!Condición Final de Fallo
+|Modificación del Dojo no realizada.
+|-
+!Actor Primario
+|*Administrador de Dojo.
+*Administrador de Organización
+|-
+!Disparador 
+|
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El actor presiona la opción de Modificar.
+#El sistema muestra el formulario de creación del Dojo mostrando los datos básicos que se tienen del mismo.
+#El actor ingresa los cambios necesarios en el formulario.
+#El sistema valida los datos ingresados por el actor.
+#El actor al terminar de ingresar los datos en el formulario presiona el botón “Modificar”.
+#El sistema guarda los datos ingresados por el actor.
+#El sistema despliega una notificación indicando que los datos fueron guardados.
+#El sistema muestra la página inicial de inicio de sesión. Termina el caso de uso
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+4.A  El actor omitió un campo o ingreso información inválida en el formulario.
+:4.A.1 El sistema alerta sobre el campo inválido identificandolo de color rojo.
+5.A El sistema no pudo guardar los datos ingresados por el usuario.
+:5.A.1 El sistema genera el log.
+:5.A.2 El sistema despliega una notificación indicando que no se pudo guardar los datos.
+|-
+|}
+
+{|
+!Caso de Uso
+|SKD_CU_4_5_5 Listar Dojos.
+|-
+!Precondición
+|*El administrador debe haber iniciado sesión.
+*El Dojo debe existir en el sistema.
+|-
+!Condición Final de Éxito
+|Lista de Dojos mostrada con éxito.
+|-
+!Condición Final de Fallo
+|Lista de Dojos no pudo ser mostrada.
+|-
+!Actor Primario
+|*Administrador de Organización.
+|-
+!Disparador 
+|
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El actor presiona la opción de Listar Dojos.
+#El actor filtra su consulta por algunos campos del Dojo (rif, nombre, dirección (país,estado,ciudad)).
+#El sistema muestra la lista de Dojos según el filtrado. El caso de uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+3.A. El sistema no pudo generar la lista de Dojos por un error.
+:3.A.1 El sistema genera un log con el error generado.
+:3.A.2 El sistema despliega una notificación indicando que no se pudo procesar la solicitud 
+|-
+|}
+
+{|
+!Caso de Uso
+|SKD_CU_4_5_6 Listar Dojos Activos.
+|-
+!Precondición
+|*El administrador debe haber iniciado sesión.
+*El Dojo debe existir en el sistema y estar activo.
+|-
+!Condición Final de Éxito
+|Lista de Dojos mostrada con éxito.
+|-
+!Condición Final de Fallo
+|Lista de Dojos no pudo ser mostrada.
+|-
+!Actor Primario
+|*Administrador de Organización.
+|-
+!Disparador 
+|
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El actor presiona la opción de Listar Dojos Activos.
+#El sistema muestra la lista de Dojos Activos. El caso de uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+3.A. El sistema no pudo generar la lista de Dojos por un error.
+:3.A.1 El sistema genera un log con el error generado.
+:3.A.2 El sistema despliega una notificación indicando que no se pudo procesar la solicitud 
+|-
+|}
+
+{|
+!Caso de Uso
+|SKD_CU_4_5_7 Listar Dojos Inactivos.
+|-
+!Precondición
+|*El administrador debe haber iniciado sesión.
+*El Dojo debe existir en el sistema y estar inactivo.
+|-
+!Condición Final de Éxito
+|Lista de Dojos mostrada con éxito.
+|-
+!Condición Final de Fallo
+|Lista de Dojos no pudo ser mostrada.
+|-
+!Actor Primario
+|*Administrador de Organización.
+|-
+!Disparador 
+|
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El actor presiona la opción de Listar Dojos Inactivos.
+#El sistema muestra la lista de Dojos Activos. El caso de uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+3.A. El sistema no pudo generar la lista de Dojos por un error.
+:3.A.1 El sistema genera un log con el error generado.
+:3.A.2 El sistema despliega una notificación indicando que no se pudo procesar la solicitud 
+|-
+|}
+           
+{|
+!Caso de Uso
+|SKD_CU_4_6_8 Activación de Dojo.
+|-
+!Precondición
+|*El administrador debe haber iniciado sesión.
+*El Dojo debe existir en el sistema y estar inactivo.
+|-
+!Condición Final de Éxito
+|Activación del Dojo realizada.
+|-
+!Condición Final de Fallo
+|Activación del Dojo no realizada
+|-
+!Actor Primario
+|*Administrador de Organización.
+|-
+!Disparador 
+|
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El actor presiona la opción de Listar Dojos.
+#El actor busca el Dojo a desactivar.
+#El actor presiona el botón de Modificar Dojo.
+#El sistema muestra el Dojo a activar.
+#El actor presiona el botón ‘Activar’.
+#El sistema desactiva el usuario.
+#El sistema despliega una notificación indicando que las modificaciones se han hecho definitivas.  
+#El sistema carga la página de Listar Dojos. El caso de uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+3.A. El sistema no pudo generar o guardar la solicitud por un error.
+:3.A.1 El sistema genera un log con el error generado.
+:3.A.2 El sistema despliega una notificación indicando que no se pudo procesar la solicitud 
+|-
+|}
+
+{|
+!Caso de Uso
+|SKD_CU_4_6_9 Desactivación de Dojo.
+|-
+!Precondición
+|*El administrador debe haber iniciado sesión.
+*El Dojo debe existir en el sistema y estar activo.
+|-
+!Condición Final de Éxito
+|Desactivación del Dojo realizada.
+|-
+!Condición Final de Fallo
+|Desactivación del Dojo no realizada
+|-
+!Actor Primario
+|*Administrador de Organización.
+|-
+!Disparador 
+|
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El actor presiona la opción de Listar Dojos.
+#El actor busca el Dojo a desactivar.
+#El actor presiona el botón de Modificar Dojo.
+#El sistema muestra el Dojo a desactivar.
+#El actor presiona el botón ‘Desactivar’.
+#El sistema desactiva el usuario.
+#El sistema despliega una notificación indicando que las modificaciones se han hecho definitivas.  
+#El sistema carga la página de Listar Dojos. El caso de uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+3.A. El sistema no pudo generar o guardar la solicitud por un error.
+:3.A.1 El sistema genera un log con el error generado.
+:3.A.2 El sistema despliega una notificación indicando que no se pudo procesar la solicitud 
+|-
+|}
+
 ==Módulo 5==
 ===Gestión de Cintas===
-Este módulo se encargara de gestionar la visualizacion, creación, modificación y eliminación de las Cintas de las organizaciones.
+Este módulo se encargara de gestionar la visualización, creación, modificación y eliminación de las Cintas de las organizaciones.
 
 
 {|
 !Caso de Uso
-|SKD_CU_5_1_1 Visualización y busqueda de cintas por organizacion 
+|SKD_CU_5_1_1 Visualización y búsqueda de cintas por organización 
 |-
 !Precondición
 |*Conexión de red
