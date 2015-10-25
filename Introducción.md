@@ -18,6 +18,9 @@ El sistema de este proyecto de software tiene como nombre **SA-KARATEDO**, el cu
 #### Entrega 1
 | Nombre        | Responsabilidad           | Modulo  |
 | ------------- |:-------------:| -----:|
+| Christian Vidal | Módulo de Ingreso y Recuperacón de Contraseña - Módulo de Gestión de Roles y Seguridad  | 1 - 2 |
+| Rafael Perdomo | Módulo de Ingreso y Recuperacón de Contraseña - Módulo de Gestión de Roles y Seguridad  | 1 - 2 |
+| Manuel Goncalves | Módulo de Ingreso y Recuperacón de Contraseña - Módulo de Gestión de Roles y Seguridad  | 1 - 2 |
 |Maria Vargas|       |    |
 | Scheryl Palencia  |   | |
 | Alberto Da Silva |    |   |
