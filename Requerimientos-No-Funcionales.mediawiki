@@ -23,3 +23,97 @@ A continuación se describen los Requerimientos No Funcionales asociados al proy
 !Prioridad del Requerimiento
 |Alta, media o baja.
 |}
+
+
+
+{|
+!ID Requerimiento
+|SKD_RNF_1
+|-
+!Requerimiento No Funcional
+|El Sistema garantizará la confiabilidad y el buen desempeño en el manejo de la concurrencia para todos los usuarios del Sistema.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|SKD_RNF_2
+|-
+!Requerimiento No Funcional
+| El sistema deberá tener una interfaz intuitiva que garantice la comprensión total de los usuarios que harán uso del sistema.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+
+
+{|
+!ID Requerimiento
+|SKD_RNF_3
+|-
+!Requerimiento No Funcional
+|El sistema deberá presentar mensajes de error que permitan al usuario identificar el error ocurrido y mensajes de éxito que permitan identificar que la operación se hizo correctamente.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+
+{|
+!ID Requerimiento
+|SKD_RNF_4
+|-
+!Requerimiento No Funcional
+|El sistema generará los reportes, utilizando la herramienta Crystal Reports.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|SKD_RNF_5
+|-
+!Requerimiento
+|El sistema deberá ser capaz de adaptarse a cualquier browser en el que se ejecute, tomando en cuenta su naturaleza de aplicación web.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|SKD_RNF_6
+|-
+!Requerimiento
+|El sistema estará alojado en un servidor con Sistema operativo Windows.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+
+{|
+!ID Requerimiento
+|SKD_RNF_7
+|-
+!Requerimiento
+|Los datos de este sistema serán alojados en una base de datos en el mismo servidor utilizando el manejador SQL Server 2012.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|SKD_RNF_7
+|-
+!Requerimiento
+|Se usará el framework de Microsoft .NET para el desarrollo del sistema, usando como lenguajes principales asp.net y c#.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
