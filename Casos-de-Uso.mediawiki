@@ -2681,7 +2681,7 @@ Este módulo se encarga de la compra de implementos de karate, eventos, pago de 
 *Entrenador
 |-
 !Disparador 
-|El actor selecciona el botón de -> “Consultar Productos” para comprar.
+|El actor selecciona el botón de -> “Consultar Productos”.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
