@@ -534,7 +534,7 @@ Este modulo se encarga de gestionar las restricciones con sus respectivos para l
 
 ==Módulo 9==
 ===Gestión de Tipos de Eventos y Horarios===
-Este modulo se encarga de gestionar los diferentes tipos de eventos que se pueden crear con su respectivo horario 
+Este módulo se encarga de gestionar los diferentes tipos de eventos que se pueden crear con su respectivo horario 
 en el sistema.
 
 {|
@@ -565,7 +565,7 @@ nombre de evento, ubicación del evento, tipo de evento (clases especiales, pase
 |SKD_RF_9_3
 |-
 !Requerimiento
-|El sistema deberá permitir al administrado consultar los eventos existentes segun el status de los mismos (activo/inactivo), ademas de poder consultar todos los datos referentes al evento de manera detallada.
+|El sistema deberá permitir al administrado consultar los eventos existentes según el status de los mismos (activo/inactivo), además de poder consultar todos los datos referentes al evento de manera detallada.
 |-
 !Prioridad del Requerimiento
 |Alta.
@@ -598,7 +598,7 @@ nombre de evento, ubicación del evento, tipo de evento (clases especiales, pase
 |SKD_RF_9_6
 |-
 !Requerimiento
-|El sistema deberá permitir al administrador crear el horario del evento el cual puede sera manejado por un rango de fechas (fecha inicio y fin) y los días tendrán las horas a las cuales se le asignaran las restricciones correspondientes del evento.
+|El sistema deberá permitir al administrador crear el horario del evento el cual puede ser manejado por un rango de fechas (fecha inicio y fin) y los días tendrán las horas a las cuales se le asignaran las restricciones correspondientes del evento.
 |-
 !Prioridad del Requerimiento
 |Alta.
