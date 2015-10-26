@@ -1061,7 +1061,7 @@ Representantes, Entrenadores y Administradores.
 |SKD_CU_6_2_3 Procesar solicitud de inscripción.
 |-
 !Precondición
-*Sesión iniciada en el sistema.
+|*Sesión iniciada en el sistema.
 |-
 !Condición Final de Éxito
 |Solicitud de inscripción aceptada o rechazada.
@@ -1154,7 +1154,7 @@ Representantes, Entrenadores y Administradores.
 |-
 !Precondición
 |*El administrador debe haber iniciado sesión
-|*El perfil de usuario debe existir en el sistema
+*El perfil de usuario debe existir en el sistema
 |-
 !Condición Final de Éxito
 |Modificación de perfil de usuario realizada.
