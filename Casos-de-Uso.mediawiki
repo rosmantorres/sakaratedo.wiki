@@ -1558,12 +1558,12 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |*Atleta.
 |-
 !Disparador 
-| El actor selecciona la opción de “Usuarios” → “Consulta Atletas” → “Consultar Mis Practicas”.
+| El actor selecciona la opción de “Usuarios” → “Consulta Atletas” → “Consultar Mis Prácticas”.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El actor selecciona la opción de “Usuarios” → “Consulta Atletas” → “Consultar Mis Practicas”.
+#El actor selecciona la opción de “Usuarios” → “Consulta Atletas” → “Consultar Mis Prácticas”.
 #El sistema despliega una lista con todas las prácticas inscritas del atleta.
 #El actor presiona en la práctica que desea consultar el botón de información “i”.
 #El sistema despliega los datos de la práctica, como el profesor que la imparte, la hora, los días y el salón. El CU termina.
