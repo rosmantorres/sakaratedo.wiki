@@ -1735,8 +1735,7 @@ de “Gestión de Horarios”
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El sistema muestra un combobox con el horario, un combobox de cinta mínima,
-un combobox de cinta máxima, un campo de “Edad Mínima”, un campo de 
+#El sistema muestra un combobox con el horario, un combobox de cinta mínima, un combobox de cinta máxima, un campo de “Edad Mínima”, un campo de 
 “Edad Máxima”, y tres botones para el sexo (Masculino, femenino, ambos 
 sexos) con los datos del horario elegido.
 #El Usuario modifica  los valores de cinta, edad y sexo que desea cambiar.
