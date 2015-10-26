@@ -1663,11 +1663,11 @@ El sistema muestra un mensaje de “Restricción de Horario Creada” .El CU ter
 |colspan="2"|
 2.1.   El usuario presiona “Cancelar”. El CU Termina.
 4.1.   Cinta Mínima mayor a Cinta Máxima
-         4.1.1 El sistema muestra un mensaje de error “Cinta máxima no puede ser más baja que cinta mínima.”.
+  4.1.1 El sistema muestra un mensaje de error “Cinta máxima no puede ser más baja que cinta mínima.”.
 4.2.   Edad Mínima mayor a Edad Máxima
-         4.2.1 El sistema muestra un mensaje de error “Edad máxima no puede ser menor a edad mínima.”.
+  4.2.1 El sistema muestra un mensaje de error “Edad máxima no puede ser menor a edad mínima.”.
 4.3.   Campos vacíos
-         4.2.1 El sistema muestra un mensaje de error “Llene todos los campos.”.
+  4.2.1 El sistema muestra un mensaje de error “Llene todos los campos.”.
 |-
 |}
 
