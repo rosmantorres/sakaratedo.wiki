@@ -265,7 +265,7 @@ Este módulo se encargará de gestionar la visualización, creación, modificaci
 |*Usuario.
 |-
 !Disparador 
-|Seleccionar la opción “Organizaciones” →”Ver organizaciones” →”Seleccionar Estado” →”Seleccionar organización”.
+|Seleccionar la opción “Organizaciones” →”Ver organizaciones” →”Seleccionar organización”.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
@@ -299,7 +299,7 @@ Este módulo se encargará de gestionar la visualización, creación, modificaci
 |*Usuario
 |-
 !Disparador 
-|Seleccionar la opción “Organizaciones” →”Ver organizaciones” →”Seleccionar Estado” →”Seleccionar organización” →”Ver técnica”.
+|Seleccionar la opción “Organizaciones” →”Ver organizaciones” →”Seleccionar organización” →”Ver técnica”.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
@@ -372,7 +372,7 @@ Este módulo se encargará de gestionar la visualización, creación, modificaci
 |*Administrador.
 |-
 !Disparador 
-|Seleccionar la opción “Organizaciones” →”Ver organizaciones” →”Seleccionar Estado” →”Eliminar Organización”.
+|Seleccionar la opción “Organizaciones” →”Ver organizaciones” →”Eliminar Organización”.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
@@ -408,7 +408,7 @@ Este módulo se encargará de gestionar la visualización, creación, modificaci
 |*Administrador.
 |-
 !Disparador 
-|Seleccionar la opción “Organizaciones” →”Ver organizaciones” →”Seleccionar Estado” →”Modificar Organización”.
+|Seleccionar la opción “Organizaciones” →”Ver organizaciones” →”Modificar Organización”.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
