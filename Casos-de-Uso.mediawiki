@@ -1576,6 +1576,45 @@ Administrador.
 
 {|
 !Caso de Uso
+|SKD_CU_9_2_2 Crear Tipo de Evento
+|-
+!Precondición
+|*Iniciar Sesión.
+*Registrar Organización.
+|-
+!Condición Final de Éxito
+|Tipo de evento creado. Se guarda en la base de datos.
+|-
+!Condición Final de Fallo
+|No se pudo crear el tipo evento.
+|-
+!Actor Primario
+|
+Administrador, Usuario
+|-
+!Disparador
+|Seleccionar la opción Gestión de Eventos → Crear Evento
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El Administrador selecciona la opción Gestión de Eventos→ Crear Evento
+#El sistema despliega la interfaz de creación de eventos
+#El Administrador ingresa los datos para crear el tipo de evento.
+#El administrador presiona el botón enviar, el sistema valida que todos los campos del formulario están correctos (no poseen caracteres especiales), se registra el tipo de evento en la base de datos. El caso de uso termina.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+4-A El tipo de evento ya existe
+:A1 Vuelve al paso 1. El caso de uso termina
+|-
+|}
+<br>
+
+{|
+!Caso de Uso
 |SKD_CU_9_3_3 Consultar Evento
 |-
 !Precondición
