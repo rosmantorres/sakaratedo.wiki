@@ -186,7 +186,7 @@ Este módulo se encargara de definir los roles y sus privilegios.
 |El usuario no pudo cambiar de rol.
 |-
 !Actor Primario
-|*(Actor(es)).
+|*Usuario.
 |-
 !Disparador 
 |Seleccionar el link del perfil del usuario.
