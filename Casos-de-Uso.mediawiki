@@ -2979,7 +2979,8 @@ Este módulo se encarga de la gestión de implementos deportivos en el inventari
 |El implemento deportivo no se ha agregado exitosamente. 
 |-
 !Actor Primario
-|*(Actor(es))
+|*Administrador
+*Entrenador
 |-
 !Disparador 
 |El actor le da click al botón de agregar.   
@@ -3017,7 +3018,8 @@ Este módulo se encarga de la gestión de implementos deportivos en el inventari
 |El implemento deportivo no se ha modificado exitosamente. 
 |-
 !Actor Primario
-|*(Actor(es))
+|*Administrador
+*Entrenador
 |-
 !Disparador 
 |El actor le da click al botón de modificar. 
@@ -3057,7 +3059,8 @@ Este módulo se encarga de la gestión de implementos deportivos en el inventari
 |El implemento deportivo no se ha eliminado.
 |-
 !Actor Primario
-|*(Actor(es))
+|*Administrador
+*Entrenador
 |-
 !Disparador 
 |El actor le da click al botón de eliminar.   
@@ -3097,7 +3100,8 @@ Este módulo se encarga de la gestión de implementos deportivos en el inventari
 |No se ha podido consultar el implemento deportivo.
 |-
 !Actor Primario
-|*(Actor(es))
+|*Administrador
+*Entrenador
 |-
 !Disparador 
 |El actor le da click al botón de consultar.  
