@@ -219,7 +219,7 @@ Este módulo se encargará de gestionar la visualización, creación, modificaci
 |-
 !Precondición
 |*Conexión de red
-*Registro previo de Organizaciónes.
+*Registro previo de Organizaciones.
 |-
 !Condición Final de Éxito
 |Visualización de las organizaciones registradas. 
@@ -228,7 +228,7 @@ Este módulo se encargará de gestionar la visualización, creación, modificaci
 |No se muestran las organizaciones.
 |-
 !Actor Primario
-|*(Actor(es)).
+|*Usuario
 |-
 !Disparador 
 |Seleccionar la opción “Organizaciones” →”Ver organizaciones”.
@@ -262,7 +262,7 @@ Este módulo se encargará de gestionar la visualización, creación, modificaci
 |No se muestra la información completa de la organización.
 |-
 !Actor Primario
-|*(Actor(es)).
+|*Usuario.
 |-
 !Disparador 
 |Seleccionar la opción “Organizaciones” →”Ver organizaciones” →”Seleccionar Estado” →”Seleccionar organización”.
@@ -270,7 +270,7 @@ Este módulo se encargará de gestionar la visualización, creación, modificaci
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El usuario seleccionar la opción “Organizaciones” →”Ver organizaciones” →”Seleccionar Estado” →”Seleccionar Organización”.
+#El usuario selecciona la opción “Organizaciones” →”Ver organizaciones” →”Seleccionar Organización”.
 #El sistema despliega una nueva pantalla con la información referente a la organización seleccionada, entre ellos su nombre, dirección, teléfono, email, persona de contácto. El CU termina. 
 |-
 !colspan="2"|Extensiones
@@ -287,7 +287,7 @@ Este módulo se encargará de gestionar la visualización, creación, modificaci
 |-
 !Precondición
 |*Conexión de red
-*Organizacion previamente seleccionada.
+*Organización previamente seleccionada.
 |-
 !Condición Final de Éxito
 |Visualización de la técnica emprendida por la organización seleccionada. 
@@ -296,7 +296,7 @@ Este módulo se encargará de gestionar la visualización, creación, modificaci
 |No se visualiza la técnica de la organización.
 |-
 !Actor Primario
-|*(Actor(es)).
+|*Usuario
 |-
 !Disparador 
 |Seleccionar la opción “Organizaciones” →”Ver organizaciones” →”Seleccionar Estado” →”Seleccionar organización” →”Ver técnica”.
@@ -304,7 +304,7 @@ Este módulo se encargará de gestionar la visualización, creación, modificaci
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El usuario selecciona la opción “Organizaciones” →”Ver organizaciones” →”Seleccionar Estado” →”Seleccionar Organización” →”Ver técnica”.
+#El usuario selecciona la opción “Organizaciones” →”Ver organizaciones” →”Seleccionar Organización” →”Ver técnica”.
 #El sistema despliega el nombre de la técnica que se practica junto con una pequeña descripción. El CU termina. 
 |-
 !colspan="2"|Extensiones
@@ -330,10 +330,10 @@ Este módulo se encargará de gestionar la visualización, creación, modificaci
 |No se agrega la organización nueva.
 |-
 !Actor Primario
-|*(Actor(es)).
+|*Administrador.
 |-
 !Disparador 
-|Seleccionar la opción “Organizaciones” →”Ver organizaciones” →”Seleccionar Estado” →”Agregar Organización”.
+|Seleccionar la opción “Organizaciones” →”Ver organizaciones” →”Agregar Organización”.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
@@ -349,14 +349,14 @@ Este módulo se encargará de gestionar la visualización, creación, modificaci
 |colspan="2"|
 2-A. Los campos del formulario no fueron llenados completamente.
 :A1. El sistema muestra un mensaje informativo “Por favor completar todos los campos del formulario”
-4-A. La informacion introducida no cumple con el formato del campo.
-:A1. El sistema muestra un mensaje informativo “Formato invalido. Por favor reingresar datos”. El CU termina.
+4-A. La información introducida no cumple con el formato del campo.
+:A1. El sistema muestra un mensaje informativo “Formato inválido. Por favor reingresar datos”. El CU termina.
 |-
 |}
 
 {|
 !Caso de Uso
-|SKD_CU_3_5_5 Eliminacion de organización 
+|SKD_CU_3_5_5 Eliminación de organización 
 |-
 !Precondición
 |*Conexión de red
@@ -369,7 +369,7 @@ Este módulo se encargará de gestionar la visualización, creación, modificaci
 |No se elimina la organización.
 |-
 !Actor Primario
-|*(Actor(es)).
+|*Administrador.
 |-
 !Disparador 
 |Seleccionar la opción “Organizaciones” →”Ver organizaciones” →”Seleccionar Estado” →”Eliminar Organización”.
@@ -405,7 +405,7 @@ Este módulo se encargará de gestionar la visualización, creación, modificaci
 |No se modifica la organización.
 |-
 !Actor Primario
-|*(Actor(es)).
+|*Administrador.
 |-
 !Disparador 
 |Seleccionar la opción “Organizaciones” →”Ver organizaciones” →”Seleccionar Estado” →”Modificar Organización”.
@@ -414,7 +414,7 @@ Este módulo se encargará de gestionar la visualización, creación, modificaci
 |-
 |colspan="2"|
 #Seleccionar la opción ”Registrase como administrador” → “Organizaciones” →” Modificar Organización”.
-#El sistema despliega una pantalla de modificación, donde se seleccionara la organización a modificar.
+#El sistema despliega una pantalla de modificación, donde se seleccionará la organización a modificar.
 #Se procede a modificar algunos de los campos de la pantalla de cambios.
 #El administrador confirma que desea modificar la organización seleccionada al presionar aceptar.
 #Se validan las modificaciones.
@@ -424,7 +424,7 @@ Este módulo se encargará de gestionar la visualización, creación, modificaci
 |-
 |colspan="2"|
 5-A. Las modificaciones son inválidas.
-:A1. El sistema muestra un mensaje informativo “Por favor introduzca la informacion en formato correcto”. El CU termina.
+:A1. El sistema muestra un mensaje informativo “Por favor introduzca la información en formato correcto”. El CU termina.
 |-
 |}
 
