@@ -1677,7 +1677,7 @@ El sistema muestra un mensaje de “Restricción de Horario Creada” .El CU ter
 |-
 !Precondición
 |* Conexión de red
- |-
+|-
 !Condición Final de Éxito
 | Visualización de los horarios con restricciones.
 |-
@@ -1715,7 +1715,7 @@ El sistema muestra un datatable con todos los horarios existentes y que poseen r
 !Precondición
 |* Conexión de red
 *Registro previo del horario con restricciones.
- |-
+|-
 !Condición Final de Éxito
 | Modificación de restricciones de un horario.
 |-
@@ -1778,7 +1778,7 @@ menor a edad mínima.”.
 !Precondición
 |* Conexión de red
 *Registro previo del horario con restricciones.
- |-
+|-
 !Condición Final de Éxito
 | Restricciones de un horario eliminadas.
 |-
@@ -1819,7 +1819,7 @@ retricciones del horario.
 !Precondición
 |* Conexión de red
 *Registro previo de un evento.
- |-
+|-
 !Condición Final de Éxito
 | Creación de restricciones para un evento.
 |-
