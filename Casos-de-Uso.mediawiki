@@ -1707,8 +1707,160 @@ El sistema muestra un datatable con todos los horarios existentes y que poseen r
 |-
 |}
 
+{|
+!Caso de Uso
+| SKD_CU_8_6_6 Consultar restricción de evento
+|-
+!Precondición
+|*Conexión de red
+|-
+!Condición Final de Éxito
+| Visualización de los eventos con restricciones.
+|-
+!Condición Final de Fallo
+| No se muestran eventos con restricciones.
+|-
+!Actor Primario
+|* Administrador
+|-
+!Disparador 
+| Usuario activa vinculo de Gestión de Eventos.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El sistema muestra un datatable con todos los eventos existentes y que poseen restricciones.
+#El usuario escribe el evento o id en el campo de buscar.
+#El sistema muestra la información de restricciones referente al evento o id buscado. El CU Termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1.1.   No existen eventos con restricciones creados
+         1.1.1 El sistema muestra un mensaje “No hay eventos con restricciones.”.
+2.1.   Evento o Id buscado no existe.
+         2.1.1 El sistema muestra un mensaje “No hay eventos con restricciones.”.
+|-
+|}
+
+{|
+!Caso de Uso
+| SKD_CU_8_7_7 Modificar restricción de horario
+|-
+!Precondición
+|*Conexión de red
+|*Registro previo del evento con restricciones.
+|-
+!Condición Final de Éxito
+| Modificación de restricciones de un horario.
+|-
+!Condición Final de Fallo
+| No se modifican las restricciones del horario.
+|-
+!Actor Primario
+|* Administrador
+|-
+!Disparador 
+| Usuario activa vínculo de editar restricción del evento a modificar (botón con lápiz contiguo al horario) en la ventana de “Gestión de Eventos”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El sistema muestra un combobox con el nombre evento, un combobox de cinta mínima, un combobox de cinta máxima, un campo de “Edad Mínima”, un campo de “Edad Máxima”, tres botones para el sexo (Masculino, femenino, ambos sexos) con los datos del horario elegido y categoría.
+#El Usuario modifica  los valores de cinta, edad y sexo que desea cambiar.
+#El usuario presiona “Modificar”.
+#El sistema valida los datos ingresados.
+#sistema muestra un mensaje de “Restricciones modificadas” .El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2.1.   El usuario presiona “Cancelar”. El CU Termina.
+4.1.   Cinta Mínima mayor a Cinta Máxima
+         3.1.1 El sistema muestra un mensaje de error “Cinta máxima no puede ser más baja que cinta mínima.”. Vuelve al paso 2.
+3.2.   Edad Mínima mayor a Edad Máxima
+         3.2.1 El sistema muestra un mensaje de error “Edad máxima no puede ser menor a edad mínima.”. Vuelve al paso 2.
+
+|-
+|}
 
 
+{|
+!Caso de Uso
+| SKD_CU_8_8_8 Eliminar restricción de evento
+|-
+!Precondición
+|*Conexión de red
+|*Registro previo del evento con restricciones.
+|-
+!Condición Final de Éxito
+| Restricciones de un evento eliminadas.
+|-
+!Condición Final de Fallo
+| No se elimina las restricciones del evento.
+|-
+!Actor Primario
+|* Administrador
+|-
+!Disparador 
+| Usuario activa vínculo de eliminar restricción del evento (botón con X contiguo al evento) en la ventana de “Gestión de Eventos”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El sistema muestra una sub-ventana preguntando si desea eliminar las restricciones del evento.
+#El usuario presiona “Si”.
+#El sistema muestra un mensaje de “Restricciones eliminadas” .El CU termina.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2.1.   El usuario presiona “No”. El CU Termina. 
+|-
+|}
+
+{|
+!Caso de Uso
+| SKD_CU_8_9_9 Crear restricción de cinta
+|-
+!Precondición
+|*Conexión de red
+|*Registro previo de cinta.
+|-
+!Condición Final de Éxito
+| Creación de restricciones para la cinta.
+|-
+!Condición Final de Fallo
+| No se crean las restricciones de la cinta.
+|-
+!Actor Primario
+|* Administrador
+|-
+!Disparador 
+| Usuario activa vínculo de agregar restricción de la cinta(botón con + contiguo a la cinta) en la ventana de “Gestión de Cintas”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El sistema muestra un combobox de cintas existentes que no poseen restricciones asignadas (“Seleccione Cinta”). 
+#El Usuario elige  una cinta del combobox de cintas.
+#El usuario indica el tiempo mínimo (especificando día, mes o año) para adquirir dicha cinta.
+#El usuario indica puntaje mínimo para alcanzar esta cinta.
+#El usuario indica las horas docentes mínimas para adquirir dicha cinta.
+#El usuario presiona el botón agregar para guardar la nueva restricción
+#El sistema muestra un mensaje de “Restricción de Cinta Creada” .El CU termina.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+6.1.   El usuario presiona “Cancelar”. El CU Termina.
+6.2.   Campo vacío
+         6.2.1 El sistema muestra un mensaje de error “Llene todos los campos.”. 
+
+|-
+|}
 
 ==Módulo 9==
 ===Gestión de Tipos de Eventos y Horarios===
