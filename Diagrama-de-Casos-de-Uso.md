@@ -47,7 +47,7 @@ A continuación se muestran los diagramas de Caso de Uso por módulo:
 
 ##Módulo 11
 ###Gestión de Resultados de Eventos.
-[ ![Diagrama de Caso de Uso Modulo 11](http://i.imgur.com/XohyCat.jpg) ](http://i.imgur.com/XohyCat.jpg)
+[ ![Diagrama de Caso de Uso Modulo 11](http://i.imgur.com/DyVw2WV.jpg) ](http://i.imgur.com/DyVw2WV.jpg)
 
 
 ##Módulo 12
