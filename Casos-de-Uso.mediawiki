@@ -1865,7 +1865,7 @@ El sistema muestra un datatable con todos los horarios existentes y que poseen r
 
 {|
 !Caso de Uso
-| SKD_CU_8_10_10 Modificar restricción de cinta
+| SKD_CU_8_11_11 Modificar restricción de cinta
 |-
 !Precondición
 |*Conexión de red
@@ -1908,7 +1908,7 @@ El sistema muestra un datatable con todos los horarios existentes y que poseen r
 
 {|
 !Caso de Uso
-| SKD_CU_8_11_11 Filtrar atletas
+| SKD_CU_8_13_13 Filtrar atletas
 |-
 !Precondición
 |*Conexión de red
@@ -1945,7 +1945,7 @@ El sistema muestra un datatable con todos los horarios existentes y que poseen r
 
 {|
 !Caso de Uso
-| SKD_CU_8_12_12 Filtro de atletas por competencias
+| SKD_CU_8_14_14 Filtro de atletas por competencias
 |-
 !Precondición
 |*Conexión de red
@@ -1981,7 +1981,7 @@ El sistema muestra un datatable con todos los horarios existentes y que poseen r
 
 {|
 !Caso de Uso
-| SKD_CU_8_13_13 Filtrar atletas por cinta para eventos
+| SKD_CU_8_15_15 Filtrar atletas por cinta para eventos
 |-
 !Precondición
 |*Conexión de red
