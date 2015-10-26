@@ -1788,11 +1788,8 @@ Horarios”
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El sistema muestra una subventana preguntando si desea eliminar las
-
-retricciones del horario.
+#El sistema muestra una subventana preguntando si desea eliminar las restricciones del horario.
 #El usuario presiona “Si”.
-
 #El sistema muestra un mensaje de “Restricciones eliminadas” .El CU termina.
 |-
 !colspan="2"|Extensiones
@@ -1829,27 +1826,11 @@ Eventos”
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El sistema muestra un combobox de eventos existentes que no poseen
-
-restricciones asignadas (“Seleccione Evento”). Se muestra un combobox de 
-
-cinta mínima, un combobox de cinta máxima, un campo de “Edad Mínima”, un 
-
-campo de “Edad Máxima”, tres botones para el sexo (Masculino, femenino, 
-
-ambos sexos) , combobox categoría y combobox de modalidad.
-
-#El Usuario elige  un evento del combobox de eventos y llena todos los campos 
-
-de cinta, edad, sexo, categoría y modalidad.
-
+#El sistema muestra un combobox de eventos existentes que no poseen restricciones asignadas (“Seleccione Evento”). Se muestra un combobox de cinta mínima, un combobox de cinta máxima, un campo de “Edad Mínima”, un campo de “Edad Máxima”, tres botones para el sexo (Masculino, femenino, ambos sexos) , combobox categoría y combobox de modalidad.
+#El Usuario elige  un evento del combobox de eventos y llena todos los campos de cinta, edad, sexo, categoría y modalidad.
 #El usuario presiona “Agregar”.
-
 #El sistema valida los datos ingresados.
-
-#El sistema muestra un mensaje de “Restricción de Horario Creada” .El CU 
-
-termina.
+#El sistema muestra un mensaje de “Restricción de Horario Creada” .El CU termina.
 |-
 !colspan="2"|Extensiones
 |-
