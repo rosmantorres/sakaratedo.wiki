@@ -986,7 +986,6 @@ Representantes, Entrenadores y Administradores.
 |-
 !Actor Primario
 |*Prospecto de atleta.
-*Administrador de Dojo.
 |-
 !Disparador 
 |Presionar el link de solicitud de inscripción .
@@ -1014,13 +1013,55 @@ Representantes, Entrenadores y Administradores.
 |-
 |}
 
-
 {|
 !Caso de Uso
-|SKD_CU_6_2_2 Procesar solicitud de inscripción.
+|SKD_CU_6_2_2 Crear Solicitud de Inscripción.
 |-
 !Precondición
 |*Sesión iniciada en el sistema.
+|-
+!Condición Final de Éxito
+|Solicitud de inscripción a un Dojo generada. 
+|-
+!Condición Final de Fallo
+|Solicitud de inscripción a un Dojo no generada.
+|-
+!Actor Primario
+|*Administrador de Dojo.
+|-
+!Disparador 
+|Presionar el botón de nueva solicitud de inscripción .
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El actor presiona el botón de nueva solicitud de inscripción en la de consulta de solicitudes.
+#El sistema muestra el formulario de solicitud de inscripción a un Dojo.
+#El sistema identifica el dojo al que pertenece el actor y lo muestra en el formulario.
+#El actor rellena los campos del formulario.
+#El sistema valida los datos ingresados en el formulario.
+#El actor presiona el botón de “Procesar Solicitud” para indicar que terminó de ingresar los datos.
+#El sistema genera la solicitud de inscripción y es guardada en la base de datos.
+#El sistema despliega una notificación indicando que el sistema generó la solicitud satisfactoriamente.  El caso de uso termina. 
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+5.A. El actor omitió un campo o ingreso información inválida en el formulario.
+:5.A.1 El sistema alerta sobre el campo inválido identificandolo de color rojo.
+6.A. El sistema no pudo generar o guardar la solicitud por un error.
+:6.A.1 El sistema genera un log con el error generado.
+:6.A.2 El sistema despliega una notificación indicando que no se pudo procesar la solicitud 
+|-
+|}
+
+
+{|
+!Caso de Uso
+|SKD_CU_6_2_3 Procesar solicitud de inscripción.
+|-
+!Precondición
+*Sesión iniciada en el sistema.
 |-
 !Condición Final de Éxito
 |Solicitud de inscripción aceptada o rechazada.
@@ -1064,7 +1105,7 @@ Representantes, Entrenadores y Administradores.
 
 {|
 !Caso de Uso
-|SKD_CU_6_5_3 Crear nombre de usuario.
+|SKD_CU_6_5_4 Crear nombre de usuario.
 |-
 !Precondición
 |Solicitud de inscripción generada y aceptada ó Información Personal ingresada en sistema
@@ -1109,11 +1150,11 @@ Representantes, Entrenadores y Administradores.
 
 {|
 !Caso de Uso
-|SKD_CU_6_6_4 Modificar información de usuario.
+|SKD_CU_6_6_5 Modificar información de usuario.
 |-
 !Precondición
 |*El administrador debe haber iniciado sesión
-*El perfil de usuario debe existir en el sistema
+|*El perfil de usuario debe existir en el sistema
 |-
 !Condición Final de Éxito
 |Modificación de perfil de usuario realizada.
@@ -1153,7 +1194,7 @@ Representantes, Entrenadores y Administradores.
 
 {|
 !Caso de Uso
-|SKD_CU_6_7_5 Desactivación de usuario.
+|SKD_CU_6_7_6 Desactivar usuario.
 |-
 !Precondición
 |*El administrador debe haber iniciado sesión.
@@ -1193,7 +1234,48 @@ Representantes, Entrenadores y Administradores.
 
 {|
 !Caso de Uso
-|SKD_CU_6_5_6 Ingresar información de persona al sistema.
+|SKD_CU_6_7_7 Activar usuario.
+|-
+!Precondición
+|*El administrador debe haber iniciado sesión.
+*El perfil de usuario debe existir en el sistema y estar desactivado.
+|-
+!Condición Final de Éxito
+|Activación de perfil de usuario realizada.
+|-
+!Condición Final de Fallo
+|Activación de perfil de usuario no realizada
+|-
+!Actor Primario
+|*Administrador de Dojo.
+*Administrador de Organización.
+|-
+!Disparador 
+|
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El actor presiona el botón de consulta de usuarios
+#El actor busca el usuario a activar
+#El actor presiona el botón ‘Activar’
+#El sistema activa el usuario.
+#El sistema despliega una notificación indicando que las modificaciones se han hecho definitivas.  
+#El sistema carga la página de consulta de usuarios. El caso de uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+3.A. El sistema no pudo generar o guardar la solicitud por un error.
+:3.A.1 El sistema genera un log con el error generado.
+:3.A.2 El sistema despliega una notificación indicando que no se pudo procesar la solicitud 
+|-
+|}
+
+
+{|
+!Caso de Uso
+|SKD_CU_6_5_8 Ingresar información de persona al sistema.
 |-
 !Precondición
 |*El administrador debe haber iniciado sesión
@@ -1267,6 +1349,7 @@ Representantes, Entrenadores y Administradores.
 :3.A.2 El sistema despliega una notificación indicando que no se pudo procesar la solicitud  
 |-
 |}
+
 
 
 ==Módulo 7==
