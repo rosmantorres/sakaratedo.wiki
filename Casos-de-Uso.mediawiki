@@ -1634,8 +1634,9 @@ Este módulo se encargara de gestionar las restricciones de cintas y eventos.
 | SKD_CU_8_1_1 Crear restricción de horario
 |-
 !Precondición
-|*Conexión de red
-*Registro previo de un horario|-
+|* Conexión de red
+* Registro previo de un horario
+|-
 !Condición Final de Éxito
 | Creación de restricciones para un horario.
 |-
@@ -1675,7 +1676,7 @@ El sistema muestra un mensaje de “Restricción de Horario Creada” .El CU ter
 | SKD_CU_8_2_2 Consultar restricción de horario
 |-
 !Precondición
-|*Conexión de red
+|* Conexión de red
  |-
 !Condición Final de Éxito
 | Visualización de los horarios con restricciones.
