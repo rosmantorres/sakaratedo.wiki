@@ -45,6 +45,7 @@
    + [MÓDULO 2][diagramasusomodulo2]
    + [MÓDULO 3][diagramasusomodulo3]
    + [MÓDULO 5][diagramasusomodulo5]
+   + [MÓDULO 6][diagramasusomodulo6]
    + [MÓDULO 7][diagramasusomodulo7]
    + [MÓDULO 9][diagramasusomodulo9]
    + [MÓDULO 14][diagramasusomodulo14]
