@@ -20,6 +20,10 @@ A continuación se muestran los diagramas de Caso de Uso por módulo:
 ###Gestión de Cintas
 [ ![Diagrama de Caso de Uso Modulo 5](http://i.imgur.com/i9eyPjx.png =300x) ] (http://i.imgur.com/i9eyPjx.png)
 
+##Módulo 6
+###Gestión de Usuarios
+[ ![Diagrama de Caso de Uso Modulo 6](http://imgur.com/PHrM5YU =300x) ] (http://imgur.com/PHrM5YU)
+
 ##Módulo 7
 ###Consulta para los atletas.
 [ ![Diagrama de Caso de Uso Modulo 7](http://i.imgur.com/WyhQlVs.png?1 =300x) ] (http://i.imgur.com/WyhQlVs.png?1)
