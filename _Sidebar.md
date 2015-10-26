@@ -42,6 +42,7 @@
 * [Diagramas de Caso de Uso][diagramasuso]
    + [MÓDULO 1][diagramasusomodulo1]
    + [MÓDULO 2][diagramasusomodulo2]
+   + [MÓDULO 3][diagramasusomodulo3]
    + [MÓDULO 7][diagramasusomodulo7]
    + [MÓDULO 14][diagramasusomodulo14]
 
