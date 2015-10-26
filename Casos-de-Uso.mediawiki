@@ -2622,6 +2622,34 @@ Este módulo se encargará de Gestionar la creación,  modificación de Asistenc
 |-
 |}
 
+{|
+!Caso de Uso
+| SKD_CU_10_3_3 Listar Asistencias a Eventos
+
+|-
+!Precondición
+|*Iniciar Sesión.
+*Se debe haber creado un evento.
+*Se debe haber inscrito atletas al evento.
+
+|-
+
+!Condición Final de Éxito
+| Listar de forma exitosa la Asistencia a Eventos 
+|-
+!Condición Final de Fallo
+| No se muestra la Asistencia a eventos. 
+|-
+!Actor Primario
+|*Administrador.
+|-
+!Disparador 
+|Seleccionar  la opción “Eventos” → “Asistencia a Eventos” → "Listar Asistencia a Eventos".
+|-
+
+!colspan="2"|Escenario Principal de Éxito
+|-
+|}
 
 
 ==Módulo 12==
