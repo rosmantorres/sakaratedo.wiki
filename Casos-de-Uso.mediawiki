@@ -1670,6 +1670,42 @@ El sistema muestra un mensaje de “Restricción de Horario Creada” .El CU ter
 |-
 |}
 
+{|
+!Caso de Uso
+| SKD_CU_8_2_2 Consultar restricción de horario
+|-
+!Precondición
+|*Conexión de red
+ |-
+!Condición Final de Éxito
+| Visualización de los horarios con restricciones.
+|-
+!Condición Final de Fallo
+| No se muestran horarios con restricciones.
+|-
+!Actor Primario
+|* Administrador
+|-
+!Disparador 
+| Usuario activa vínculo de Gestión de Horarios
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+El sistema muestra un datatable con todos los horarios existentes y que poseen restricciones.
+#El usuario escribe el “Horario” o “Id” en el campo de buscar.
+#El sistema muestra solo la información referente al horario o id buscado. El CU Termina.. 
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1.1.   No existen horarios con restricciones creados.
+         1.1.1 El sistema muestra un mensaje “No hay horarios con restricciones.”.
+2.1.   Horario o Id buscado no esxiste.
+         2.1.1 El sistema muestra un mensaje “No hay horarios con restricciones.”.
+|-
+|}
+
 
 
 
