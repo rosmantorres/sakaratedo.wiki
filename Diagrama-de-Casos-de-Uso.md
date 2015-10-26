@@ -21,7 +21,7 @@ A continuación se muestran los diagramas de Caso de Uso por módulo:
 [ ![Diagrama de Caso de Uso Modulo 5](http://i.imgur.com/i9eyPjx.png =300x) ] (http://i.imgur.com/i9eyPjx.png)
 
 ##Módulo 6
-###Gestión de Usuarios
+###Gestión de Usuarios 
 [ ![Diagrama de Caso de Uso Modulo 6](http://i.imgur.com/PHrM5YU.jpg?1 =300x) ] (http://i.imgur.com/PHrM5YU.jpg?1)
 
 ##Módulo 7
@@ -46,6 +46,11 @@ A continuación se muestran los diagramas de Caso de Uso por módulo:
 ###Gestión de Competencias.
 [ ![Diagrama de Caso de Uso Modulo 12](http://i.imgur.com//HsdWhra.jpg =300x) ]
 (http://imgur.com//HsdWhra.jpg)
+
+##Módulo 13
+###Gestión de Reportes del sistema.
+[ ![Diagrama de Caso de Uso Modulo 13](http://i.imgur.com/m5zBYaT.jpg =300x) ]
+(http://i.imgur.com/m5zBYaT.jpg)
 
 
 ##Módulo 14
