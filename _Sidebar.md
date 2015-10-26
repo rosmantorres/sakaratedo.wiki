@@ -97,6 +97,7 @@
 [casosusomodulo4]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#m%C3%B3dulo-4
 [casosusomodulo5]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#m%C3%B3dulo-5
 [casosusomodulo7]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#m%C3%B3dulo-7
+[casosusomodulo8]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#m%C3%B3dulo-8
 [casosusomodulo9]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#m%C3%B3dulo-9
 [casosusomodulo6]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#m%C3%B3dulo-6
 [casosusomodulo14]:https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#modulo-14
