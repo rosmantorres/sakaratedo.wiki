@@ -370,6 +370,17 @@ Representantes, Entrenadores y Administradores.
 |Media
 |}
 
+{|
+!ID Requerimiento
+|SKD_RF_6_8
+|-
+!Requerimiento
+|El sistema deberá permitir a un administrador consultar la información de los usuarios bajo su dominio.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
 ==Módulo 7==
 ===Consulta para los atletas ===
 Este módulo se encarga de mostrar información de interés a los atletas.
