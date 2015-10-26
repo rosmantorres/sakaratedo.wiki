@@ -87,6 +87,32 @@ Módulo encargado de el ingreso y la recuperación de la contraseña.
 |Alta.
 |}
 
+==Módulo 2==
+===Gestión de Roles y Seguridad===
+Módulo encargado de gestionar los roles y su seguridad.
+
+{|
+!ID Requerimiento
+|SKD_RF_2_1
+|-
+!Requerimiento
+|El sistema deberá permitir el cambio de rol después de haber iniciado sesión.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_2_2
+|-
+!Requerimiento
+|El sistema deberá permitir que dependiendo del rol del usuario, este tenga privilegios específicos.
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
 ==Módulo 3==
 ===Gestión de Organizaciones Mundiales===
 Módulo encargado de gestionar las Organizaciones Mundiales.
