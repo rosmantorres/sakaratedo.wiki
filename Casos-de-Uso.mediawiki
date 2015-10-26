@@ -1749,7 +1749,7 @@ El sistema muestra un datatable con todos los horarios existentes y que poseen r
 |-
 !Precondición
 |*Conexión de red
-|*Registro previo del evento con restricciones.
+*Registro previo del evento con restricciones.
 |-
 !Condición Final de Éxito
 | Modificación de restricciones de un horario.
