@@ -96,7 +96,7 @@ Módulo encargado de gestionar las Organizaciones Mundiales.
 |SKD_RF_3_1
 |-
 !Requerimiento
-|El Sistema deberá proporcionar un menú inicial donde se encuentre el nombre de las organizaciones divididas según los estados del país.
+|El Sistema deberá proporcionar un menú inicial donde se encuentre el nombre de todas las organizaciones registradas en el sistema.
 |-
 !Prioridad del Requerimiento
 |Alta.
