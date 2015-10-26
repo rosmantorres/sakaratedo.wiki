@@ -16,6 +16,10 @@ A continuación se muestran los diagramas de Caso de Uso por módulo:
 ###Gestión de Organizaciones mundiales
 [ ![Diagrama de Caso de Uso Modulo 3](http://i.imgur.com/5MhAXfl.png =300x) ] (http://i.imgur.com/5MhAXfl.png)
 
+##Módulo 4
+###Gestión de Dojos
+[ ![Diagrama de Caso de Uso Modulo 4](http://i.imgur.com/USL2RKF.png =300x) ] (http://i.imgur.com/USL2RKF.png)
+
 ##Módulo 5
 ###Gestión de Cintas
 [ ![Diagrama de Caso de Uso Modulo 5](http://i.imgur.com/i9eyPjx.png =300x) ] (http://i.imgur.com/i9eyPjx.png)
