@@ -1625,6 +1625,10 @@ Este módulo se encarga de mostrar información de interés a los atletas.
 |-
 |}
 
+==Módulo 8==
+===Gestión de Restricciones de Cintas y Eventos===
+Este módulo se encargara de gestionar las restricciones de cintas y eventos.
+
 ==Módulo 9==
 ===Gestión de Tipos de Eventos y Horarios===
 Este módulo se encargara de gestionar los tipos de eventos y los horarios de los mismos.
