@@ -12,6 +12,10 @@ A continuación se muestran los diagramas de Caso de Uso por módulo:
 ###Gestión de roles y seguridad
 [ ![Diagrama de Caso de Uso Modulo 1](http://i.imgur.com/1apwkuS.png =300x) ] (http://i.imgur.com/1apwkuS.png)
 
+##Módulo 3
+###Gestión de Organizaciones mundiales
+[ ![Diagrama de Caso de Uso Modulo 3](http://i.imgur.com/5MhAXfl.png =300x) ] (http://i.imgur.com/5MhAXfl.png)
+
 ##Módulo 7
 ###Consulta para los atletas.
 [ ![Diagrama de Caso de Uso Modulo 7](http://i.imgur.com/WyhQlVs.png?1 =300x) ] (http://i.imgur.com/WyhQlVs.png?1)
