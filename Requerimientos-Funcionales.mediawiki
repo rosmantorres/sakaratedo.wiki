@@ -107,7 +107,7 @@ Módulo encargado de gestionar las Organizaciones Mundiales.
 |SKD_RF_3_2
 |-
 !Requerimiento
-|El Sistema deberá proporcionar un formulario donde se mostrara la información correspondiente a la organización seleccionada detallando el nombre, la dirección base, teléfonos, emails y nombres del administrador.
+|El Sistema deberá proporcionar un formulario donde se mostrará la información correspondiente a la organización seleccionada detallando el nombre, la dirección base, teléfonos, emails y nombres del administrador.
 |-
 !Prioridad del Requerimiento
 |Alta.
