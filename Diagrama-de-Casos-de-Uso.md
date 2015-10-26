@@ -16,6 +16,10 @@ A continuación se muestran los diagramas de Caso de Uso por módulo:
 ###Gestión de Organizaciones mundiales
 [ ![Diagrama de Caso de Uso Modulo 3](http://i.imgur.com/5MhAXfl.png =300x) ] (http://i.imgur.com/5MhAXfl.png)
 
+##Módulo 5
+###Gestión de Cintas
+[ ![Diagrama de Caso de Uso Modulo 5](http://i.imgur.com/i9eyPjx.png =300x) ] (http://i.imgur.com/i9eyPjx.png)
+
 ##Módulo 7
 ###Consulta para los atletas.
 [ ![Diagrama de Caso de Uso Modulo 7](http://i.imgur.com/WyhQlVs.png?1 =300x) ] (http://i.imgur.com/WyhQlVs.png?1)
