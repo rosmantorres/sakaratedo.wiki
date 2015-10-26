@@ -22,7 +22,7 @@ A continuación se muestran los diagramas de Caso de Uso por módulo:
 
 ##Módulo 6
 ###Gestión de Usuarios
-[ ![Diagrama de Caso de Uso Modulo 6](http://imgur.com/PHrM5YU =300x) ] (http://imgur.com/PHrM5YU)
+[ ![Diagrama de Caso de Uso Modulo 6](http://i.imgur.com/PHrM5YU.jpg?1 =300x) ] (http://i.imgur.com/PHrM5YU.jpg?1)
 
 ##Módulo 7
 ###Consulta para los atletas.
