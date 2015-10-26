@@ -795,15 +795,15 @@ Este módulo se encargará de gestionar la visualización, creación, modificaci
 |No se muestran las cintas.
 |-
 !Actor Primario
-|*(Actor(es)).
+|*Usuario.
 |-
 !Disparador 
-|Seleccionar la opción “Organizaciones” →”Ver organizaciones” →”Seleccionar Estado” →”seleccionar Organización” →”Ver cintas”.
+|Seleccionar la opción “Organizaciones” →”Cintas por organizaciones” →”seleccionar Organización” →”Ver cintas”.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El usuario seleccionar la opción “Organizaciones” →”Ver organizaciones” →”Seleccionar Estado” ” →”seleccionar Organización” →”Ver cintas”.
+#El usuario seleccionar la opción “Organizaciones” →”Cintas por organizaciones” →”seleccionar Organización” →”Ver cintas”.
 #El sistema despliega una nueva pantalla con la información referente a las cintas (rangos, color). El CU termina. 
 |-
 !colspan="2"|Extensiones
@@ -829,15 +829,15 @@ Este módulo se encargará de gestionar la visualización, creación, modificaci
 |No se muestran los rangos de las cintas.
 |-
 !Actor Primario
-|*(Actor(es)).
+|*Usuario.
 |-
 !Disparador 
-|Seleccionar la opción “Organizaciones” →”Ver organizaciones” →”Seleccionar Estado” →”seleccionar Organización” →”Seleccionar cinta”
+|Seleccionar la opción “Organizaciones” →”Cintas por organizaciones” →”seleccionar Organización” →”Seleccionar cinta”
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El usuario seleccionar la opción “Organizaciones” →”Ver organizaciones” →”Seleccionar Estado” ” →”seleccionar Organización” →”Seleccionar cintas”→ ”Ver rangos”.
+#El usuario seleccionar la opción “Organizaciones” →”Cintas por organizaciones” ” →”seleccionar Organización” →”Seleccionar cintas”→ ”Ver rangos”.
 #El sistema despliega una nueva pantalla con la información referente a las cintas (rangos, color). El CU termina. 
 |-
 !colspan="2"|Extensiones
@@ -864,15 +864,15 @@ Este módulo se encargará de gestionar la visualización, creación, modificaci
 |No se modifica la cinta.
 |-
 !Actor Primario
-|*(Actor(es)).
+|*Administrador.
 |-
 !Disparador 
-|Seleccionar la opción “Organizaciones” →”Ver organizaciones” →”Seleccionar Estado” →”seleccionar Organización” →”Seleccionar cinta”
+|Seleccionar la opción “Organizaciones” →”Cintas por organizaciones” →”seleccionar Organización” →”Seleccionar cinta”
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El usuario seleccionar la opción “Organizaciones” →”Ver organizaciones” →”Seleccionar Estado” →”seleccionar Organización” →”Seleccionar cintas”→ ”Modificar Cinta”
+#El usuario seleccionar la opción “Organizaciones” →”Cintas por organizaciones” →”seleccionar Organización” →”Seleccionar cintas”→ ”Modificar Cinta”
 #El sistema despliega una pantalla de modificación, donde se seleccionara la cinta a modificar.
 #Se procede a modificar algunos de los campos de la pantalla de cambios.
 #El administrador confirma que desea modificar la cinta seleccionada al presionar aceptar.
@@ -885,7 +885,7 @@ Este módulo se encargará de gestionar la visualización, creación, modificaci
 2-A. La organización seleccionada no tiene cintas asignadas
 :A1. El sistema muestra un mensaje informativo “La organización seleccionada no tiene cintas asignadas”. El CU termina.
 5-A. Modificacion invalida.
-:A1. El sistema muestra un mensaje informativo “Formato invalido. Por favor reintroduzca sus cambios.”.
+:A1. El sistema muestra un mensaje informativo “Formato inválido. Por favor reintroduzca sus cambios.”.
 |-
 |}
 
@@ -905,15 +905,15 @@ Este módulo se encargará de gestionar la visualización, creación, modificaci
 |No se añaden cintas.
 |-
 !Actor Primario
-|*(Actor(es)).
+|*Administrador.
 |-
 !Disparador 
-|Seleccionar la opción “Organizaciones” →”Ver organizaciones” →”Seleccionar Estado” →”seleccionar Organización” →”Añadir Cinta”
+|Seleccionar la opción “Organizaciones” →”Cintas por organizaciones” →”seleccionar Organización” →”Añadir Cinta”
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El usuario seleccionar la opción “Organizaciones” →”Ver organizaciones” →”Seleccionar Estado” →”seleccionar Organización” → ”Añadir Cinta”
+#El usuario seleccionar la opción “Organizaciones” →”Cintas por organizaciones” →”seleccionar Organización” → ”Añadir Cinta”
 #El sistema despliega el formulario con los datos concernientes para agregar una nueva cinta (rangos, color, entre otros).
 #El administrador completa el formulario y presiona aceptar.
 #Se validan los campos.
@@ -945,15 +945,15 @@ Este módulo se encargará de gestionar la visualización, creación, modificaci
 |No se elimina la cinta.
 |-
 !Actor Primario
-|*(Actor(es)).
+|*Administrador.
 |-
 !Disparador 
-|Seleccionar la opción “Organizaciones” →”Ver organizaciones” →”Seleccionar Estado” →”seleccionar Organización” →”Seleccionar Cinta ”→”Eliminar Cinta”
+|Seleccionar la opción “Organizaciones” →”Cintas por organizaciones” →”seleccionar Organización” →”Seleccionar Cinta ”→”Eliminar Cinta”
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El usuario seleccionar la opción “Organizaciones” →”Ver organizaciones” →”Seleccionar Estado” →”seleccionar Organización”→ ”Seleccionar Cinta”→ ”Eliminar Cinta”
+#El usuario selecciona la opción “Organizaciones” →”Cintas por organizaciones” →”seleccionar Organización”→ ”Seleccionar Cinta”→ ”Eliminar Cinta”
 #El sistema despliega una pantalla de eliminación, donde se seleccionará la cinta a borrar
 #El administrador confirma que desea eliminar la cinta seleccionada al presionar aceptar.
 #El sistema muestra un mensaje de “Eliminado Exitosamente” .El CU termina.
