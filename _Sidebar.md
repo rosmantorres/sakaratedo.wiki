@@ -39,6 +39,7 @@
    + [MÓDULO 6][casosusomodulo6]
    + [MÓDULO 7][casosusomodulo7]
    + [MÓDULO 9][casosusomodulo9]
+   + [MÓDULO 13][casosusomodulo13]
    + [MÓDULO 14][casosusomodulo14]
 * [Diagramas de Caso de Uso][diagramasuso]
    + [MÓDULO 1][diagramasusomodulo1]
@@ -49,6 +50,7 @@
    + [MÓDULO 6][diagramasusomodulo6]
    + [MÓDULO 7][diagramasusomodulo7]
    + [MÓDULO 9][diagramasusomodulo9]
+   + [MÓDULO 13][diagramasusomodulo13]
    + [MÓDULO 14][diagramasusomodulo14]
 
 [intro]: https://github.com/rosmantorres/sakaratedo/wiki/Introducci%C3%B3n
