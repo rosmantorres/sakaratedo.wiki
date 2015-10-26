@@ -52,13 +52,13 @@ A continuación se muestran los diagramas de Caso de Uso por módulo:
 
 ##Módulo 12
 ###Gestión de Competencias.
-[ ![Diagrama de Caso de Uso Modulo 12](http://i.imgur.com//HsdWhra.jpg =300x) ]
-(http://imgur.com//HsdWhra.jpg)
+[ ![Diagrama de Caso de Uso Modulo 12](http://i.imgur.com//HsdWhra.jpg =300x) ](http://imgur.com//HsdWhra.jpg)
+
 
 ##Módulo 13
 ###Gestión de Reportes del sistema.
-[ ![Diagrama de Caso de Uso Modulo 13](http://i.imgur.com/m5zBYaT.jpg =300x) ]
-(http://i.imgur.com/m5zBYaT.jpg)
+[ ![Diagrama de Caso de Uso Modulo 13](http://i.imgur.com/6drnmZQ.jpg =300x) ](http://i.imgur.com/6drnmZQ.jpg)
+
 
 
 ##Módulo 14
