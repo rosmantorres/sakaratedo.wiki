@@ -33,6 +33,10 @@ A continuación se muestran los diagramas de Caso de Uso por módulo:
 [ ![Diagrama de Caso de Uso Modulo 7](http://i.imgur.com/WyhQlVs.png?1 =300x) ] (http://i.imgur.com/WyhQlVs.png?1)
 
 ##Módulo 9
+###Gestión de Restricciones de Cintas y Eventos.
+[ ![Diagrama de Caso de Uso Modulo 8](http://i.imgur.com/PVT3sJb.png) ](http://i.imgur.com/PVT3sJb.png)
+
+##Módulo 9
 ###Gestión de Tipos de Eventos y Horarios.
 [ ![Diagrama de Caso de Uso Modulo 9](http://i.imgur.com/Sb7cQvW.png) ](http://i.imgur.com/Sb7cQvW.png)
 
