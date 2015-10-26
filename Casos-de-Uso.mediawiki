@@ -1652,10 +1652,11 @@ Este módulo se encargara de gestionar las restricciones de cintas y eventos.
 |-
 |colspan="2"|
 # El sistema muestra un combobox de horarios existentes que no poseen restricciones asignadas (“Seleccione Horario”). Se muestra un combobox de cinta mínima, un combobox de cinta máxima, un campo de “Edad Mínima”, un campo de “Edad Máxima”, y tres botones para el sexo (Masculino, femenino, ambos sexos).
-# El usuario elige  un horario del combobox de horarios y llena todos los campos de cinta, edad y sexo.
-# El usuario presiona “Crear”.
-# El sistema valida los datos ingresados.
-El sistema muestra un mensaje de “Restricción de Horario Creada” .El CU termina.|-
+#El usuario elige  un horario del combobox de horarios y llena todos los campos de cinta, edad y sexo.
+#El usuario presiona “Crear”.
+#El sistema valida los datos ingresados.
+El sistema muestra un mensaje de “Restricción de Horario Creada” .El CU termina.. 
+|-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
@@ -1665,8 +1666,10 @@ El sistema muestra un mensaje de “Restricción de Horario Creada” .El CU ter
 4.2.   Edad Mínima mayor a Edad Máxima
          4.2.1 El sistema muestra un mensaje de error “Edad máxima no puede ser menor a edad mínima.”.
 4.3.   Campos vacíos
-         4.2.1 El sistema muestra un mensaje de error “Llene todos los campos.”.|-
+         4.2.1 El sistema muestra un mensaje de error “Llene todos los campos.”.
+|-
 |}
+
 
 
 
