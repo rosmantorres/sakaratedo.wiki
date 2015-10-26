@@ -46,6 +46,7 @@
    + [MÓDULO 3][diagramasusomodulo3]
    + [MÓDULO 5][diagramasusomodulo5]
    + [MÓDULO 7][diagramasusomodulo7]
+   + [MÓDULO 9][diagramasusomodulo9]
    + [MÓDULO 14][diagramasusomodulo14]
 
 [intro]: https://github.com/rosmantorres/sakaratedo/wiki/Introducci%C3%B3n
@@ -105,4 +106,5 @@
 [diagramasusomodulo3]: https://github.com/rosmantorres/sakaratedo/wiki/Diagrama-de-Casos-de-Uso#m%C3%B3dulo-3
 [diagramasusomodulo5]: https://github.com/rosmantorres/sakaratedo/wiki/Diagrama-de-Casos-de-Uso#m%C3%B3dulo-5
 [diagramasusomodulo7]: https://github.com/rosmantorres/sakaratedo/wiki/Diagrama-de-Casos-de-Uso#m%C3%B3dulo-7
+[diagramasusomodulo9]: https://github.com/rosmantorres/sakaratedo/wiki/Diagrama-de-Casos-de-Uso#m%C3%B3dulo-9
 [diagramasusomodulo14]:https://github.com/rosmantorres/sakaratedo/wiki/Diagrama-de-Casos-de-Uso#m%C3%B3dulo-14
