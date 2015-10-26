@@ -24,6 +24,9 @@ A continuación se muestran los diagramas de Caso de Uso por módulo:
 ###Consulta para los atletas.
 [ ![Diagrama de Caso de Uso Modulo 7](http://i.imgur.com/WyhQlVs.png?1 =300x) ] (http://i.imgur.com/WyhQlVs.png?1)
 
+##Módulo 9
+###Gestión de Tipos de Eventos y Horarios.
+[ ![Diagrama de Caso de Uso Modulo 9](http://i.imgur.com/Sb7cQvW.png) ](http://i.imgur.com/Sb7cQvW.png)
 
 ##Módulo 10
 ###Gestión de Asistencias a Eventos.
