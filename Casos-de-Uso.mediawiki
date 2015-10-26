@@ -2749,6 +2749,34 @@ Este módulo se encargará de Gestionar la creación,  modificación de Resultad
 |-
 |}
 
+{|
+!Caso de Uso
+| SKD_CU_11_3_3 Listar Resultados de Competencia
+|-
+!Precondición
+|*Iniciar Sesión.
+*Se debe haber creado un evento.
+*Se debe haber inscrito atletas al evento.
+*Se debe haber agregado resultado de competencias.
+|-
+
+!Condición Final de Éxito
+| Se lista el resultado del atleta por Competencia.
+
+|-
+!Condición Final de Fallo
+| No se lista el resultado del atleta por Competencia. 
+|-
+!Actor Primario
+|*Administrador.
+|-
+!Disparador 
+| Seleccionar la opción “Eventos” → “Resultado de Competencias” → "Gestión de Resultado de Competencias" → "Listar Resultado de Competencia".
+|-
+
+!colspan="2"|Escenario Principal de Éxito
+|-
+
 
 ==Módulo 12==
 ===Gestión de Competencias===
