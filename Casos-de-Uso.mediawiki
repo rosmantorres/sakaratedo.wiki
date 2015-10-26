@@ -2175,7 +2175,7 @@ al escenario 2.
 | Fallo del filtrado correcto de atletas por él o los filtros provistos.  
 |-
 !Actor Primario
-|* Administrador
+|* 
 |-
 !Disparador 
 | 
@@ -2183,8 +2183,7 @@ al escenario 2.
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El actor presiona los elementos por los cuales filtrar.
-#El actor selecciona la opción “Buscar Atletas”.
+#El sistema muestra los elementos por los cuales filtrar.
 #El sistema muestra los Resultados obtenidos. El CU termina.
 
 
@@ -2212,7 +2211,7 @@ al escenario 2.
 | Fallo del filtrado correcto de atletas por él o los filtros provistos.    
 |-
 !Actor Primario
-|* Administrador
+|* 
 |-
 !Disparador 
 | 
@@ -2220,8 +2219,7 @@ al escenario 2.
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El actor presiona los elementos por los cuales filtrar.
-#El actor selecciona la opción “Buscar Atletas”.
+#El sistema muestra los elementos por los cuales filtrar.
 #El sistema muestra los Resultados obtenidos. El CU termina.
 
 
@@ -2248,7 +2246,7 @@ al escenario 2.
 | Fallo del filtrado correcto de atletas por él o los filtros provistos.  
 |-
 !Actor Primario
-|* Administrador
+|*
 |-
 !Disparador 
 | 
@@ -2256,8 +2254,7 @@ al escenario 2.
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El actor presiona los elementos por los cuales filtrar.
-#El actor selecciona la opción “Buscar Atletas”.
+#El sistema muestra los elementos por los cuales filtrar.
 #El sistema muestra los Resultados obtenidos. El CU termina.
 
 
