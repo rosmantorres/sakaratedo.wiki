@@ -45,7 +45,7 @@ En el sistema SA-KARATEDO se ha definido un estándar para el ID de los Casos de
 
 ==Módulo 1==
 ===Ingreso y Recuperación de Contraseña===
-Este módulo se encargara del ingreso y la recuperación de la contraseña.
+Este módulo se encargará del ingreso y la recuperación de la contraseña.
 
 {|
 !Caso de Uso
@@ -169,7 +169,7 @@ del usuario.
 
 ==Módulo 2==
 ===Gestión de Roles y Seguridad===
-Este módulo se encargara de definir los roles y sus privilegios.
+Este módulo se encargará de definir los roles y sus privilegios.
 
 {|
 !Caso de Uso
