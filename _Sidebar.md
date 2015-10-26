@@ -22,6 +22,8 @@
    + [MÓDULO 7][requerimientosmodulo7]
    + [MÓDULO 8][requerimientosmodulo8]
    + [MÓDULO 9][requerimientosmodulo9]
+   + [MÓDULO 10][requerimientosmodulo10]
+   + [MÓDULO 11][requerimientosmodulo11]
    + [MÓDULO 12][requerimientosmodulo12]
    + [MODULO 13][requerimientosmodulo13]
    + [MÓDULO 14][requerimientosmodulo14]
@@ -39,6 +41,8 @@
    + [MÓDULO 6][casosusomodulo6]
    + [MÓDULO 7][casosusomodulo7]
    + [MÓDULO 9][casosusomodulo9]
+   + [MÓDULO 10][casosusomodulo10]
+   + [MÓDULO 11][casosusomodulo11]
    + [MÓDULO 13][casosusomodulo13]
    + [MÓDULO 14][casosusomodulo14]
 * [Diagramas de Caso de Uso][diagramasuso]
@@ -50,6 +54,8 @@
    + [MÓDULO 6][diagramasusomodulo6]
    + [MÓDULO 7][diagramasusomodulo7]
    + [MÓDULO 9][diagramasusomodulo9]
+   + [MÓDULO 10][diagramasusomodulo10]
+   + [MÓDULO 11][diagramasusomodulo11]
    + [MÓDULO 13][diagramasusomodulo13]
    + [MÓDULO 14][diagramasusomodulo14]
 
@@ -81,6 +87,8 @@
 [requerimientosmodulo7]: https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#m%C3%B3dulo-7
 [requerimientosmodulo8]: https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#m%C3%B3dulo-8
 [requerimientosmodulo9]: https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#m%C3%B3dulo-9
+[requerimientosmodulo12]: https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#m%C3%B3dulo-10
+[requerimientosmodulo12]: https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#m%C3%B3dulo-11
 [requerimientosmodulo12]: https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#m%C3%B3dulo-12
 [requerimientosmodulo13]: https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#m%C3%B3dulo-13
 [requerimientosmodulo14]:https://github.com/rosmantorres/sakaratedo/wiki/Requerimientos-Funcionales#m%C3%B3dulo-14
@@ -101,6 +109,8 @@
 [casosusomodulo7]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#m%C3%B3dulo-7
 [casosusomodulo8]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#m%C3%B3dulo-8
 [casosusomodulo9]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#m%C3%B3dulo-9
+[casosusomodulo10]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#m%C3%B3dulo-10
+[casosusomodulo11]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#m%C3%B3dulo-11
 [casosusomodulo6]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#m%C3%B3dulo-6
 [casosusomodulo13]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#m%C3%B3dulo-13
 [casosusomodulo14]:https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#modulo-14
@@ -116,5 +126,7 @@
 [diagramasusomodulo7]: https://github.com/rosmantorres/sakaratedo/wiki/Diagrama-de-Casos-de-Uso#m%C3%B3dulo-7
 [diagramasusomodulo8]: https://github.com/rosmantorres/sakaratedo/wiki/Diagrama-de-Casos-de-Uso#m%C3%B3dulo-8
 [diagramasusomodulo9]: https://github.com/rosmantorres/sakaratedo/wiki/Diagrama-de-Casos-de-Uso#m%C3%B3dulo-9
+[diagramasusomodulo10]: https://github.com/rosmantorres/sakaratedo/wiki/Diagrama-de-Casos-de-Uso#m%C3%B3dulo-10
+[diagramasusomodulo11]: https://github.com/rosmantorres/sakaratedo/wiki/Diagrama-de-Casos-de-Uso#m%C3%B3dulo-11
 [diagramasusomodulo13]:https://github.com/rosmantorres/sakaratedo/wiki/Diagrama-de-Casos-de-Uso#m%C3%B3dulo-13
 [diagramasusomodulo14]:https://github.com/rosmantorres/sakaratedo/wiki/Diagrama-de-Casos-de-Uso#m%C3%B3dulo-14
