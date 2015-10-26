@@ -2531,34 +2531,34 @@ Este módulo se encargará de Gestionar la creación,  modificación de Asistenc
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-1. El actor ingresa a Agregar Asistencia a Eventos.
-2. El sistema muestra un calendario.
-3. El actor selecciona la fecha del Evento.
-4. El sistema verifica que en la fecha exista un evento y permite visualizar los eventos de la fecha seleccionada.
-5. El sistema muestra los Eventos que se realizarán en esa fecha.
-6. El actor se encarga de seleccionar el evento.
-7. El sistema verifica que el evento exista.
-8. El sistema muestra las Categorías que existen para ese evento.
-9. El actor selecciona la Categoría.
-10. El sistema verifica que la Categoría seleccionada exista para ese Evento.
-11. El sistema muestra la lista de inscritos en el Evento.
-12. El actor selecciona a los Atletas que asistieron al Evento.
-13. El sistema registra a todos los Atletas seleccionados por el actor.
+# El actor ingresa a Agregar Asistencia a Eventos.
+# El sistema muestra un calendario.
+# El actor selecciona la fecha del Evento.
+# El sistema verifica que en la fecha exista un evento y permite visualizar los eventos de la fecha seleccionada.
+# El sistema muestra los Eventos que se realizarán en esa fecha.
+# El actor se encarga de seleccionar el evento.
+# El sistema verifica que el evento exista.
+# El sistema muestra las Categorías que existen para ese evento.
+# El actor selecciona la Categoría.
+# El sistema verifica que la Categoría seleccionada exista para ese Evento.
+# El sistema muestra la lista de inscritos en el Evento.
+# El actor selecciona a los Atletas que asistieron al Evento.
+# El sistema registra a todos los Atletas seleccionados por el actor.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-1-A. El actor no ha seleccionado una fecha de Evento.
-A.1. El sistema muestra un mensaje de alerta “Seleccione una fecha de Evento”. El CU termina.
+:1-A. El actor no ha seleccionado una fecha de Evento.
+:A.1. El sistema muestra un mensaje de alerta “Seleccione una fecha de Evento”. El CU termina.
 
-2-A. El actor no ha seleccionado un Evento.
-A.2. El sistema muestra un mensaje de alerta “Seleccione un Evento”. El CU termina.
+:2-A. El actor no ha seleccionado un Evento.
+:A.2. El sistema muestra un mensaje de alerta “Seleccione un Evento”. El CU termina.
 
-3-A. El actor no ha seleccionado una Categoría.
-A.3. El sistema muestra un mensaje de alerta “Seleccione una Categoría”. El CU termina.
+:3-A. El actor no ha seleccionado una Categoría.
+:A.3. El sistema muestra un mensaje de alerta “Seleccione una Categoría”. El CU termina.
 
-4-A. El actor selecciona el Botón de “Cancelar”.
-A.4. El actor es re direccionado a la pantalla de “Gestión de Asistencia a Eventos”. El CU termina.
+:4-A. El actor selecciona el Botón de “Cancelar”.
+:A.4. El actor es re direccionado a la pantalla de “Gestión de Asistencia a Eventos”. El CU termina.
 |-
 |}
 
