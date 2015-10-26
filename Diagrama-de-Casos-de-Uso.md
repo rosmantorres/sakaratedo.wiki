@@ -32,7 +32,7 @@ A continuación se muestran los diagramas de Caso de Uso por módulo:
 ###Consulta para los atletas.
 [ ![Diagrama de Caso de Uso Modulo 7](http://i.imgur.com/WyhQlVs.png?1 =300x) ] (http://i.imgur.com/WyhQlVs.png?1)
 
-##Módulo 9
+##Módulo 8
 ###Gestión de Restricciones de Cintas y Eventos.
 [ ![Diagrama de Caso de Uso Modulo 8](http://i.imgur.com/PVT3sJb.png) ](http://i.imgur.com/PVT3sJb.png)
 
