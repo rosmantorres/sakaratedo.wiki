@@ -222,7 +222,7 @@ Este módulo se encargará de gestionar la visualización, creación, modificaci
 *Registro previo de Organizaciónes.
 |-
 !Condición Final de Éxito
-|Visualización de los nombres de las organizaciones registradas. 
+|Visualización de las organizaciones registradas. 
 |-
 !Condición Final de Fallo
 |No se muestran las organizaciones.
@@ -231,19 +231,19 @@ Este módulo se encargará de gestionar la visualización, creación, modificaci
 |*(Actor(es)).
 |-
 !Disparador 
-|Seleccionar la opción “Organizaciones” →”Ver organizaciones” →”Seleccionar Estado”.
+|Seleccionar la opción “Organizaciones” →”Ver organizaciones”.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El usuario Selecciona la opción “Organizaciones” →”Ver organizaciones” →”Seleccionar Estado”.
+#El usuario Selecciona la opción “Organizaciones” →”Ver organizaciones”.
 #El sistema despliega los nombres de las organizaciones por Estado. El CU termina. 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-1-A. El estado seleccionado no tiene organizaciones registradas.
-:A1. El sistema muestra un mensaje informativo “No hay organizaciones registradas aun para el estado seleccionado”. El CU Termina.
+1-A. No existen organizaciones registradas.
+:A1. El sistema muestra un mensaje informativo “No hay organizaciones registradas”. El CU Termina.
 |-
 |}
 
