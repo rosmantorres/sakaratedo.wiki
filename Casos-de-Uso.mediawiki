@@ -148,7 +148,6 @@ del usuario.
 |-
 !Actor Primario
 |*Usuario.
-|*Administrador.
 |-
 !Disparador 
 |Seleccionar el botón Cerrar Sesión.
