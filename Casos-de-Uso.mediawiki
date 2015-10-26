@@ -62,7 +62,7 @@ Este módulo se encargara del ingreso y la recuperación de la contraseña.
 | Error en el inicio de sesión.
 |-
 !Actor Primario
-|*(Actor(es)).
+|*Usuario.
 |-
 !Disparador 
 |El usuario ingresa a la página.
@@ -101,7 +101,7 @@ del usuario.
 |Fallo al restablecer la contraseña.
 |-
 !Actor Primario
-|*(Actor(es)).
+|*Usuario.
 |-
 !Disparador 
 |El usuario selecciona el link de ¿Olvidaste tu contraseña?.
@@ -147,7 +147,8 @@ del usuario.
 |El usuario o administrador no pudo cerrar la sesión del sistema.
 |-
 !Actor Primario
-|*(Actor(es)).
+|*Usuario.
+|*Administrador.
 |-
 !Disparador 
 |Seleccionar el botón Cerrar Sesión.
