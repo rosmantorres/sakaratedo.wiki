@@ -2689,6 +2689,65 @@ Este módulo se encargará de Gestionar la creación,  modificación de Resultad
 |-
 |}
 
+{|
+!Caso de Uso
+| SKD_CU_11_2_2 Modificar Resultado de Competencias
+|-
+!Precondición
+|*Iniciar Sesión.
+*Se debe haber creado un evento.
+*Se debe haber inscrito atletas al evento.
+*Se debe haber generado la Asistencia a Eventos.
+|-
+
+!Condición Final de Éxito
+| Modificación exitosa del Resultado de las Competencias.
+
+|-
+!Condición Final de Fallo
+| Resultado de las competencias no modificada. 
+|-
+!Actor Primario
+|*Administrador.
+|-
+!Disparador 
+| Seleccionar  “Modificar Resultado Competencia” →  “Fecha del Evento” → “Evento” → “Categoría” → “Modificar” 
+
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor ingresa a Modificar Resultado Competencia.
+# El sistema muestra un calendario.
+# El actor selecciona la fecha del Evento.
+# El sistema verifica que en la fecha exista un evento y permite visualizar los eventos de la fecha seleccionada.
+# El sistema muestra los Eventos que se realizarán en esa fecha.
+# El actor se encarga de seleccionar el evento.
+# El sistema verifica que el evento exista.
+# El sistema muestra las Categorías que existen para ese evento.
+# El actor selecciona la Categoría.
+# El sistema verifica que la Categoría seleccionada exista para ese Evento.
+# El sistema muestra la lista de los Atletas que compitieron en el Evento.
+# El actor selecciona de la lista a un Atleta que asistió al Evento.
+# El actor modifica el puntaje del Atleta.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+:1-A. El actor no ha seleccionado una fecha de Evento.
+:A.1. El sistema muestra un mensaje de alerta “Seleccione una fecha de Evento”. El CU termina.
+
+:2-A. El actor no ha seleccionado un Evento.
+:A.2. El sistema muestra un mensaje de alerta “Seleccione un Evento”. El CU termina.
+
+:3-A. El actor no ha seleccionado una Categoría.
+:A.3. El sistema muestra un mensaje de alerta “Seleccione una Categoría”. El CU termina.
+
+:4-A. El actor selecciona el Botón de “Cancelar”.
+:A.4. El actor es re direccionado a la pantalla de “Gestión de Resultado Competencia”. El CU termina.
+|-
+|}
 
 
 ==Módulo 12==
