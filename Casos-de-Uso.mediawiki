@@ -1707,6 +1707,185 @@ El sistema muestra un datatable con todos los horarios existentes y que poseen r
 |-
 |}
 
+
+{|
+!Caso de Uso
+| SKD_CU_8_3_3 Consultar restricción de horario
+|-
+!Precondición
+|* Conexión de red
+*Registro previo del horario con restricciones.
+ |-
+!Condición Final de Éxito
+| Modificación de restricciones de un horario.
+|-
+!Condición Final de Fallo
+| No se modifican las restricciones del horario.
+|-
+!Actor Primario
+|* Administrador
+|-
+!Disparador 
+| Usuario activa vínculo de editar restricción del horario a
+
+modificar (boton con lápiz contiguo al horario) en la ventana 
+
+de “Gestión de Horarios”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El sistema muestra un combobox con el horario, un combobox de cinta mínima,
+
+un combobox de cinta máxima, un campo de “Edad Mínima”, un campo de 
+
+“Edad Máxima”, y tres botones para el sexo (Masculino, femenino, ambos 
+
+sexos) con los datos del horario elegido.
+
+#El Usuario modifica  los valores de cinta, edad y sexo que desea cambiar.
+
+#El usuario presiona “Modificar”.
+
+#El sistema valida los datos ingresados.
+
+#El sistema muestra un mensaje de “Restricciones modificadas” .El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2.1.   El usuario presiona “Cancelar”. El CU Termina.
+
+4.1.   Cinta Mínima mayor a Cinta Máxima
+
+         3.1.1 El sistema muestra un mensaje de error “Cinta máxima no puede ser más 
+
+baja que cinta mínima.”.
+
+3.2.   Edad Mínima mayor a Edad Máxima 
+
+         3.2.1 El sistema muestra un mensaje de error “Edad máxima no puede ser 
+
+menor a edad mínima.”.
+|-
+|}
+
+
+{|
+!Caso de Uso
+| SKD_CU_8_4_4 Eliminar restricción de horario
+|-
+!Precondición
+|* Conexión de red
+*Registro previo del horario con restricciones.
+ |-
+!Condición Final de Éxito
+| Restricciones de un horario eliminadas.
+|-
+!Condición Final de Fallo
+|No se elimina las restriccioones del horario.
+|-
+!Actor Primario
+|* Administrador
+|-
+!Disparador 
+| Usuario activa vínculo de eliminar restricción del horario (boton 
+
+con X contiguo al horario) en la ventana de “Gestión de 
+
+Horarios”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El sistema muestra una subventana preguntando si desea eliminar las
+
+retricciones del horario.
+#El usuario presiona “Si”.
+
+#El sistema muestra un mensaje de “Restricciones eliminadas” .El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2.1.   El usuario presiona “No”. El CU Termina.
+|-
+|}
+
+{|
+!Caso de Uso
+| SKD_CU_8_5_5 Crear restricción de evento
+|-
+!Precondición
+|* Conexión de red
+*Registro previo de un evento.
+ |-
+!Condición Final de Éxito
+| Creación de restricciones para un evento.
+|-
+!Condición Final de Fallo
+|No se crean las restriccioones del evento.
+|-
+!Actor Primario
+|* Administrador
+|-
+!Disparador 
+| Usuario activa vínculo de agregar restricción del evento 
+
+(botón con + contiguo al evento) en la ventana de “Gestión de 
+
+Eventos”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El sistema muestra un combobox de eventos existentes que no poseen
+
+restricciones asignadas (“Seleccione Evento”). Se muestra un combobox de 
+
+cinta mínima, un combobox de cinta máxima, un campo de “Edad Mínima”, un 
+
+campo de “Edad Máxima”, tres botones para el sexo (Masculino, femenino, 
+
+ambos sexos) , combobox categoría y combobox de modalidad.
+
+#El Usuario elige  un evento del combobox de eventos y llena todos los campos 
+
+de cinta, edad, sexo, categoría y modalidad.
+
+#El usuario presiona “Agregar”.
+
+#El sistema valida los datos ingresados.
+
+#El sistema muestra un mensaje de “Restricción de Horario Creada” .El CU 
+
+termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2.1.   El usuario presiona “Cancelar”. El CU Termina.
+
+4.1.   Cinta Mínima mayor a Cinta Máxima 
+
+         4.1.1 El sistema muestra un mensaje de error “Cinta máxima no puede ser más 
+
+baja que cinta mínima.”. Vuelve al escenario 2.
+
+4.2.   Edad Mínima mayor a Edad Máxima
+
+         4.2.1 El sistema muestra un mensaje de error “Edad máxima no puede ser 
+
+menor a edad mínima.”. Vuelve al escenario 2.
+
+4.3.   Campo vacío
+
+         4.3.1 El sistema muestra un mensaje de error “Llene todos los campos.”. Vuelve 
+
+al escenario 2.
+|-
+|}
+
 {|
 !Caso de Uso
 | SKD_CU_8_6_6 Consultar restricción de evento
