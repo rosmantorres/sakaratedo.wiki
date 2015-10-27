@@ -1641,7 +1641,7 @@ Este módulo se encargara de gestionar las restricciones de cintas y eventos.
 | Creación de restricciones para un horario.
 |-
 !Condición Final de Fallo
-| No se crean las restriccioones del horario.
+| No se crean las restricciones del horario.
 |-
 !Actor Primario
 |* Administrador
@@ -1661,8 +1661,8 @@ El sistema muestra un mensaje de “Restricción de Horario Creada” .El CU ter
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-2.1. El usuario presiona “Cancelar”. El CU Termina.
-
+2.1. El usuario presiona “Cancelar”
+:El CU Termina.
 4.1. Cinta Mínima mayor a Cinta Máxima
 :4.1.1 El sistema muestra un mensaje de error “Cinta máxima no puede ser más baja que cinta mínima.”.
 4.2. Edad Mínima mayor a Edad Máxima
@@ -1701,10 +1701,10 @@ El sistema muestra un datatable con todos los horarios existentes y que poseen r
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-1.1.   No existen horarios con restricciones creados.
-         1.1.1 El sistema muestra un mensaje “No hay horarios con restricciones.”.
-2.1.   Horario o Id buscado no esxiste.
-         2.1.1 El sistema muestra un mensaje “No hay horarios con restricciones.”.
+1.1. No existen horarios con restricciones creados.
+:1.1.1 El sistema muestra un mensaje “No hay horarios con restricciones.”.
+2.1. Horario o Id buscado no existe.
+:2.1.1 El sistema muestra un mensaje “No hay horarios con restricciones.”.
 |-
 |}
 
@@ -1729,7 +1729,7 @@ El sistema muestra un datatable con todos los horarios existentes y que poseen r
 !Disparador 
 | Usuario activa vínculo de editar restricción del horario a
 
-modificar (boton con lápiz contiguo al horario) en la ventana 
+modificar (botón con lápiz contiguo al horario) en la ventana 
 
 de “Gestión de Horarios”
 |-
@@ -1745,19 +1745,12 @@ de “Gestión de Horarios”
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-2.1.   El usuario presiona “Cancelar”. El CU Termina.
-
-4.1.   Cinta Mínima mayor a Cinta Máxima
-
-         3.1.1 El sistema muestra un mensaje de error “Cinta máxima no puede ser más 
-
-baja que cinta mínima.”.
-
-3.2.   Edad Mínima mayor a Edad Máxima 
-
-         3.2.1 El sistema muestra un mensaje de error “Edad máxima no puede ser 
-
-menor a edad mínima.”.
+2.1. El usuario presiona “Cancelar”.
+:El CU Termina.
+4.1. Cinta Mínima mayor a Cinta Máxima
+:4.1.1 El sistema muestra un mensaje de error “Cinta máxima no puede ser más baja que cinta mínima.”.
+4.2. Edad Mínima mayor a Edad Máxima
+:3.2.1 El sistema muestra un mensaje de error “Edad máxima no puede ser menor a edad mínima.”.
 |-
 |}
 
