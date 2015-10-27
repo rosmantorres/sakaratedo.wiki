@@ -3000,10 +3000,10 @@ Este módulo se encargara de todo lo relacionado con la generación de reportes 
 |SKD_CU_13_1_1 Reporte estadística campeonatos.
 |-
 !Precondición
-|Iniciar Sesión.
-|Data cargada exitosamente.
-|Elegir un atleta que este registrado en la base de datos
-|Elegir un rival que este registrado en la base de datos.  
+*Iniciar Sesión.
+*Data cargada exitosamente.
+*Elegir un atleta que este registrado en la base de datos
+*Elegir un rival que este registrado en la base de datos.  
 |-
 !Condición Final de Éxito
 |Estadística de partidos ganados y perdidos entre un atleta y otro, indicando su edad, peso, altura y kyu.
