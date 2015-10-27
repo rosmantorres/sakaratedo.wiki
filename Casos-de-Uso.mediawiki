@@ -1829,25 +1829,15 @@ Eventos”
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-2.1.   El usuario presiona “Cancelar”. El CU Termina.
+2.1. El usuario presiona “Cancelar”.
+:El CU Termina.
 
-4.1.   Cinta Mínima mayor a Cinta Máxima 
-
-         4.1.1 El sistema muestra un mensaje de error “Cinta máxima no puede ser más 
-
-baja que cinta mínima.”. Vuelve al escenario 2.
-
-4.2.   Edad Mínima mayor a Edad Máxima
-
-         4.2.1 El sistema muestra un mensaje de error “Edad máxima no puede ser 
-
-menor a edad mínima.”. Vuelve al escenario 2.
-
-4.3.   Campo vacío
-
-         4.3.1 El sistema muestra un mensaje de error “Llene todos los campos.”. Vuelve 
-
-al escenario 2.
+4.1. Cinta Mínima mayor a Cinta Máxima 
+:4.1.1 El sistema muestra un mensaje de error “Cinta máxima no puede ser más baja que cinta mínima.”. Vuelve al escenario 2.
+4.2. Edad Mínima mayor a Edad Máxima
+:4.2.1 El sistema muestra un mensaje de error “Edad máxima no puede ser menor a edad mínima.”. Vuelve al escenario 2.
+4.3. Campo vacío
+:4.3.1 El sistema muestra un mensaje de error “Llene todos los campos.”. Vuelve al escenario 2.
 |-
 |}
 
@@ -1880,10 +1870,10 @@ al escenario 2.
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-1.1.   No existen eventos con restricciones creados
-         1.1.1 El sistema muestra un mensaje “No hay eventos con restricciones.”.
-2.1.   Evento o Id buscado no existe.
-         2.1.1 El sistema muestra un mensaje “No hay eventos con restricciones.”.
+1.1. No existen eventos con restricciones creados
+:1.1.1 El sistema muestra un mensaje “No hay eventos con restricciones.”.
+2.1. Evento o Id buscado no existe.
+:2.1.1 El sistema muestra un mensaje “No hay eventos con restricciones.”.
 |-
 |}
 
@@ -1919,11 +1909,12 @@ al escenario 2.
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-2.1.   El usuario presiona “Cancelar”. El CU Termina.
-4.1.   Cinta Mínima mayor a Cinta Máxima
-         3.1.1 El sistema muestra un mensaje de error “Cinta máxima no puede ser más baja que cinta mínima.”. Vuelve al paso 2.
-3.2.   Edad Mínima mayor a Edad Máxima
-         3.2.1 El sistema muestra un mensaje de error “Edad máxima no puede ser menor a edad mínima.”. Vuelve al paso 2.
+2.1. El usuario presiona “Cancelar”.
+:El CU Termina.
+4.1. Cinta Mínima mayor a Cinta Máxima
+:4.1.1 El sistema muestra un mensaje de error “Cinta máxima no puede ser más baja que cinta mínima.”. Vuelve al paso 2.
+4.2. Edad Mínima mayor a Edad Máxima
+:4.2.1 El sistema muestra un mensaje de error “Edad máxima no puede ser menor a edad mínima.”. Vuelve al paso 2.
 
 |-
 |}
@@ -1953,14 +1944,14 @@ al escenario 2.
 |-
 |colspan="2"|
 #El sistema muestra una sub-ventana preguntando si desea eliminar las restricciones del evento.
-#El usuario presiona “Si”.
+#El usuario presiona “Eliminar”.
 #El sistema muestra un mensaje de “Restricciones eliminadas” .El CU termina.
 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-2.1.   El usuario presiona “No”. El CU Termina. 
+2.1. El usuario presiona “Cancelar”. El CU Termina. 
 |-
 |}
 
@@ -1999,9 +1990,10 @@ al escenario 2.
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-6.1.   El usuario presiona “Cancelar”. El CU Termina.
-6.2.   Campo vacío
-         6.2.1 El sistema muestra un mensaje de error “Llene todos los campos.”. 
+6.1. El usuario presiona “Cancelar”.
+:El CU Termina.
+6.2. Campo vacío
+:6.2.1 El sistema muestra un mensaje de error “Llene todos los campos.”. Vuelve al punto 3
 
 |-
 |}
@@ -2035,13 +2027,10 @@ al escenario 2.
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-1.1.   No existen cintas con restricciones creados.
-
-         1.1.1 El sistema muestra un mensaje “No hay cintas con restricciones.”.
-
-2.1.   Cinta o Id buscado no existe.
-
-         2.1.1 El sistema muestra un mensaje “No hay cintas con restricciones.”.
+1.1. No existen cintas con restricciones creados.
+:1.1.1 El sistema muestra un mensaje “No hay cintas con restricciones.”.
+2.1. Cinta o Id buscado no existe.
+:2.1.1 El sistema muestra un mensaje “No hay cintas con restricciones.”.
 |-
 |}
 
@@ -2082,9 +2071,10 @@ al escenario 2.
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-6.1.   El usuario presiona “Cancelar”. El CU Termina.
-6.2.   Campo vacío
-         6.2.1 El sistema muestra un mensaje de error “Llene todos los campos.”.
+6.1. El usuario presiona “Cancelar”.
+:El CU Termina.
+6.2. Campo vacío
+:6.2.1 El sistema muestra un mensaje de error “Llene todos los campos.”.
 
 |-
 |}
@@ -2119,7 +2109,8 @@ al escenario 2.
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-2.1.   El usuario presiona “Cancelar”. El CU Termina.
+2.1. El usuario presiona “Cancelar”.
+:El CU Termina.
 |-
 |}
 
