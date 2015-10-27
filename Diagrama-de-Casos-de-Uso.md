@@ -57,7 +57,7 @@ A continuación se muestran los diagramas de Caso de Uso por módulo:
 
 ##Módulo 13
 ###Gestión de Reportes del sistema.
-[ ![Diagrama de Caso de Uso Modulo 13](http://i.imgur.com/6drnmZQ.jpg =300x) ](http://i.imgur.com/6drnmZQ.jpg)
+[ ![Diagrama de Caso de Uso Modulo 13](http://i.imgur.com/oYMy49x.jpg =300x) ](http://i.imgur.com/oYMy49x.jpg)
 
 
 
