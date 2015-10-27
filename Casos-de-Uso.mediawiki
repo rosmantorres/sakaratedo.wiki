@@ -121,7 +121,7 @@ del usuario.
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-7-A. La contraseña introducida no cumple con el formato correspondiente.
+6-A. La contraseña introducida no cumple con el formato correspondiente.
 :A1. El sistema muestra un mensaje indicando el formato que debe tener la contraseña. El CU Termina.
 |-
 |}
