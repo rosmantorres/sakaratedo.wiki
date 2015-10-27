@@ -1661,8 +1661,8 @@ Este módulo se encargara de gestionar las restricciones de cintas y eventos.
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-2.1. El usuario presiona “Cancelar”, el CU Termina
-
+2.1. El usuario presiona “Cancelar”
+:El CU Termina
 4.1. Cinta Mínima mayor a Cinta Máxima
 :4.1.1 El sistema muestra un mensaje de error “Cinta máxima no puede ser más baja que cinta mínima.”. Vuelve al paso 2.
 4.2. Edad Mínima mayor a Edad Máxima
@@ -1694,7 +1694,7 @@ Este módulo se encargara de gestionar las restricciones de cintas y eventos.
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-El sistema muestra un datatable con todos los horarios existentes y que poseen restricciones.
+#El sistema muestra un datatable con todos los horarios existentes y que poseen restricciones.
 #El usuario escribe el “Horario” o “Id” en el campo de buscar.
 #El sistema muestra solo la información referente al horario o id buscado. El CU Termina.. 
 |-
@@ -1711,7 +1711,7 @@ El sistema muestra un datatable con todos los horarios existentes y que poseen r
 
 {|
 !Caso de Uso
-| SKD_CU_8_3_3 Consultar restricción de horario
+| SKD_CU_8_3_3 Modificar restricción de horario
 |-
 !Precondición
 |* Conexión de red
@@ -1750,7 +1750,7 @@ de “Gestión de Horarios”
 4.1. Cinta Mínima mayor a Cinta Máxima
 :4.1.1 El sistema muestra un mensaje de error “Cinta máxima no puede ser más baja que cinta mínima.”.
 4.2. Edad Mínima mayor a Edad Máxima
-:3.2.1 El sistema muestra un mensaje de error “Edad máxima no puede ser menor a edad mínima.”.
+:4.2.1 El sistema muestra un mensaje de error “Edad máxima no puede ser menor a edad mínima.”.
 |-
 |}
 
@@ -1783,13 +1783,13 @@ Horarios”
 |-
 |colspan="2"|
 #El sistema muestra una subventana preguntando si desea eliminar las restricciones del horario.
-#El usuario presiona “Si”.
+#El usuario presiona “Eliminar”.
 #El sistema muestra un mensaje de “Restricciones eliminadas” .El CU termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-2.1.   El usuario presiona “No”. El CU Termina.
+2.1.   El usuario presiona “Cancelar”. El CU Termina.
 |-
 |}
 
