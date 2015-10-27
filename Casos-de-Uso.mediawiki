@@ -2967,129 +2967,243 @@ Este módulo se encargara de todo lo relacionado con la generación de reportes 
 
 {|
 !Caso de Uso
-|SKD_CU_13_1_1 Exportar reporte a formato PDF 
+|SKD_CU_13_1_1 Reporte estadisticas campeonatos.
 |-
 !Precondición
 |*Iniciar Sesión.
-*Registrar Organización.
-*Registrar Evento.
+*Data cargada exitosamente.
+*Elegir un atleta que este regitrado en la base de datos
+*Elegir un rical que est regitrado en la base de datos.
 |-
 !Condición Final de Éxito
-|Creación de la competencia exitosamente, registrado en base de datos. 
+|Estadistica de partidos ganados y perdidos entre un atleta y otro, indicando su edad, peso, altura y kyu
 |-
 !Condición Final de Fallo
-|Competencia no registrada en base de datos.
+|Ningun atleta registrado en base de datos.
 |-
 !Actor Primario
 |*(Actor(es)).
 |-
 !Disparador 
-|Seleccionar la opción “Eventos” → “Eventos y Competencias” → "Gestión de Competencias" → "Crear Competencia".
+|Seleccionar la opción "Dojo” → “Reportes Dojo” → "Estadisticas de Enfrentamiento".
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El actor selecciona la opción “Eventos” → “Eventos y Competencias” → "Gestión de Competencias" → "Crear Competencia".
-#El sistema muestra el formulario de creación de competencia.
-#El actor introduce la información necesaria para crear la competencia y presiona el botón "Crear".
-#El sistema valida que todos los campos introducidos por el actor sean correctos y se registra la competencia en base de datos con estado "Por Iniciarse". Se muestra un mensaje de operación exitosa. El actor es redireccionado a la pantalla lista de competencias. El CU termina. 
+#El actor selecciona la opción "Dojo” → “Reportes Dojo” → "Estadisticas de Enfrentamiento".
+#El actor introduce la información necesaria para buscar al atleta.
+#El sistema muestra la informacion sobre los resultados entre un atleta y otro.
+
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-1-A. El actor no ha seleccionado un evento anteriormente.
-:A1. El sistema muestra un mensaje de alerta "No se ha seleccionado un evento". El CU Termina.
-2-A. El actor no ha ingresado ningún valor en los campos del formulario de creación.
-:A1. El sistema despliega una notificación indicando que los campos no deben estar vacíos. El CU Termina.
-3-A. El actor ha presionado el botón de "Cancelar".
-:A1. El actor es redireccionado a la pantalla de lista de competencias. El CU termina.
+1-A. El actor no ha ingresado ningún valor en el campo de busqueda.
+:A1. El sistema muestra un mensaje de alerta "No se ha seleccionado ningun atleta". El CU Termina.
+|}
+
+
+{|
+!Caso de Uso
+|SKD_CU_13_2_2 Reporte participación a eventos
+|-
+!Precondición
+|*Iniciar Sesión.
+*Data cargada exitosamente.
+|-
+!Condición Final de Éxito
+|Listado de los campeonatos, indicando fecha, nombre y lugar del campeonato, clasificado por atleta.
+|-
+!Condición Final de Fallo
+|Ningun campeonato registrado en base de datos.
+|-
+!Actor Primario
+|*(Actor(es)).
+|-
+!Disparador 
+|Seleccionar la opción "Dojo” → “Reportes Dojo” → "Asistencia a Evento".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El actor selecciona la opción "Dojo” → “Reportes Dojo” → "Asistencia a Evento".
+#El actor introduce la información necesaria para buscar al atleta.
+#El sistema muestra el reporte de los eventos del atleta en los distintos campeonatos que ha participado.El CU termina.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1-A. El actor no ha ingresado ningún valor en el campo de busqueda.
+:A1. El sistema muestra un mensaje de alerta "No se ha seleccionado ningun atleta". El CU Termina.
+|}
+
+{|
+!Caso de Uso
+|SKD_CU_13_3_3 Reporte de programas por Kyu
+|-
+!Precondición
+|*Iniciar Sesión.
+*Elegir la imagen del kyu
+*Data cargada exitosamente.
+|-
+!Condición Final de Éxito
+|Listado del programa depende del kyu que se seleccione.
+|-
+!Condición Final de Fallo
+|Ninguna data referente registrada en base de datos.
+|-
+!Actor Primario
+|*(Actor(es)).
+|-
+!Disparador 
+|Seleccionar la opción "Dojo” → “Reportes Dojo” → "Programa técnico del Kyu".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El actor selecciona la opción "Dojo” → “Reportes Dojo” → "Programa técnico del Kyu".
+#El actor introduce la información necesaria para buscar el programa.
+#El sistema muestra el la información acerca del programa del Kyu elegido.El CU termina.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+
+|}
+
+{|
+!Caso de Uso
+|SKD_CU_13_5_5 Reporte de cintas asignadas 
+|-
+!Precondición
+|*Iniciar Sesión.
+*Elegir la imagen del kyu
+*Data cargada exitosamente.
+|-
+!Condición Final de Éxito
+|Listado de los atletas clasificados por Kyu. 
+|-
+!Condición Final de Fallo
+|Ningún atleta registrada en base de datos.
+|-
+!Actor Primario
+|*(Actor(es)).
+|-
+!Disparador 
+|Seleccionar la opción "Dojo” → “Reportes Dojo” → "Kyu Atleta".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El actor selecciona la opción "Dojo” → “Reportes Dojo” → "Kyu Atleta".
+#El actor elegi la imagen de la cinta para buscarlos atletas.
+#El sistema muestra el la información acerca delatleta del Kyu elegido.El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+
 |-
 |}
 
 {|
 !Caso de Uso
-|SKD_CU_12_2_2 Modificar Competencia 
+|SKD_CU_13_6_6 Reporte de asistecnia 
 |-
 !Precondición
 |*Iniciar Sesión.
-*Registrar Organización.
-*Registrar Evento
-*Crear Competencia.
+*Data cargada exitosamente.
+*Elegir un atleta que este regitrado en la base de datos
 |-
 !Condición Final de Éxito
-|Modificación de la competencia exitosamente, registrado en base de datos. 
+|Listado de los atletas con su asistencia. 
 |-
 !Condición Final de Fallo
-|Competencia no modificada.
+|Ningún atleta registrada en base de datos.
 |-
 !Actor Primario
 |*(Actor(es)).
 |-
 !Disparador 
-|Seleccionar la opción “Eventos” → “Eventos y Competencias” → "Gestión de Competencias" → "Listar Competencias" → "Modificar Competencia".
+|Seleccionar la opción "Dojo” → “Reportes Dojo” → "Asistencia a las Practicas".
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El actor selecciona la opción “Eventos” → “Eventos y Competencias” → "Gestión de Competencias" → "Listar Competencias"  → "Modificar Competencia".
-#El sistema muestra el formulario de modificación de competencia con los datos previos de la competencia seleccionada.
-#El actor modifica la información necesaria para actualizar la competencia y presiona el botón "Actualizar".
-#El sistema valida que todos los campos introducidos por el actor sean correctos y se registra la competencia modificada en base de datos. Se muestra un mensaje de operación exitosa. El actor es redireccionado a la pantalla lista de competencias. El CU termina. 
+#El actor selecciona la opción "Dojo” → “Reportes Dojo” → "Asistencia a las Practicas".
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-1-A. La competencia posee un estado de “En Desarrollo” o “Finalizada”.
-:A1. El sistema muestra un mensaje de alerta "No se ha podido actualizar la competencia". El CU Termina.
-2-A. El actor no ha ingresado ningún valor en los campos del formulario de modificación.
-:A1. El sistema despliega una notificación indicando que los campos no deben estar vacíos. El CU Termina.
-3-A. El actor ha presionado el botón de "Cancelar".
-:A1. El actor es redireccionado a la pantalla de lista de competencias. El CU termina.
+
 |-
 |}
 
 {|
 !Caso de Uso
-|SKD_CU_12_3_3 Eliminar Competencia 
+|SKD_CU_13_7_7 Reporte Dojos Asociados 
 |-
 !Precondición
 |*Iniciar Sesión.
-*Registrar Organización.
-*Registrar Evento
-*Crear Competencia.
+*Data cargada exitosamente.
 |-
 !Condición Final de Éxito
-|Eliminación de la competencia exitosamente, eliminado de base de datos. 
+|Listado de los dojos asociados 
 |-
 !Condición Final de Fallo
-|Competencia no eliminada.
+|Ningún dojo registrado en base de datos.
 |-
 !Actor Primario
 |*(Actor(es)).
 |-
 !Disparador 
-|Seleccionar la opción “Eventos” → “Eventos y Competencias” → "Gestión de Competencias" → "Listar Competencia" → "Eliminar Competencia".
+|Seleccionar la opción "Dojo” → “Reportes Dojo” → "Dojos Asociados".
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El actor selecciona la opción “Eventos” → “Eventos y Competencias” → "Gestión de → "Listar Competencia" → "Eliminar Competencia".
-#El sistema muestra la ventana de confirmación de eliminación.
-#El actor presiona el botón "Eliminar".
-#Se elimina la competencia de base de datos. Se muestra un mensaje de operación exitosa. El actor es redireccionado a la pantalla lista de competencias. El CU termina. 
+#El actor selecciona la opción "Dojo” → “Reportes Dojo” → "Asistencia a las Practicas".
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-1-A. La competencia posee un estado de “En Desarrollo” o “Finalizada”.
-:A1. El sistema muestra un mensaje de alerta "No se ha podido eliminar la competencia". El CU Termina.
-2-A. El actor ha presionado el botón de "Cancelar".
-:A1. El actor es redireccionado a la pantalla de lista de competencias. El CU termina.
+
 |-
 |}
 
+{|
+!Caso de Uso
+|SKD_CU_13_8_8 Exportar a .PDF 
+|-
+!Precondición
+|*Iniciar Sesión.
+*Data cargada exitosamente.
+|-
+!Condición Final de Éxito
+|Generacion del documento en formato .pdf 
+|-
+!Condición Final de Fallo
+|Ningún informacion registrada en base de datos.
+|-
+!Actor Primario
+|*(Actor(es)).
+|-
+!Disparador 
+|
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
 
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
 
+|-
+|}
 
 ==Modulo 14==
 ===Módulo para la gestión de planillas===
