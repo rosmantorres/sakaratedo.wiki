@@ -70,7 +70,7 @@ Módulo encargado de el ingreso y la recuperación de la contraseña.
 |SKD_RF_1_4
 |-
 !Requerimiento
-|El sistema deberá  enviar un link a la cuenta de correos registrada para el restablecimiento de la contraseña.
+|El sistema deberá  enviar un correo a la cuenta de usuario registrada para el restablecimiento de la contraseña.
 |-
 !Prioridad del Requerimiento
 |Alta.
@@ -107,7 +107,7 @@ Módulo encargado de gestionar los roles y su seguridad.
 |SKD_RF_2_2
 |-
 !Requerimiento
-|El sistema deberá permitir que dependiendo del rol del usuario, este tenga privilegios específicos.
+|El sistema deberá permitir el despliegue de las opciones del menú de acuerdo al del rol del usuario
 |-
 !Prioridad del Requerimiento
 |Alta.
