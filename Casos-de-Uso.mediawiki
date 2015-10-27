@@ -2119,8 +2119,9 @@ Eventos”
 | SKD_CU_8_13_13 Filtrar atletas
 |-
 !Precondición
-|*Conexión de red
+|*Conexión de red.
 *Registro previo del horario o evento con sus respectivas restricciones.
+*Parámetros de búsqueda.
 |-
 !Condición Final de Éxito
 | Filtrado de atletas por él o los filtros provistos.  
@@ -2129,7 +2130,7 @@ Eventos”
 | Fallo del filtrado correcto de atletas por él o los filtros provistos.  
 |-
 !Actor Primario
-|* 
+|* Sistema
 |-
 !Disparador 
 | 
@@ -2137,7 +2138,7 @@ Eventos”
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El sistema muestra los elementos por los cuales filtrar.
+#El sistema muestra los elementos por los cuales se realizó el filtrado.
 #El sistema muestra los Resultados obtenidos. El CU termina.
 
 
@@ -2155,8 +2156,9 @@ Eventos”
 | SKD_CU_8_14_14 Filtro de atletas por competencias
 |-
 !Precondición
-|*Conexión de red
-*Inicio de sesión con rol Administrador.
+|*Conexión de red.
+*Registro previo de las competencias con sus respectivas restricciones.
+*Parámetros de búsqueda.
 |-
 !Condición Final de Éxito
 | Filtrado correcto de atletas por él o los filtros provistos.   
@@ -2165,7 +2167,7 @@ Eventos”
 | Fallo del filtrado correcto de atletas por él o los filtros provistos.    
 |-
 !Actor Primario
-|* 
+|* Sistema
 |-
 !Disparador 
 | 
@@ -2190,8 +2192,9 @@ Eventos”
 | SKD_CU_8_15_15 Filtrar atletas por cinta para eventos
 |-
 !Precondición
-|*Conexión de red
-*Inicio de sesión con rol Administrador.
+|*Conexión de red.
+*Registro previo del horario o evento con sus respectivas restricciones.
+*Parámetros de búsqueda.
 |-
 !Condición Final de Éxito
 | Filtrado correcto de atletas por él o los filtros provistos.   
@@ -2200,7 +2203,7 @@ Eventos”
 | Fallo del filtrado correcto de atletas por él o los filtros provistos.  
 |-
 !Actor Primario
-|*
+|*Sistema
 |-
 !Disparador 
 | 
