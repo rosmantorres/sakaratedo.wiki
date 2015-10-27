@@ -3050,12 +3050,12 @@ Este módulo se encargara de todo lo relacionado con la generación de reportes 
 |*Entrenador.
 |-
 !Disparador 
-|Seleccionar la opción "Dojo" → “Reportes Dojo" → "Asistencia a Evento".
+|Seleccionar la opción "Dojo" → "Reportes Dojo" → "Asistencia a Evento".
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El actor selecciona la opción "Dojo" → “Reportes Dojo" → "Asistencia a Evento".
+#El actor selecciona la opción "Dojo" → "Reportes Dojo" → "Asistencia a Evento".
 #El actor introduce la información necesaria para buscar al atleta.
 #El sistema muestra el reporte de los eventos del atleta en los distintos campeonatos que ha participado.El CU termina.
 
@@ -3063,8 +3063,8 @@ Este módulo se encargara de todo lo relacionado con la generación de reportes 
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-1-A. El actor no ha ingresado ningún valor en el campo de busqueda.
-:A1. El sistema muestra un mensaje de alerta "No se ha seleccionado ningun atleta". El CU Termina.
+1-A. El actor no ha ingresado ningún valor en el campo de búsqueda.
+:A1. El sistema muestra un mensaje de alerta "No se ha seleccionado ningún atleta". El CU Termina.
 |-
 |}
 
@@ -3087,12 +3087,12 @@ Este módulo se encargara de todo lo relacionado con la generación de reportes 
 |*Atleta.
 |-
 !Disparador 
-|Seleccionar la opción "Dojo" → “Reportes Dojo" → "Programa técnico del Kyu".
+|Seleccionar la opción "Dojo" → "Reportes Dojo" → "Programa técnico del Kyu".
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El actor selecciona la opción "Dojo" → “Reportes Dojo" → "Programa técnico del Kyu".
+#El actor selecciona la opción "Dojo" → "Reportes Dojo" → "Programa técnico del Kyu".
 #El actor introduce la información necesaria para buscar el programa.
 #El sistema muestra el la información acerca del programa del Kyu elegido.El CU termina.
 
@@ -3122,7 +3122,7 @@ Este módulo se encargara de todo lo relacionado con la generación de reportes 
 |*Entrenador.
 |-
 !Disparador 
-|Seleccionar la opción "Dojo" → “Reportes Dojo" → "Kyu Atleta".
+|Seleccionar la opción "Dojo" → "Reportes Dojo" → "Kyu Atleta".
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
@@ -3157,7 +3157,7 @@ Este módulo se encargara de todo lo relacionado con la generación de reportes 
 |*Entrenador.
 |-
 !Disparador 
-|Seleccionar la opción "Dojo" → “Reportes Dojo" → "Asistencia a las Practicas".
+|Seleccionar la opción "Dojo" → "Reportes Dojo" → "Asistencia a las Practicas".
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
@@ -3189,12 +3189,12 @@ Este módulo se encargara de todo lo relacionado con la generación de reportes 
 |*Entrenador.
 |-
 !Disparador 
-|Seleccionar la opción "Dojo" → “Reportes Dojo" → "Dojos Asociados".
+|Seleccionar la opción "Dojo" → "Reportes Dojo" → "Dojos Asociados".
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El actor selecciona la opción "Dojo" → “Reportes Dojo" → "Asistencia a las Practicas".
+#El actor selecciona la opción "Dojo" → "Reportes Dojo" → "Asistencia a las Practicas".
 |-
 !colspan="2"|Extensiones
 |-
@@ -3212,10 +3212,10 @@ Este módulo se encargara de todo lo relacionado con la generación de reportes 
 *Data cargada exitosamente.
 |-
 !Condición Final de Éxito
-|Generacion del documento en formato .pdf 
+|Generación del documento en formato .pdf 
 |-
 !Condición Final de Fallo
-|Ningún informacion registrada en base de datos.
+|Ningún información registrada en base de datos.
 |-
 !Actor Primario
 |*Actor.
