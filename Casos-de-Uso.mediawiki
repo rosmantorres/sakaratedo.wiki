@@ -2994,6 +2994,7 @@ Este módulo se encargará de gestionar la creación, modificación y eliminaci�
 ===Módulo para la gestión de Reportes del Dojo===
 Este módulo se encargara de todo lo relacionado con la generación de reportes del sistema.
 
+
 {|
 !Caso de Uso
 |SKD_CU_13_1_1 Reporte estadística campeonatos. 
@@ -3008,20 +3009,26 @@ Este módulo se encargara de todo lo relacionado con la generación de reportes 
 |Estadística de partidos ganados y perdidos entre un atleta y otro, indicando su edad, peso, altura y kyu.
 |-
 !Condición Final de Fallo
-|Ningún atleta registrado en base de datos.   
+|Ningún atleta registrado en base de datos.  
 |-
 !Actor Primario
 |*Atleta.
 |-
 !Disparador 
-|Seleccionar la opción "Dojo” → “Reportes Dojo” → "Estadísticas de Enfrentamiento".  
+|El actor presiona la opción “Registrar Planilla”.  
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El actor selecciona la opción "Dojo” → “Reportes Dojo” → "Estadísticas de Enfrentamiento".
-#El actor introduce la información necesaria para buscar al atleta.
-#El sistema muestra la información sobre los resultados entre un atleta y otro.
+# El actor presiona la opción “Registrar Planilla”.
+# El sistema despliega la interfaz de registro de planilla.
+# El actor selecciona el tipo de planilla.
+# El actor introduce el nombre de la planilla.
+# El actor selecciona los datos necesarios para la creación de la planilla.
+# El actor selecciona la opción "Registrar".
+# El sistema almacena la información de la planilla.
+# El sistema muestra el mensaje: “Su planilla se registró exitosamente”.
+# El sistema despliega la interfaz “Consultar Planillas”: El Caso de Uso termina.
 |-
 !colspan="2"|Extensiones
 |-
