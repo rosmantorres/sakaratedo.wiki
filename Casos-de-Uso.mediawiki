@@ -3004,7 +3004,7 @@ Este módulo se encargara de todo lo relacionado con la generación de reportes 
 |*Iniciar Sesión.
 *Data cargada exitosamente.
 *Elegir un atleta que este regitrado en la base de datos
-*Elegir un rical que est regitrado en la base de datos.
+*Elegir un rival que est regitrado en la base de datos.
 |-
 !Condición Final de Éxito
 |Estadistica de partidos ganados y perdidos entre un atleta y otro, indicando su edad, peso, altura y kyu
@@ -3013,7 +3013,7 @@ Este módulo se encargara de todo lo relacionado con la generación de reportes 
 |Ningun atleta registrado en base de datos.
 |-
 !Actor Primario
-|*(Actor(es)).
+|*Atleta
 |-
 !Disparador 
 |Seleccionar la opción "Dojo” → “Reportes Dojo” → "Estadisticas de Enfrentamiento".
@@ -3024,13 +3024,13 @@ Este módulo se encargara de todo lo relacionado con la generación de reportes 
 #El actor selecciona la opción "Dojo” → “Reportes Dojo” → "Estadisticas de Enfrentamiento".
 #El actor introduce la información necesaria para buscar al atleta.
 #El sistema muestra la informacion sobre los resultados entre un atleta y otro.
-
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
 1-A. El actor no ha ingresado ningún valor en el campo de busqueda.
 :A1. El sistema muestra un mensaje de alerta "No se ha seleccionado ningun atleta". El CU Termina.
+|-
 |}
 
 
@@ -3067,6 +3067,7 @@ Este módulo se encargara de todo lo relacionado con la generación de reportes 
 |colspan="2"|
 1-A. El actor no ha ingresado ningún valor en el campo de busqueda.
 :A1. El sistema muestra un mensaje de alerta "No se ha seleccionado ningun atleta". El CU Termina.
+|-
 |}
 
 {|
@@ -3101,7 +3102,7 @@ Este módulo se encargara de todo lo relacionado con la generación de reportes 
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-
+|-
 |}
 
 {|
