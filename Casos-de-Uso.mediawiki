@@ -3032,6 +3032,209 @@ Este módulo se encargara de todo lo relacionado con la generación de reportes 
 |-
 |}
 
+{|
+!Caso de Uso
+|SKD_CU_13_2_2 Reporte participación a eventos
+|-
+!Precondición
+|*Iniciar Sesión.
+*Data cargada exitosamente.
+|-
+!Condición Final de Éxito
+|Listado de los campeonatos, indicando fecha, nombre y lugar del campeonato, clasificado por atleta.
+|-
+!Condición Final de Fallo
+|Ningun campeonato registrado en base de datos.
+|-
+!Actor Primario
+|*Entrenador.
+|-
+!Disparador 
+|Seleccionar la opción "Dojo" → “Reportes Dojo" → "Asistencia a Evento".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El actor selecciona la opción "Dojo" → “Reportes Dojo" → "Asistencia a Evento".
+#El actor introduce la información necesaria para buscar al atleta.
+#El sistema muestra el reporte de los eventos del atleta en los distintos campeonatos que ha participado.El CU termina.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1-A. El actor no ha ingresado ningún valor en el campo de busqueda.
+:A1. El sistema muestra un mensaje de alerta "No se ha seleccionado ningun atleta". El CU Termina.
+|-
+|}
+
+{|
+!Caso de Uso
+|SKD_CU_13_3_3 Reporte de programas por Kyu
+|-
+!Precondición
+|*Iniciar Sesión.
+*Elegir la imagen del kyu
+*Data cargada exitosamente.
+|-
+!Condición Final de Éxito
+|Listado del programa depende del kyu que se seleccione.
+|-
+!Condición Final de Fallo
+|Ninguna data referente registrada en base de datos.
+|-
+!Actor Primario
+|*Atleta.
+|-
+!Disparador 
+|Seleccionar la opción "Dojo" → “Reportes Dojo" → "Programa técnico del Kyu".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El actor selecciona la opción "Dojo" → “Reportes Dojo" → "Programa técnico del Kyu".
+#El actor introduce la información necesaria para buscar el programa.
+#El sistema muestra el la información acerca del programa del Kyu elegido.El CU termina.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+|-
+|}
+
+{|
+!Caso de Uso
+|SKD_CU_13_5_5 Reporte de cintas asignadas 
+|-
+!Precondición
+|*Iniciar Sesión.
+*Elegir la imagen del kyu
+*Data cargada exitosamente.
+|-
+!Condición Final de Éxito
+|Listado de los atletas clasificados por Kyu. 
+|-
+!Condición Final de Fallo
+|Ningún atleta registrada en base de datos.
+|-
+!Actor Primario
+|*Entrenador.
+|-
+!Disparador 
+|Seleccionar la opción "Dojo" → “Reportes Dojo" → "Kyu Atleta".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El actor selecciona la opción "Dojo" → “Reportes Dojo" → "Kyu Atleta".
+#El actor elige la imagen de la cinta para buscarlos atletas.
+#El sistema muestra el la información acerca del atleta del Kyu elegido.El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+
+|-
+|}
+
+{|
+!Caso de Uso
+|SKD_CU_13_6_6 Reporte de asistencia 
+|-
+!Precondición
+|*Iniciar Sesión.
+*Data cargada exitosamente.
+*Elegir un atleta que este registrado en la base de datos
+|-
+!Condición Final de Éxito
+|Listado de los atletas con su asistencia. 
+|-
+!Condición Final de Fallo
+|Ningún atleta registrada en base de datos.
+|-
+!Actor Primario
+|*Entrenador.
+|-
+!Disparador 
+|Seleccionar la opción "Dojo" → “Reportes Dojo" → "Asistencia a las Practicas".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El actor selecciona la opción "Dojo" → “Reportes Dojo" → "Asistencia a las Practicas".
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+
+|-
+|}
+
+{|
+!Caso de Uso
+|SKD_CU_13_7_7 Reporte Dojos Asociados 
+|-
+!Precondición
+|*Iniciar Sesión.
+*Data cargada exitosamente.
+|-
+!Condición Final de Éxito
+|Listado de los dojos asociados 
+|-
+!Condición Final de Fallo
+|Ningún dojo registrado en base de datos.
+|-
+!Actor Primario
+|*Entrenador.
+|-
+!Disparador 
+|Seleccionar la opción "Dojo" → “Reportes Dojo" → "Dojos Asociados".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El actor selecciona la opción "Dojo" → “Reportes Dojo" → "Asistencia a las Practicas".
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+
+|-
+|}
+
+{|
+!Caso de Uso
+|SKD_CU_13_8_8 Exportar a .PDF 
+|-
+!Precondición
+|*Iniciar Sesión.
+*Data cargada exitosamente.
+|-
+!Condición Final de Éxito
+|Generacion del documento en formato .pdf 
+|-
+!Condición Final de Fallo
+|Ningún informacion registrada en base de datos.
+|-
+!Actor Primario
+|*Actor.
+|-
+!Disparador 
+|
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+
+|-
+|}
+
 ==Modulo 14==
 ===Módulo para la gestión de planillas===
 Este módulo se encargará de la gestión de planillas de inscripción, retiro, vacaciones o permisos, etc.
