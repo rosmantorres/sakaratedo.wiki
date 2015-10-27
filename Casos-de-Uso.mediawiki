@@ -92,7 +92,7 @@ del usuario.
 |-
 !Precondición
 |*Conexión de red.
-* Ingresar a la página de inicio del sistema.
+* Solicitar restablecimiento de contraseña.
 |-
 !Condición Final de Éxito
 |Restablecer de forma exitosa  la contraseña. 
@@ -104,31 +104,62 @@ del usuario.
 |*Usuario.
 |-
 !Disparador 
-|El usuario selecciona el link de ¿Olvidaste tu contraseña?.
+|El usuario ingresa al link enviado por el sistema.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario ingresa al link enviado por el sistema.
+#El sistema muestra por pantalla que se ingrese la nueva contraseña.
+#El usuario introduce la nueva contraseña.
+#El sistema solicita que se ingrese nuevamente la contraseña.
+#El usuario introduce la contraseña.
+#El sistema valida que ambas contraseñas coinciden y cumplen con el formato establecido.
+#El sistema registra en la Base de Datos la nueva clave asociada al usuario.
+#El sistema muestra un mensaje de cambio de contraseña exitoso. El CU Termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+7-A. La contraseña introducida no cumple con el formato correspondiente.
+:A1. El sistema muestra un mensaje indicando el formato que debe tener la contraseña. El CU Termina.
+|-
+|}
+
+{|
+!Caso de Uso
+|SKD_CU_1_4_4 Solicitar restablecimiento de contraseña.
+|-
+!Precondición
+|*Conexión de red.
+*Ingresar a la página de inicio del sistema.
+|-
+!Condición Final de Éxito
+|Ingresar con éxito a la zona de restablecer contraseña.
+|-
+!Condición Final de Fallo
+|Fallo al ingresar a la zona de restablecer contraseña.
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador 
+|El usuario selecciona el link de ¿Olvidaste tu contraseña?
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
 #El usuario coloca su correo en el campo indicado
 #El sistema valida el correo
-#El sistema envía correo con link para restablecer contraseña 
+#El sistema envía correo con link para restablecer contraseña
 #El usuario recibe el correo
-#El usuario  ingresa al link
-#El sistema muestra por pantalla que se ingrese la nueva contraseña  
-#El usuario introduce la nueva contraseña
-#El sistema solicita que se ingrese nuevamente la contraseña 
-#El usuario introduce la contraseña 
-#El sistema valida que ambas contraseñas coinciden
-#El sistema registra en la Base de Datos la nueva clave asociada al usuario. 
-#El sistema muestra un mensaje de cambio de contraseña exitoso. El CU Termina.
+#El usuario ingresa al link. El CU Termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-2-A. El correo introducido por el usuario no es válido. 	
+2-A. El correo introducido por el usuario no es válido.
 :A1. El sistema muestra un mensaje indicando que el correo no es válido. El CU Termina.
-7-A. La contraseña introducida no cumple con el formato correspondiente.	
-:A1. El sistema muestra un mensaje indicando el formato que debe tener la contraseña. El CU Termina.
 |-
 |}
 
