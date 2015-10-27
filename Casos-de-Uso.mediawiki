@@ -180,7 +180,7 @@ Este módulo se encargará de definir los roles y sus privilegios.
 *El usuario debió haber iniciado la sesión.
 |-
 !Condición Final de Éxito
-|El usuario de rol de manera exitosa.
+|El usuario cambia de rol de manera exitosa.
 |-
 !Condición Final de Fallo
 |El usuario no pudo cambiar de rol.
