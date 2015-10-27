@@ -3194,7 +3194,7 @@ Este módulo se encargara de todo lo relacionado con la generación de reportes 
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El actor selecciona la opción "Dojo" → "Reportes Dojo" → "Asistencia a las Practicas".
+#El actor selecciona la opción "Dojo" → "Reportes Dojo" → "Dojos Asociados".
 |-
 !colspan="2"|Extensiones
 |-
@@ -3226,6 +3226,39 @@ Este módulo se encargara de todo lo relacionado con la generación de reportes 
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+
+|-
+|}
+
+{|
+!Caso de Uso
+|SKD_CU_13_9_9 Reporte Inventario 
+|-
+!Precondición
+|*Iniciar Sesión.
+*Data cargada exitosamente.
+|-
+!Condición Final de Éxito
+|Listado de los articulos y vestimentas disponibles en el Dojo. 
+|-
+!Condición Final de Fallo
+|Ningún articulo registrado en base de datos.
+|-
+!Actor Primario
+|*Administrador.
+|-
+!Disparador 
+|Seleccionar la opción "Dojo" → "Reportes Dojo" → "Inventario".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El actor selecciona la opción "Dojo" → “Reportes Dojo" → "Inventario".
 
 |-
 !colspan="2"|Extensiones
