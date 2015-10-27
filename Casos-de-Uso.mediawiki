@@ -2990,50 +2990,64 @@ Este módulo se encargará de gestionar la creación, modificación y eliminaci�
 |-
 |}
 
-
 ==Módulo 13==
 ===Módulo para la gestión de Reportes del Dojo===
 Este módulo se encargara de todo lo relacionado con la generación de reportes del sistema.
 
 {|
 !Caso de Uso
-|SKD_CU_13_1_1 Reporte estadística campeonatos.
+|SKD_CU_14_01_01 Registrar Planilla. 
 |-
 !Precondición
-*Iniciar Sesión.
-*Data cargada exitosamente.
-*Elegir un atleta que este registrado en la base de datos
-*Elegir un rival que este registrado en la base de datos.  
+|Se debe haber iniciado sesión por el administrador.
 |-
 !Condición Final de Éxito
-|Estadística de partidos ganados y perdidos entre un atleta y otro, indicando su edad, peso, altura y kyu.
+|Se ha registrado la planilla exitosamente.
 |-
 !Condición Final de Fallo
-|Ningún atleta registrado en base de datos.  
+|No se pudo registrar la planilla.  
 |-
 !Actor Primario
-|*Atleta.
+|*Administrador.
 |-
 !Disparador 
-|Seleccionar la opción "Dojo” → “Reportes Dojo” → "Estadísticas de Enfrentamiento".
+|El actor presiona la opción “Registrar Planilla”.  
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El actor selecciona la opción "Dojo” → “Reportes Dojo” → "Estadísticas de Enfrentamiento".
-#El actor introduce la información necesaria para buscar al atleta.
-#El sistema muestra la información sobre los resultados entre un atleta y otro.
+# El actor presiona la opción “Registrar Planilla”.
+# El sistema despliega la interfaz de registro de planilla.
+# El actor selecciona el tipo de planilla.
+# El actor introduce el nombre de la planilla.
+# El actor selecciona los datos necesarios para la creación de la planilla.
+# El actor selecciona la opción "Registrar".
+# El sistema almacena la información de la planilla.
+# El sistema muestra el mensaje: “Su planilla se registró exitosamente”.
+# El sistema despliega la interfaz “Consultar Planillas”: El Caso de Uso termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-1-A. El actor no ha ingresado ningún valor en el campo de busqueda.
-:A1. El sistema muestra un mensaje de alerta "No se ha seleccionado ningun atleta". El CU Termina.
+3-A. El actor selecciona la opción “otros”.
+:A1. El sistema despliega el campo “nombre tipo de planilla”.
+:A2. El actor introduce el nombre del tipo de planilla.
+:A3. El sistema regresa al paso número 4.
+:A4. Caso de uso termina.
+6-A. El actor presiona el botón “Cancelar”.          
+:A1. El sistema despliega la interfaz “Consultar Planillas”. 
+:A2. Caso de uso termina.
+7-A. El sistema muestra el mensaje: “No seleccionó tipo de planilla”.
+:A1. El sistema regresa al paso número 2. 
+:A2. Caso de uso termina.
+7-B. El sistema muestra el mensaje: “No completo el campo nombre de planilla”.
+:B1. El sistema regresa al paso número 2. 
+:B2. Caso de uso termina.
+7-C. El sistema muestra el mensaje: “No completó el campo nombre tipo planilla”.
+:C1. El sistema regresa al paso número 2. 
+:C2. Caso de uso termina.
 |-
 |}
-
-
-
 
 ==Modulo 14==
 ===Módulo para la gestión de planillas===
