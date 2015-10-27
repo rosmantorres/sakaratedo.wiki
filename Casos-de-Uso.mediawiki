@@ -3020,7 +3020,7 @@ Este módulo se encargara de todo lo relacionado con la generación de reportes 
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El actor selecciona la opción "Dojo” → “Reportes Dojo” → "Estadísticas de Enfrentamiento".
+#El actor selecciona la opción "Dojo” 
 #El actor introduce la información necesaria para buscar al atleta.
 #El sistema muestra la información sobre los resultados entre un atleta y otro.
 |-
