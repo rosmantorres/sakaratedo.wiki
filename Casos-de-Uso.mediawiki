@@ -3240,11 +3240,12 @@ Este módulo se encargara de todo lo relacionado con la generación de reportes 
 |SKD_CU_13_9_9 Reporte Inventario 
 |-
 !Precondición
-|*Iniciar Sesión.
+|* El administrador ha iniciado sesión.
 *Data cargada exitosamente.
 |-
 !Condición Final de Éxito
-|Listado de los articulos y vestimentas disponibles en el Dojo. 
+|El administrador podrá visualizar un reporte correspondiente al inventario de los accesorios disponibles en stock.
+
 |-
 !Condición Final de Fallo
 |Ningún articulo registrado en base de datos.
