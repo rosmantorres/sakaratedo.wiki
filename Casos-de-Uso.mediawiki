@@ -3001,19 +3001,19 @@ Este módulo se encargara de todo lo relacionado con la generación de reportes 
 |SKD_CU_13_1_1 Reporte estadisticas campeonatos.
 |-
 !Precondición
-|*Iniciar Sesión.
-*Data cargada exitosamente.
-*Elegir un atleta que este regitrado en la base de datos
-*Elegir un rival que est regitrado en la base de datos.
+|Iniciar Sesión.
+|Data cargada exitosamente.
+|Elegir un atleta que este regitrado en la base de datos
+|Elegir un rival que est regitrado en la base de datos.  
 |-
 !Condición Final de Éxito
-|Estadistica de partidos ganados y perdidos entre un atleta y otro, indicando su edad, peso, altura y kyu
+|Estadistica de partidos ganados y perdidos entre un atleta y otro, indicando su edad, peso, altura y kyu.
 |-
 !Condición Final de Fallo
-|Ningun atleta registrado en base de datos.
+|Ningun atleta registrado en base de datos.  
 |-
 !Actor Primario
-|*Atleta
+|*Atleta.
 |-
 !Disparador 
 |Seleccionar la opción "Dojo” → “Reportes Dojo” → "Estadisticas de Enfrentamiento".
