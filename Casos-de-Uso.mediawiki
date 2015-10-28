@@ -2815,7 +2815,7 @@ Este módulo se encargará de gestionar la creación, modificación y eliminaci�
 |Competencia no registrada en base de datos.
 |-
 !Actor Primario
-|*(Actor(es)).
+|*Administrador.
 |-
 !Disparador 
 |Seleccionar la opción “Eventos” → “Eventos y Competencias” → "Gestión de Competencias" → "Agregar  Competencia".
@@ -2857,7 +2857,7 @@ Este módulo se encargará de gestionar la creación, modificación y eliminaci�
 |Competencia no modificada.
 |-
 !Actor Primario
-|*(Actor(es)).
+|*Administrador.
 |-
 !Disparador 
 |Seleccionar la opción “Eventos” → “Eventos y Competencias” → "Gestión de Competencias" → "Listar Competencias" → "Modificar Competencia".
@@ -2899,7 +2899,7 @@ Este módulo se encargará de gestionar la creación, modificación y eliminaci�
 |Competencia no eliminada.
 |-
 !Actor Primario
-|*(Actor(es)).
+|*Administrador.
 |-
 !Disparador 
 |Seleccionar la opción “Eventos” → “Eventos y Competencias” → "Gestión de Competencias" → "Listar Competencia" → "Eliminar Competencia".
@@ -2939,7 +2939,7 @@ Este módulo se encargará de gestionar la creación, modificación y eliminaci�
 |Lista no realizada.
 |-
 !Actor Primario
-|*(Actor(es)).
+|*Administrador.
 |-
 !Disparador 
 |Seleccionar la opción “Eventos” → “Eventos y Competencias” → "Gestión de Competencias" → "Listar Competencia".
@@ -2973,7 +2973,7 @@ Este módulo se encargará de gestionar la creación, modificación y eliminaci�
 |Lista no realizada.
 |-
 !Actor Primario
-|*(Actor(es)).
+|*Administrador.
 |-
 !Disparador 
 |Seleccionar la opción “Eventos” → “Eventos y Competencias” → "Gestión de Competencias" → "Listar Competencia".
