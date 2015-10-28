@@ -36,9 +36,9 @@ El sistema de este proyecto de software tiene como nombre **SA-KARATEDO**, el cu
 |Maria Vargas| Módulo de Gestión de planillas  | 14 |
 | Scheryl Palencia  | Módulo de Gestión de planillas    | 14 |
 | Alberto Da Silva | Módulo de Gestión de planillas      | 14 |
-|Alejandro Garcia |      |    |
-|Enrique Nichols|   |  |
-|Robert Galeano|    |    |
+|Alejandro Garcia | Módulo de Gestión de Compentencias | 12 |
+|Enrique Nichols| Módulo de Gestión de Compentencias | 12 |
+|Robert Galeano| Módulo de Gestión de Compentencias | 12 |
 |Boris Treccani| Gestion de restricciones de cintas y eventos   |  8  |
 |Istvan Bokor| Gestion de restricciones de cintas y eventos   |  8  |
 |Cesar Rodriguez| Gestion de restricciones de cintas y eventos   |  8  |
