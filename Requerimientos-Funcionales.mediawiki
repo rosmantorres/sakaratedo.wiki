@@ -490,7 +490,7 @@ Este modulo se encarga de gestionar las restricciones con sus respectivos para l
 |SKD_RF_8_1
 |-
 !Requerimiento
-|El sistema deberá crear restricciones para los horarios de practicas regulares de los atletas de un dojo con los parametros de rango mínimo, rango máximo, edad mínima, edad máxima, sexo.
+|El sistema deberá crear restricciones para los horarios de practicas regulares de los atletas de un dojo, para los tipos de rango mínimo y máximo, edad mínima máxima, sexo.
 |-
 !Prioridad del Requerimiento
 |Alta.
@@ -501,7 +501,7 @@ Este modulo se encarga de gestionar las restricciones con sus respectivos para l
 |SKD_RF_8_2
 |-
 !Requerimiento
-|El sistema deberá consultar los parametros de restricción (rango mínimo, rango máximo, edad mínima, edad máxima, sexo) relacionado con los horarios de practicas regulares de los atletas de un dojo.
+|El sistema deberá consultar los parámetros de restricción (rango mínimo, rango máximo, edad mínima, edad máxima, sexo) relacionado a los horarios de practicas regulares de los atletas de un dojo.
 |-
 !Prioridad del Requerimiento
 |Alta.
@@ -512,7 +512,7 @@ Este modulo se encarga de gestionar las restricciones con sus respectivos para l
 |SKD_RF_8_3
 |-
 !Requerimiento
-|El sistema deberá modificar los parametros de restricción (rango mínimo, rango máximo, edad mínima, edad máxima, sexo) relacionada a los horarios de practicas regulares de los atletas de un dojo.
+|El sistema deberá modificar los parámetros de restricción (rango mínimo, rango máximo, edad mínima, edad máxima, sexo) relacionada a los horarios de practicas regulares de los atletas de un dojo.
 |-
 !Prioridad del Requerimiento
 |Alta.
@@ -523,7 +523,7 @@ Este modulo se encarga de gestionar las restricciones con sus respectivos para l
 |SKD_RF_8_4
 |-
 !Requerimiento
-|El sistema deberá eliminar las restricciones asociadas (con sus parametros) a un horario regular de los atletas de un dojo.
+|El sistema deberá eliminar las restricciones asociadas a los horarios regulares de los atletas de un dojo.
 |-
 !Prioridad del Requerimiento
 |Alta.
