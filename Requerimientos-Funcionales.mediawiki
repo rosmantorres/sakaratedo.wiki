@@ -617,39 +617,6 @@ Este modulo se encarga de gestionar las restricciones con sus respectivos para l
 |Alta.
 |}
 
-{|
-!ID Requerimiento
-|SKD_RF_8_13
-|-
-!Requerimiento
-|El sistema deberá filtrar atletas dados los parametros del evento u horario, sexo, rango de cintas y rango de edades.
-|-
-!Prioridad del Requerimiento
-|Alta.
-|}
-
-{|
-!ID Requerimiento
-|SKD_RF_8_14
-|-
-!Requerimiento
-|El sistema deberá filtrar para competencias a los atletas según los parametros de categoría, rango de cinta, rango de sexo y rango de edades.
-|-
-!Prioridad del Requerimiento
-|Alta.
-|}
-
-{|
-!ID Requerimiento
-|SKD_RF_8_15
-|-
-!Requerimiento
-|El sistema deberá filtrar para evento de pase de cintas los atletas que cumplan los requisitos mínimos de meses, puntajes y horas docentes.
-|-
-!Prioridad del Requerimiento
-|Alta.
-|}
-
 ==Módulo 9==
 ===Gestión de Tipos de Eventos y Horarios===
 Este módulo se encarga de gestionar los diferentes tipos de eventos que se pueden crear con su respectivo horario 
