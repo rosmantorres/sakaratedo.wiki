@@ -26,6 +26,9 @@
    + [Seguridad][seguridad]
    + [Robustez][robustez]
    + [Estándares][estandares]
+* [Diagramas de Secuencia][secuencia]
+* [Diagramas de Clases][clases]
+* [Diagramas ER][er]
 
 [intro]: https://github.com/rosmantorres/sakaratedo/wiki/Introducci%C3%B3n
 [proposito]: https://github.com/rosmantorres/sakaratedo/wiki/Introducci%C3%B3n#prop%C3%B3sito
@@ -54,3 +57,6 @@
 [seguridad]: https://github.com/rosmantorres/sakaratedo/wiki/Calidad#seguridad
 [robustez]: https://github.com/rosmantorres/sakaratedo/wiki/Calidad#robustez
 [estandares]: https://github.com/rosmantorres/sakaratedo/wiki/Calidad#est%C3%A1ndares
+[secuencia]: https://github.com/rosmantorres/sakaratedo/wiki/Diagramas-de-Secuencia
+[clases]: https://github.com/rosmantorres/sakaratedo/wiki/Diagrama-de-Clases
+[er]: https://github.com/rosmantorres/sakaratedo/wiki/Diagrama-ER
