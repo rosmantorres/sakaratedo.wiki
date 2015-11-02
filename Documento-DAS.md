@@ -20,6 +20,12 @@
 * [Vista de Implementación][vistaImplementacion]
 * [Vista de Datos][vistaDatos]
 * [Vista de Seguridad][vistaSeguridad]
+* [Calidad][calidad]
+   + [RNF][rnf]
+   + [Desempeño][desempeño]
+   + [Seguridad][seguridad]
+   + [Robustez][robustez]
+   + [Estándares][estandares]
 
 [intro]: https://github.com/rosmantorres/sakaratedo/wiki/Introducci%C3%B3n
 [proposito]: https://github.com/rosmantorres/sakaratedo/wiki/Introducci%C3%B3n#prop%C3%B3sito
@@ -42,3 +48,9 @@
 [vistaImplementacion]: https://github.com/rosmantorres/sakaratedo/wiki/Vista-de-Implementaci%C3%B3n
 [vistaDatos]: https://github.com/rosmantorres/sakaratedo/wiki/Vista-de-Datos
 [vistaSeguridad]: https://github.com/rosmantorres/sakaratedo/wiki/Vista-de-Seguridad
+[calidad]: https://github.com/rosmantorres/sakaratedo/wiki/Calidad
+[rnf]: https://github.com/rosmantorres/sakaratedo/wiki/Calidad#rnf
+[desempeño]: https://github.com/rosmantorres/sakaratedo/wiki/Calidad#desempe%C3%B1o
+[seguridad]: https://github.com/rosmantorres/sakaratedo/wiki/Calidad#seguridad
+[robustez]: https://github.com/rosmantorres/sakaratedo/wiki/Calidad#robustez
+[estandares]: https://github.com/rosmantorres/sakaratedo/wiki/Calidad#est%C3%A1ndares
