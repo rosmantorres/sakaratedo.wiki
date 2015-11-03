@@ -1,2 +1,4 @@
 ###Representación Arquitectónica
 ====
+
+El sistema de SA-KARATEDO esta disenado bajo la arquitectura "n" Capas, las cuales son capa de Datos, Capa de Lógica del Negocio, Capa de Interfaz, Capa de Dominio, Capa de Excepciones y la Capa de Pruebas Unitarias, siendo esta última independiente, el cual tiene como objetivo probar el código del Sistema. La Capa de Datos tiene como función buscar información en el ambiente de las bases de datos, los cuales los modulos del proyecto enfocaron en implementar y definir los métodos que definen los querys para la posible extracción de la data que se necesita para dicha gestión, además se estableció una clase que se encarga de manejar la Conexión y de ejecutar los métodos, adicionalmente se creó la clase Parámetro y Respuesta para el debido manejo de parámetros de los querys y respuestas para almacenar la información. 
