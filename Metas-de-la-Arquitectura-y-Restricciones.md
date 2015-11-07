@@ -4,7 +4,7 @@ La arquitectura de este sistema se eligió como ‘’N’’ capas,  ya que se 
 
 ###Metas
 ====
-La meta primordial por la que se estructuró este proyecto es la de conseguir un diseño modular que pueda dividir cada responsabilidad del proyecto en distintas capas para que la capa Interfaz sólo conozca la capa Lógica, la Capa Lógica solo conozca la capa de Datos, y la Capa de Datos se conecta a la Base de Datos.
+La meta principal por la que se estructuró este proyecto en "N" Capas es la de conseguir un diseño modular que pueda dividir cada responsabilidad del proyecto en distintas capas para que la capa Interfaz sólo conozca la capa Lógica, la Capa Lógica solo conozca la capa de Datos, y la Capa de Datos se conecta a la Base de Datos.
 
 ###Restricciones
 ====
