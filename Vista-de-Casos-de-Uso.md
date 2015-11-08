@@ -17,7 +17,7 @@ Este módulo se encarga de la compra de implementos de karate, eventos, pago de 
 
 ====Módulo 16 ====
 
-[das]: https://github.com/rosmantorres/sakaratedo/wiki/Diagrama-de-Casos-de-Uso
+[DiagramaDeCasoDeUso16]: https://github.com/rosmantorres/sakaratedo/wiki/Diagrama-de-Casos-de-Uso
 
  
 
