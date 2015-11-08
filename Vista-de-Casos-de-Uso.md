@@ -29,4 +29,18 @@
  [ ![Diagrama de Secuencias Modulo 16](http://i.imgur.com/bX6KuLO.jpg) ] (http://i.imgur.com/bX6KuLO.jpg)
 
 
+####Detallar Producto
+ [ ![Diagrama de Secuencias Modulo 16](http://i.imgur.com/MXoyc2Y.jpg) ] (http://i.imgur.com/MXoyc2Y.jpg)
+
+####Consultar Producto
+ [ ![Diagrama de Secuencias Modulo 16](http://i.imgur.com/PMvLG3j.jpg) ] (http://i.imgur.com/PMvLG3j.jpg)
+
+
+####Consultar Mensualidades Morosas
+ [ ![Diagrama de Secuencias Modulo 16](http://i.imgur.com/yMTPGue.jpg) ] (http://i.imgur.com/yMTPGue.jpg)
+
+
+####Consultar Eventos
+ [ ![Diagrama de Secuencias Modulo 16](http://i.imgur.com/V30mHQZ.jpg) ] (http://i.imgur.com/V30mHQZ.jpg)
+
 
