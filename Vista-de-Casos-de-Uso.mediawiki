@@ -2,7 +2,6 @@
 ###Casos de Uso
 ====
 
-
  
 ===Modulo 16===
 ===Módulo para la gestión de compra===
