@@ -1,8 +1,8 @@
+ __NOTOC__
 ###Casos de Uso
 ====
 
- 
-__NOTOC__
+
  
 ===Modulo 16===
 ===Módulo para la gestión de compra===
