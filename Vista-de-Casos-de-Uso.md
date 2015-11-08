@@ -12,6 +12,9 @@ Este módulo se encarga de la compra de implementos de karate, eventos, pago de 
 #Diagrama de Casos de Uso
 
 
+[Modulo16][dcu]
+[dcu]: https://github.com/rosmantorres/sakaratedo/wiki/Documento-DAS
+
 
 #Diagrama de Casos de Uso
 
