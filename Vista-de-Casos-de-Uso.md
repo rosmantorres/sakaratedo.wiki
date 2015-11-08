@@ -17,5 +17,5 @@
  
 
 #Diagramas de Secuencia
-#Modulo 16 
+###Modulo 16### 
  [ ![Diagrama de Secuencias Modulo 16](http://i.imgur.com/ptBDGdp.jpg) ] (http://i.imgur.com/ptBDGdp.jpg)
