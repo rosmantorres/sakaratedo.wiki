@@ -39,7 +39,8 @@
 ####Consultar Mensualidades Morosas
  [ ![Diagrama de Secuencias Modulo 16](http://i.imgur.com/yMTPGue.jpg) ] (http://i.imgur.com/yMTPGue.jpg)
 
-
+####Detallar Evento
+ [ ![Diagrama de Secuencias Modulo 16](http://i.imgur.com/vR7GqRK.jpg) ] (http://i.imgur.com/vR7GqRK.jpg)
 ####Consultar Eventos
  [ ![Diagrama de Secuencias Modulo 16](http://i.imgur.com/V30mHQZ.jpg) ] (http://i.imgur.com/V30mHQZ.jpg)
 
