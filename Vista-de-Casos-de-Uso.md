@@ -9,11 +9,11 @@ Este módulo se encarga de la compra de implementos de karate, eventos, pago de 
 
 
 
-==Diagrama de Casos de Uso==
+#Diagrama de Casos de Uso
 
 
 
-===Diagrama de Casos de Uso===
+#Diagrama de Casos de Uso
 
 ====Módulo 16 ====
 
@@ -21,7 +21,7 @@ Este módulo se encarga de la compra de implementos de karate, eventos, pago de 
 
  
 
-###Diagramas de Secuencia
+#Diagramas de Secuencia
  
 ====Módulo 16 ====
 
