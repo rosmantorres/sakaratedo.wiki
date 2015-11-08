@@ -22,7 +22,7 @@ Este módulo se encarga de la compra de implementos de karate, eventos, pago de 
  
 
 ###Diagramas de Secuencia
-====
+ 
 ====Módulo 16 ====
 
 [das]: 
