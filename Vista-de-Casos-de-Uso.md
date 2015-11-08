@@ -18,6 +18,5 @@
 
 #Diagramas de Secuencia
  
-====Módulo 16 ====
-
-[das]: 
+[Modulo16][dcu]
+[dcu]: https://github.com/rosmantorres/sakaratedo/wiki/Documento-DAS
