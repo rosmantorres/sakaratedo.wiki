@@ -3,6 +3,11 @@
 
 Modulo 16
 
+==Modulo 16==
+===Módulo para la gestión de compra===
+Este módulo se encarga de la compra de implementos de karate, eventos, pago de matrícula, artículos deportivos.
+
+
 
 {|
 !Caso de Uso
@@ -277,8 +282,7 @@ Modulo 16
 2-A. El actor presiona el botón de Agregar al carrito.
 :A1. Invocar al caso de uso SKD_CU_16_01_01.
 |-
-|}
-
+|} 
 
 ###Diagrama de Casos de Uso
 ====
