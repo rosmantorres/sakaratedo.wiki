@@ -1,3 +1,3 @@
-###Vista de Despliegue
+
 ====
 Este sistema esta implementado de tal manera que las Capas que la constituye como lo son Interfaz, Lógica y Datos puedan funcionar desde los distintos lugares, siempre y cuando exista un Web Service que pueda controlar la conexión entre Interfaz y Lógica asi como también entre Lógica y Datos, lo cual permite hacer pocas modificaciones de código, siendo propicio que todas las capas se encuentren en un mismo servidor. En el momento en que el servidor acceda a través del navegador Web, este se debe conectar con la interfaz, y la capa de Datos tendrá la conexión a la base de datos, siendo este el que debería tener un servidor aparte.
