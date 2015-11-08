@@ -9,6 +9,8 @@ Este módulo se encarga de la compra de implementos de karate, eventos, pago de 
 
 
 
+
+
 {|
 !Caso de Uso
 |SKD_CU_16_01_01 Agregar Producto del Carrito
@@ -290,7 +292,7 @@ Este módulo se encarga de la compra de implementos de karate, eventos, pago de 
 
 ===Módulo 16===
 
-
+[ ![Diagrama de Caso de Uso Modulo (Número de Módulo)]([Imgur](http://i.imgur.com/hQeu7gc.jpg)) =300x) ]([Imgur](http://i.imgur.com/hQeu7gc.jpg)) 
 
 ###Diagramas de Secuencia
 ====
