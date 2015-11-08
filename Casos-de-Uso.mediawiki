@@ -4136,3 +4136,75 @@ Este módulo se encarga de la compra de implementos de karate, eventos, pago de 
 :A1. Invocar al caso de uso SKD_CU_16_01_01.
 |-
 |} 
+
+
+
+{|
+!Caso de Uso
+|SKD_CU_16_08_08 Consultar Eventos
+|-
+!Precondición
+|El evento debe estar en la consulta de eventos para comprar.   
+|-
+!Condición Final de Éxito
+|Los eventos logran ser consultadas.   
+|-
+!Condición Final de Fallo
+|Los eventos morosas no logran ser consultadas.    
+|-
+!Actor Primario
+|*Atleta 
+*Entrenador
+|-
+!Disparador 
+|El usuario presiona el botón ->”Eventos”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor selecciona la opción de “Eventos” en el menú.
+# El sistema le muestra todas los eventos que tiene, indicando su nombre y fecha del mismo. El caso de uso termina. 
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-A. El actor presiona el botón de Agregar al carrito.
+:A1. Invocar al caso de uso SKD_CU_16_01_01.
+|-
+|} 
+
+
+
+{|
+!Caso de Uso
+|SKD_CU_16_09_09 Detallar Evento
+|-
+!Precondición
+|El evento debe estar en la consulta de eventos comprar.   
+|-
+!Condición Final de Éxito
+|El evento se detalla.   
+|-
+!Condición Final de Fallo
+|El evento no se detalla.    
+|-
+!Actor Primario
+|*Atleta 
+*Entrenador
+|-
+!Disparador 
+|El usuario presiona el botón ->”Detallar Evento”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El actor selecciona la opción de “Detallar Evento” en el menú.
+# El sistema le muestra toda la información del evento seleccionado. El caso de uso termina. 
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-A. El actor presiona el botón x para salir del detalle.
+:A1. El caso de uso termina.
+|-
+|} 
