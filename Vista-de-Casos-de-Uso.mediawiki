@@ -288,7 +288,7 @@ Este módulo se encarga de la compra de implementos de karate, eventos, pago de 
 
 
 
-=Módulo 16=
+===Módulo 16===
 
 
 
