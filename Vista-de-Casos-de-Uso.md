@@ -17,6 +17,5 @@
  
 
 #Diagramas de Secuencia
- 
-[Modulo16][ds16]
-[ds16]:  
+#Modulo 16 
+ [ ![Diagrama de Secuencias Modulo 16](http://i.imgur.com/ptBDGdp.jpg) ] (http://i.imgur.com/ptBDGdp.jpg)
