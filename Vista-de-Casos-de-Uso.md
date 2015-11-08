@@ -1,0 +1,28 @@
+ __NOTOC__
+==Casos de Uso==
+
+
+ 
+===Modulo 16===
+===Módulo para la gestión de compra===
+Este módulo se encarga de la compra de implementos de karate, eventos, pago de matrícula, artículos deportivos.
+
+
+
+==Diagrama de Casos de Uso==
+
+
+
+===Diagrama de Casos de Uso===
+
+====Módulo 16 ====
+
+[das]: https://github.com/rosmantorres/sakaratedo/wiki/Diagrama-de-Casos-de-Uso
+
+ 
+
+###Diagramas de Secuencia
+====
+====Módulo 16 ====
+
+[das]: 
