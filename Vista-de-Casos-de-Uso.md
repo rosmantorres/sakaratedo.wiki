@@ -10,8 +10,8 @@
 #Diagrama de Casos de Uso
 
 
-[Modulo16][dcu16]
-[dcu16]: https://github.com/rosmantorres/sakaratedo/wiki/Diagrama-de-Casos-de-Uso#m%C3%B3dulo-16
+[Modulo16: Ver Carrito][dcu16]
+[dcu16]: http://i.imgur.com/ptBDGdp.jpg
 
 
  
