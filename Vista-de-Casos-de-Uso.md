@@ -3,7 +3,7 @@
 
 
 [Modulo16][dcu]
-[dcu]: https://github.com/rosmantorres/sakaratedo/wiki/Documento-DAS
+[dcu]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#modulo-16
 
 
 
