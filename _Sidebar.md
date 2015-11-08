@@ -47,6 +47,7 @@
    + [MÓDULO 12][casosusomodulo12]
    + [MÓDULO 13][casosusomodulo13]
    + [MÓDULO 14][casosusomodulo14]
+   + [MÓDULO 14][casosusomodulo16]
 * [Diagramas de Caso de Uso][diagramasuso]
    + [MÓDULO 1][diagramasusomodulo1]
    + [MÓDULO 2][diagramasusomodulo2]
@@ -62,7 +63,7 @@
    + [MÓDULO 12][diagramasusomodulo12]
    + [MÓDULO 13][diagramasusomodulo13]
    + [MÓDULO 14][diagramasusomodulo14]
-
+  + [MÓDULO 16][diagramasusomodulo16]
 [intro]: https://github.com/rosmantorres/sakaratedo/wiki/Introducci%C3%B3n
 [proposito]: https://github.com/rosmantorres/sakaratedo/wiki/Introducci%C3%B3n#prop%C3%B3sito
 [alcance]: https://github.com/rosmantorres/sakaratedo/wiki/Introducci%C3%B3n#alcance
