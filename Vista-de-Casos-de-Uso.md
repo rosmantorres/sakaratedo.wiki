@@ -2,8 +2,8 @@
 # Casos de Uso
 
 
-[Modulo16][dcu]
-[dcu]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#modulo-16
+[Modulo16][cu]
+[cu]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#modulo-16
 
 
 
@@ -11,12 +11,12 @@
 
 
 [Modulo16][dcu]
-[dcu]: https://github.com/rosmantorres/sakaratedo/wiki/Documento-DAS
+[dcu]:  
 
 
  
 
 #Diagramas de Secuencia
  
-[Modulo16][dcu]
-[dcu]: https://github.com/rosmantorres/sakaratedo/wiki/Documento-DAS
+[Modulo16][ds]
+[ds]:  
