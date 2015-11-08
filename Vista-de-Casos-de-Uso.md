@@ -44,4 +44,5 @@
 ####Consultar Eventos
  [ ![Diagrama de Secuencias Modulo 16](http://i.imgur.com/V30mHQZ.jpg) ] (http://i.imgur.com/V30mHQZ.jpg)
 
-
+####Agregar a Carrito
+ [ ![Diagrama de Secuencias Modulo 16](http://i.imgur.com/gVqETNs.jpg) ] (http://i.imgur.com/gVqETNs.jpg)
