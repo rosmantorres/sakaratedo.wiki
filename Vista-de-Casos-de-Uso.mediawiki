@@ -4,7 +4,7 @@
  
 __NOTOC__
  
- ==Modulo 16==
+===Modulo 16===
 ===Módulo para la gestión de compra===
 Este módulo se encarga de la compra de implementos de karate, eventos, pago de matrícula, artículos deportivos.
 
