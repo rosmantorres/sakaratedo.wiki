@@ -14,9 +14,19 @@
 [dcu16]: http://i.imgur.com/ptBDGdp.jpg
 
 
+
  
 
 #Diagramas de Secuencia
 ###Modulo 16 
 ####Ver Carrito
  [ ![Diagrama de Secuencias Modulo 16](http://i.imgur.com/ptBDGdp.jpg) ] (http://i.imgur.com/ptBDGdp.jpg)
+
+####Registrar Pago
+ [ ![Diagrama de Secuencias Modulo 16](http://i.imgur.com/GuHkDAY.jpg) ] (http://i.imgur.com/GuHkDAY.jpg)
+
+####Eliminar Objeto
+ [ ![Diagrama de Secuencias Modulo 16](http://i.imgur.com/bX6KuLO.jpg) ] (http://i.imgur.com/bX6KuLO.jpg)
+
+
+
