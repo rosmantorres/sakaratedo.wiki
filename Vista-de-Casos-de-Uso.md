@@ -10,7 +10,7 @@
 #Diagrama de Casos de Uso
 
 
-[Modulo16: Ver Carrito][dcu16]
+[Modulo16 Ver Carrito][dcu16]
 [dcu16]: http://i.imgur.com/ptBDGdp.jpg
 
 
