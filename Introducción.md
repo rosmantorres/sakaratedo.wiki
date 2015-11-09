@@ -86,8 +86,6 @@ El sistema de este proyecto de software tiene como nombre **SA-KARATEDO**, el cu
 
 **DAS:** https://github.com/rosmantorres/sakaratedo/wiki
 
-**Programación en capas - Arquitectura de N Capas:** http://jtentor.com.ar/post/Arquitectura-de-N-Capas-y-N-Niveles.aspx Julio Tentor
-
 **Estándares Webs:** http://www.w3c.es/estandares/
 
 ###Resumen
