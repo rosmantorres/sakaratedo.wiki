@@ -66,12 +66,9 @@ El sistema de este proyecto de software tiene como nombre **SA-KARATEDO**, el cu
 
 **Entrenador:** Es una persona que participa en el Dojo para dar clases de karate.
 
-
-**ERS(Especificación de Requisitos de Software):** Es un conjunto de recomendaciones para la especificación de los requerimiento o requisitos de software el cuál tiene como producto final la documentación de los acuerdos entre el cliente y el grupo de desarrollo para así cumplir con la totalidad de exigencias estipuladas.
+**DAS:** Es el Documento de Arquitectura de Software.
 
 **Proyecto:** Es una planificación que consiste en un conjunto de actividades que se encuentran interrelacionadas y coordinadas.
-
-**Minuta:** Apuntación que por escrito se hace de algo para tenerlo presente.
 
 **Caso de uso:** Es una descripción de los pasos o las actividades que deberán realizarse para llevar a cabo algún proceso.
 
