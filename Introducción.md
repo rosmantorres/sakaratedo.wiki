@@ -83,12 +83,15 @@ El sistema de este proyecto de software tiene como nombre **SA-KARATEDO**, el cu
 ###Referencias
 =====
 **IEEE Standard IEEE 830 - 1998:**  http://ayudantiasubb.files.wordpress.com/2008/06/ieee.pdf IEEE
+
 **DAS:** https://github.com/rosmantorres/sakaratedo/wiki
+
 **Programación en capas - Arquitectura de N Capas:** http://jtentor.com.ar/post/Arquitectura-de-N-Capas-y-N-Niveles.aspx Julio Tentor
+
 **Estándares Webs:** http://www.w3c.es/estandares/
 
 ###Resumen
 =====
-La documentación que se presenta en el Wiki, se detalla la descripción del producto informático, perspectiva del producto, funcionalidades del aplicativo, caracteristicas que tienen los usuarios que interactuan con el sistema, sus restricciones, asunciones y dependencias. Así como también los requerimientos funcionales y no funcionales, casos de uso y diagramas de casos de uso que caraterizan el sistema SA-KARATEDO, el cual esta organizado y dividido por módulos.
+Este documento explica la arquitectura del software utilizada para el desarrollo del sistema de gestión de los procesos administrativos SA-KARATEDO . Describiendo las vistas bajo las cuales el sistema se ha implementado, utilizando diagramas de casos de uso, diagramas de secuencia y cualquier artefacto que facilite dicha descripción. Explicando también como las vistas soportan los requerimientos funcionales y no funcionales que tienen alto impacto en las decisiones de la arquitectura del software.
 
  
