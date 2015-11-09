@@ -80,6 +80,12 @@ El sistema de este proyecto de software tiene como nombre **SA-KARATEDO**, el cu
 
 **Gestión o Gestionar:** En este sistema específico se refiere a las operaciones CRUD es decir Agregar, Consultar, Modificar, Eliminar y dependiendo del caso Activar e Inactivar.
 
+###Referencias
+=====
+**IEEE Standard IEEE 830 - 1998:**  http://ayudantiasubb.files.wordpress.com/2008/06/ieee.pdf IEEE
+**DAS:** https://github.com/rosmantorres/sakaratedo/wiki
+**Programación en capas - Arquitectura de N Capas:** http://jtentor.com.ar/post/Arquitectura-de-N-Capas-y-N-Niveles.aspx Julio Tentor
+**Estándares Webs:** http://www.w3c.es/estandares/
 
 ###Resumen
 =====
