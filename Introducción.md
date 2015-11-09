@@ -4,7 +4,7 @@ El documento de arquitectura del software para el Sistema informático que apoya
 
 ###Propósito
 ====
-Esta documentación por medio del Wiki tiene como propósito dar a conocer y documentar cada una de las funcionalidades, requerimientos y requisitos del producto informático SA-KARATEDO. La documentación esta especialmente elaborada para los desarrolladores del sistema de Software **Sa-karatedo**, además de alguien más que presente algún interés por el mismo.
+El propósito de este documento es mostrar una visión global de la arquitectura usada para el desarrollo del software, así como las diferentes capas de: Datos, Lógica, Dominio, Excepciones, Interfaz y Pruebas Unitarias, así como también las herramientas seleccionadas y estándares.
 
 ###Alcance
 ====
