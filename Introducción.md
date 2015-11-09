@@ -1,6 +1,6 @@
 ###Introducción
 ====
-El documento de arquitectura del software para el Sistema informático que apoya el seguimiento y control de la gestión de los procesos administrativos cotidianos de SA-KARATEDO, muestra el diseño arquitectónico del proyecto y el conjunto de partes en las que el sistema se dividió para asegurar un sistema más robusto, entendible y escalable, teniendo que cada división va destinado a un grupo de requerimientos funcionales que se deben cumplir. El documento sirve de marco de referencia para guiar la construcción del software y estableciendo la estructura, funcionamiento e interacción entre las partes.
+El documento de arquitectura del software para el Sistema informático que apoya el seguimiento y control de la gestión de los procesos administrativos cotidianos de  SA-KARATEDO, muestra el diseño arquitectónico del proyecto y el conjunto de partes en las que el sistema se dividió para asegurar un sistema más robusto, entendible y escalable, teniendo que cada división va destinado a un grupo de requerimientos funcionales que se deben cumplir. El documento sirve como marco de referencia para guiar la construcción del software y establecer la estructura, funcionamiento e interacción entre las partes.
 
 ###Propósito
 ====
