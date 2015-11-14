@@ -47,7 +47,7 @@
 ====
 
 
-[ ![Diagrama de Secuencias Modulo 16](http://i.imgur.com/l6bEzMZ.jpg =300x) ] (http://i.imgur.com/l6bEzMZ.jpg)
+[ ![Diagrama de Secuencias Modulo 16](http://i.imgur.com/l6bEzMZ.jpg =300x) ] (http://i.imgur.com/l6bEzMZ.jpg?1)
 [ ![Diagrama de Secuencias Modulo 16](http://i.imgur.com/xldU1rp.jpg =300x) ] (http://i.imgur.com/xldU1rp.jpg)
 [ ![Diagrama de Secuencias Modulo 16](http://i.imgur.com/YChyLcH.jpg =300x) ] (http://i.imgur.com/YChyLcH.jpg)
 [ ![Diagrama de Secuencias Modulo 16](http://i.imgur.com/X3TwGNT.jpg) ] (http://i.imgur.com/X3TwGNT.jpg)
