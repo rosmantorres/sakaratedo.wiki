@@ -45,3 +45,6 @@
 
 ###Diagramas de Secuencias Módulo 16
 ====
+
+
+[ ![Diagrama de Caso de Uso Modulo 1](http://i.imgur.com/l6bEzMZ.jpg =300x) ] (http://i.imgur.com/l6bEzMZ.jpg)
