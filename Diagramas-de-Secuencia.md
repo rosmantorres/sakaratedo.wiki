@@ -50,7 +50,6 @@
 [ ![Diagrama de Secuencias Modulo 16](http://i.imgur.com/l6bEzMZ.jpg =300x) ] (http://i.imgur.com/l6bEzMZ.jpg?1)
 [ ![Diagrama de Secuencias Modulo 16](http://i.imgur.com/xldU1rp.jpg =300x) ] (http://i.imgur.com/xldU1rp.jpg)
 [ ![Diagrama de Secuencias Modulo 16](http://i.imgur.com/YChyLcH.jpg =300x) ] (http://i.imgur.com/YChyLcH.jpg)
-[ ![Diagrama de Secuencias Modulo 16](http://imgur.com/X3TwGNT) ] (http://imgur.com/X3TwGNT)
 [ ![Diagrama de Secuencias Modulo 16](http://i.imgur.com/N9w3TOG.jpg?1) ] (http://i.imgur.com/N9w3TOG.jpg?1)
 [ ![Diagrama de Secuencias Modulo 16](http://i.imgur.com/Sgjnrx6.jpg?1) ] (http://i.imgur.com/Sgjnrx6.jpg?1)
 [ ![Diagrama de Secuencias Modulo 16](http://i.imgur.com/Sgjnrx6.jpg?1) ] (http://i.imgur.com/Sgjnrx6.jpg?1)
