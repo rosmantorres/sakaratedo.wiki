@@ -1,7 +1,8 @@
  
 # Casos de Uso
 
-
+[Modulo16][cu1]
+[cu1]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#modulo-1
 [Modulo16][cu16]
 [cu16]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#modulo-16
 
