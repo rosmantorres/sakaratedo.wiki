@@ -14,6 +14,14 @@
 
 ###Diagramas de Secuencias Módulo 2
 ====
+###Cargar Roles del Usuario
+[ ![Diagrama de Secuencia Cargar Roles del Usuario](http://i.imgur.com/SPp07O0.png =300x) ] (http://i.imgur.com/SPp07O0.png)
+
+###Agregar Rol al Usuario
+[ ![Diagrama de Secuencia Agregar Rol a Usuario](http://i.imgur.com/ecMwd52.png =300x) ] (http://i.imgur.com/ecMwd52.png)
+
+###Eliminar Rol del Usuario
+[ ![Diagrama de Secuencia Agregar Rol a Usuario](http://i.imgur.com/MtpMTF4.png =300x) ] (http://i.imgur.com/MtpMTF4.png)
 
 ###Diagramas de Secuencias Módulo 3
 ====
