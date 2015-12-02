@@ -34,6 +34,9 @@ El sistema de este proyecto de software tiene como nombre **SA-KARATEDO**, el cu
 | Roysbert Salinas | Módulo de Gestión de Usuarios     | 6 |
 | Roulo Rodriguez | Módulo de Gestión de Usuarios     | 6 |
 | Maria G. Rodriguez | Módulo de Gestión de Usuarios     | 6 |
+| Adriana Da Rocha | Módulo de Consulta de Atletas     | 7 |
+| Melanie Godoy | Módulo de Consulta de Atletas      | 7 |
+| Pedro Villarreal | Módulo de Consulta de Atletas      | 7 |
 | Leopoldo Mirabal| Módulo de reportes      | 13 |
 |Eduardo Pacheco| Módulo de reportes |13 |
 |Rose Gómez| Módulo de reportes     | 13 |
