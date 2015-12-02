@@ -1,5 +1,16 @@
 ###Diagramas de Secuencias Módulo 1
 ====
+###Inicio de Sesión
+[ ![Diagrama de Secuencia Iniciar Sesión](http://i.imgur.com/mhQpoZR.png =300x) ] (http://i.imgur.com/mhQpoZR.png)
+
+###Restablecer Contraseña
+[ ![Diagrama de Secuencia Restablecer Contraseña](http://i.imgur.com/2uadr5V.png =300x) ] (http://i.imgur.com/2uadr5V.png)
+
+###Solicitar Restablecimiento de Contraseña
+[ ![Diagrama de Secuencia Solicitar Restablecimiento de Contraseña](http://i.imgur.com/6QIbFV5.png =300x) ] (http://i.imgur.com/6QIbFV5.png)
+
+###Cerrar Sesión
+[ ![Diagrama de Secuencia Cerrar Sesión](http://i.imgur.com/s0ATe8R.png =300x) ] (http://i.imgur.com/s0ATe8R.png)
 
 ###Diagramas de Secuencias Módulo 2
 ====
