@@ -3,6 +3,8 @@
 
 [Modulo1][cu1]
 [cu1]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#m%C3%B3dulo-1
+[Modulo2][cu2]
+[cu2]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#m%C3%B3dulo-2
 [Modulo16][cu16]
 [cu16]: https://github.com/rosmantorres/sakaratedo/wiki/Casos-de-Uso#modulo-16
 
@@ -12,6 +14,8 @@
 
 [Modulo1][dcu1]
 [dcu1]: https://github.com/rosmantorres/sakaratedo/wiki/Diagrama-de-Casos-de-Uso#m%C3%B3dulo-1
+[Modulo2][dcu2]
+[dcu1]: https://github.com/rosmantorres/sakaratedo/wiki/Diagrama-de-Casos-de-Uso#m%C3%B3dulo-2
 [Modulo16][dcu16]
 [dcu16]: https://github.com/rosmantorres/sakaratedo/wiki/Diagrama-de-Casos-de-Uso#m%C3%B3dulo-16
 
