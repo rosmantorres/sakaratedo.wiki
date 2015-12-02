@@ -1,6 +1,10 @@
 ###Diagrama de Clases
 ====
 
-##Módulo 1 y Módulo 2
+##Módulo 1
 ###Diagrama de Clases
-[ ![Diagrama de Caso de Uso Modulo 1](http://i.imgur.com/ydy8sqD.png =300x) ](http://i.imgur.com/ydy8sqD.png)) 
+[ ![Diagrama de Clase Modulo 1](http://i.imgur.com/7eB7DaX.png =300x) ](http://i.imgur.com/7eB7DaX.png)) 
+
+##Módulo 2
+###Diagrama de Clases
+[ ![Diagrama de Clase Modulo 2](http://i.imgur.com/wA41aNx.png =300x) ](http://i.imgur.com/wA41aNx.png)) 
