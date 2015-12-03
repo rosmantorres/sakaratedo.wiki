@@ -79,8 +79,7 @@
 ====
 
 ###Módulo 9
-====
-
+[ ![Diagrama de Secuencia Crear Eventos](http://imgur.com/a/78juY =300x) ] (http://imgur.com/a/78juY)
 ###Módulo 10
 ====
 
