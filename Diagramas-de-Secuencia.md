@@ -87,8 +87,7 @@
 
 [ ![Diagrama de Secuencia Listar Eventos](http://i.imgur.com/v9O7tzo.png?1 =300x) ] (http://i.imgur.com/v9O7tzo.png?1)
 ###Módulo 10
-====
-
+[ ![Diagrama de Secuencia Crear Evento](http://i.imgur.com/qJhOpvy.jpg?) ] (http://i.imgur.com/qJhOpvy.jpg?)
 ###Módulo 11
 ====
 
