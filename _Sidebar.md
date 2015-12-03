@@ -86,7 +86,6 @@
    + [Diagramas de Casos de Usos][diagramasuso]
 * [Vista de Despliegue][vistadespliegue]
 * [Vista de Implementación][vistaimplementacion]
-* [Vista de Datos][vistadatos]
 * [Vista de Seguridad][vistaseguridad]
 * [Calidad][calidad]
    + [RNF][rnf]
