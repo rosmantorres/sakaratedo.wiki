@@ -107,6 +107,7 @@
 [ ![Diagrama de Secuencia Inventario](http://i.imgur.com/DqA5rMp.jpg =300x) ] (http://i.imgur.com/DqA5rMp.jpg)
 
 ###Consultar Implemento
+[ ![Diagrama de Secuencia Inventario](http://i.imgur.com/hUjkq9u.jpg =300x) ] (http://i.imgur.com/hUjkq9u.jpg)
 
 
 ###Módulo 16
