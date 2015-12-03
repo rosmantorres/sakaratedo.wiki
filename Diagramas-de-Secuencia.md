@@ -29,6 +29,15 @@
 
 ###Módulo 4
 ====
+###Agregar Dojo
+[ ![Diagrama de Secuencia Agregar Dojo](http://i.imgur.com/o9GlrFU.png =300x) ] (http://i.imgur.com/o9GlrFU.png)
+###Modificar Dojo
+[ ![Diagrama de Secuencia Modificar Dojo](http://i.imgur.com/xIU7KqG.png =300x) ] (http://i.imgur.com/xIU7KqG.png)
+###Eliminar Dojo
+[ ![Diagrama de Secuencia Eliminar Dojo](http://i.imgur.com/Aj2cTa7.jpg =300x) ] (http://i.imgur.com/Aj2cTa7.jpg)
+###Modificar Historial de Matricula
+[ ![Diagrama de Secuencia Modificar Historial de Matricula](http://i.imgur.com/V5PkVFz.png =300x) ] (http://i.imgur.com/V5PkVFz.png)
+
 
 ###Módulo 5
 ====
