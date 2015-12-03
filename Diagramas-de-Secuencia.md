@@ -86,11 +86,11 @@
 [ ![Diagrama de Secuencia Modificar Evento](http://i.imgur.com/YWEJIIr.png?1 =300x) ] (http://i.imgur.com/YWEJIIr.png?1)
 
 [ ![Diagrama de Secuencia Listar Eventos](http://i.imgur.com/v9O7tzo.png?1 =300x) ] (http://i.imgur.com/v9O7tzo.png?1)
-###Módulo 10
-[ ![Diagrama de Secuencia Crear Evento](http://i.imgur.com/qJhOpvy.jpg?) ] (http://i.imgur.com/qJhOpvy.jpg?)
+###Módulo 10 
+[ ![Diagrama de Secuencia Asistencia a Evento](http://i.imgur.com/qJhOpvy.jpg?) ] (http://i.imgur.com/qJhOpvy.jpg?)
 ###Módulo 11
 ====
-
+[ ![Diagrama de Secuencia Resultado Competencias](http://i.imgur.com/gIF8GZb.jpg?) ] (http://i.imgur.com/gIF8GZb.jpg?)
 ###Módulo 12
 ====
 
