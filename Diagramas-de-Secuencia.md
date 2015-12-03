@@ -79,7 +79,13 @@
 ====
 
 ###Módulo 9
-[ ![Diagrama de Secuencia Crear Eventos](http://imgur.com/a/78juY =300x) ] (http://imgur.com/a/78juY)
+[ ![Diagrama de Secuencia Crear Evento](http://i.imgur.com/c9XBgeo.png?1 =300x) ] (http://i.imgur.com/c9XBgeo.png?1)
+
+[ ![Diagrama de Secuencia Consultar Evento](http://i.imgur.com/cKcqkRo.png?1 =300x) ] (http://i.imgur.com/cKcqkRo.png?1)
+
+[ ![Diagrama de Secuencia Modificar Evento](http://i.imgur.com/YWEJIIr.png?1 =300x) ] (http://i.imgur.com/YWEJIIr.png?1)
+
+[ ![Diagrama de Secuencia Listar Eventos](http://i.imgur.com/v9O7tzo.png?1 =300x) ] (http://i.imgur.com/v9O7tzo.png?1)
 ###Módulo 10
 ====
 
