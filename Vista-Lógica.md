@@ -1,4 +1,3 @@
-###Vista Logica
 
 ###Vista de Paquetes
 ====
