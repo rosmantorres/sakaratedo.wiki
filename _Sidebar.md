@@ -82,7 +82,7 @@
 * [Vista Lógica][vistalogica]
    + [Vista de Paquetes][vistapaquetes]
 * [Vistas de Casos de Usos][vistauso]
-   + [Casos de Usos][casouso]
+   + [Casos de Usos][casosuso]
    + [Diagramas de Casos de Usos][diagramasuso]
 * [Vista de Despliegue][vistadespliegue]
 * [Vista de Implementación][vistaimplementacion]
