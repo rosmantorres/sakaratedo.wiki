@@ -99,6 +99,15 @@
 
 ###Módulo 14
 ====
+###Activar o Desactivar Planilla
+[ ![Diagrama de Secuencia Activar o Desactivar Planilla](http://i.imgur.com/OARJ1L9.png =300x) ] (http://i.imgur.com/OARJ1L9.png)
+
+###Consultar Planillas Creadas
+[ ![Diagrama de Secuencia Consultar Planilla Creadas](http://i.imgur.com/N2aUStP.png =300x) ] (http://i.imgur.com/N2aUStP.png)
+
+###Consultar Planillas Solicitud
+[ ![Diagrama de Secuencia Consultar Planilla Creadas](http://i.imgur.com/gB1Rz3L.png =300x) ] (http://i.imgur.com/gB1Rz3L.png)
+
 
 ###Módulo 15
 ====
