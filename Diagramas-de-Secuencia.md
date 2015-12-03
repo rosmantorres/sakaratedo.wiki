@@ -13,7 +13,7 @@
 ###Cerrar Sesión
 [ ![Diagrama de Secuencia Cerrar Sesión](http://i.imgur.com/s0ATe8R.png =300x) ] (http://i.imgur.com/s0ATe8R.png)
 
-###Diagramas de Secuencias Módulo 2
+###Módulo 2
 ====
 ###Listar Roles del Usuario
 [ ![Diagrama de Secuencia Cargar Roles del Usuario](http://i.imgur.com/SPp07O0.png =300x) ] (http://i.imgur.com/SPp07O0.png)
