@@ -1,3 +1,5 @@
+###Vista Logica
+
 ###Vista de Paquetes
 ====
 La vista de paquetes se representa de la siguiente manera, denotando un diagrama de paquetes de alto nivel del proyecto SA-KARATEDO y la relación que mantiene con la aplicación. Se percibe las capas que son utilizadas en la arquitectura definida. 
@@ -6,7 +8,7 @@ La vista de paquetes se representa de la siguiente manera, denotando un diagrama
 [ ![Diagrama de Paquetes](http://i.imgur.com/lK7wjP6.png) ] (http://i.imgur.com/lK7wjP6.png)
 
 
-###Diagrama de Clases
+
 ====
 
 
