@@ -78,7 +78,7 @@
 * [Representación Arquitectónica][representacionarquitectonica]
 * [Metas de la Arquitectura y Restricciones][metasdelaarquitectura]
    + [Metas][metas]
-   + [Restricciones][restricciones]
+   + [Restricciones][restriccionesdas]
 * [Vista Lógica][vistalogica]
    + [Vista de Paquetes][vistapaquetes]
 * [Vistas de Casos de Usos][vistauso]
