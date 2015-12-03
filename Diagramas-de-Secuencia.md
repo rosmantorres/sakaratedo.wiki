@@ -1,6 +1,6 @@
 ###Diagramas de Secuencias
-###Módulo 1
 ====
+###Módulo 1
 ###Inicio de Sesión
 [ ![Diagrama de Secuencia Iniciar Sesión](http://i.imgur.com/mhQpoZR.png =300x) ] (http://i.imgur.com/mhQpoZR.png)
 
