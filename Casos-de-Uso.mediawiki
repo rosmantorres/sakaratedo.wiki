@@ -239,6 +239,127 @@ Este módulo se encargará de definir los roles y sus privilegios.
 |-
 |}
 
+{|
+!Caso de Uso
+|SKD_CU_2_3_2 Listar Roles del Usuario
+|-
+!Precondición
+|*Conexión de red.
+*El usuario debió haber iniciado la sesión.
+*El usuario debe de tener rol de Administrador
+*Ir a gestión de usuario -> gestionar roles
+|-
+!Condición Final de Éxito
+|El sistema listara los roles del usuario asignados actualmente
+|-
+!Condición Final de Fallo
+|El usuario no pudo listar los roles del usuario
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador 
+|Seleccionar el botón de gestionar roles.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario oprime el botón de gestionar roles
+#El sistema despliega la pantalla de gestión de roles con los roles asociados a al usuario. El CU Termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+3-A. El sistema no pudo listar los roles.
+:A1. Mostrar mensaje de error: " No se pudo listar los rol. Intente nuevamente."
+:A2. Volver al paso 1.
+|-
+|}
+
+{|
+!Caso de Uso
+|SKD_CU_2_4_3 Agregar rol al usuario
+|-
+!Precondición
+|*Conexión de red.
+*El usuario debió haber iniciado la sesión.
+*El usuario debe de tener rol de Administrador
+*Ir a gestión de usuario -> gestionar roles
+|-
+!Condición Final de Éxito
+|El sistema agregará un rol nuevo al usuario
+|-
+!Condición Final de Fallo
+|El usuario no podrá agregar un rol nuevo al usuario
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador 
+|Seleccionar el botón de agregar roles.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario oprime el botón de agregar roles
+#El sistema despliega una pantalla con los roles que tiene el sistema
+#El usuario escoge el rol que desee asignar
+#El usuario oprime el botón de aceptar
+#El sistema despliega la pantalla anterior listando los roles actuales del usuario
+#El sistema agrega el rol al usuario. El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-A. El sistema no pudo desplegar la pantalla con los roles.
+:A1. Mostrar mensaje de error: " No se pudo listar los rol. Intente nuevamente."
+:A2. Volver al paso 1.
+5-A. El sistema no pudo agregar el rol al usuario
+:A1. Mostrar mensaje de error: " No se pudo agregar el rol. Intente nuevamente."
+:A2. Volver al paso 1.
+|-
+|}
+
+{|
+!Caso de Uso
+|SKD_CU_2_5_4 Eliminar rol del usuario
+|-
+!Precondición
+|*Conexión de red.
+*El usuario debió haber iniciado la sesión.
+*El usuario debe de tener rol de Administrador
+*Ir a gestión de usuario -> gestionar roles
+|-
+!Condición Final de Éxito
+|El sistema eliminará un rol asignado actualmente a un usuario
+|-
+!Condición Final de Fallo
+|El usuario no podrá eliminar un rol asignado actualmente a un usuario
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador 
+|Seleccionar el botón de eliminar rol.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario escoge el rol a eliminar
+#El usuario oprime el botón de eliminar rol
+#El sistema despliega pantalla para validar la eliminación del rol
+#El usuario oprime el botón de aceptar
+#El sistema despliega la pantalla anterior listando los roles actuales del usuario. El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+3-A. El sistema no pudo desplegar la pantalla de validación para eliminar el rol.
+:A1. Mostrar mensaje de error: "No se puede eliminar el rol. Intente nuevamente."
+:A2. Volver al paso 1.
+|-
+|}
+
 ==Módulo 3==
 ===Gestión de Organizaciones===
 Este módulo se encargará de gestionar la visualización, creación, modificación y eliminación de las Organizaciones.
