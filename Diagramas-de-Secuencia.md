@@ -98,7 +98,8 @@
 
 ###Módulo 15
 ====
-
+###Agregar Implemento
+[ ![Diagrama de Secuencia Inventario](http://i.imgur.com/hBp5mJG.jpg =300x) ] (http://i.imgur.com/hBp5mJG.jpg)
 ###Módulo 16
 ====
 
