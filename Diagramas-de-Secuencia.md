@@ -100,6 +100,12 @@
 ====
 ###Agregar Implemento
 [ ![Diagrama de Secuencia Inventario](http://i.imgur.com/hBp5mJG.jpg =300x) ] (http://i.imgur.com/hBp5mJG.jpg)
+
+###Modificar Implemento
+[ ![Diagrama de Secuencia Inventario](http://i.imgur.com/052YBqD.jpg =300x) ] (http://i.imgur.com/052YBqD.jpg)
+
+###Eliminar Implemento
+
 ###Módulo 16
 ====
 
