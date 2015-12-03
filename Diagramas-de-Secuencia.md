@@ -14,7 +14,7 @@
 
 ###Diagramas de Secuencias Módulo 2
 ====
-###Cargar Roles del Usuario
+###listar Roles del Usuario
 [ ![Diagrama de Secuencia Cargar Roles del Usuario](http://i.imgur.com/SPp07O0.png =300x) ] (http://i.imgur.com/SPp07O0.png)
 
 ###Agregar Rol al Usuario
