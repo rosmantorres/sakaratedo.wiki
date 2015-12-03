@@ -24,19 +24,19 @@
 ###Eliminar Rol del Usuario
 [ ![Diagrama de Secuencia Agregar Rol a Usuario](http://i.imgur.com/MtpMTF4.png =300x) ] (http://i.imgur.com/MtpMTF4.png)
 
-###Diagramas de Secuencias Módulo 3
+###Módulo 3
 ====
 
-###Diagramas de Secuencias Módulo 4
+###Módulo 4
 ====
 
-###Diagramas de Secuencias Módulo 5
+###Módulo 5
 ====
 
-###Diagramas de Secuencias Módulo 6
+###Módulo 6
 ====
 
-###Diagramas de Secuencias Módulo 7
+###Módulo 7
 ====
 ###Listar Cintas
 [ ![Diagrama de Secuencia Cintas](http://i.imgur.com/m7j5M7q.jpg =300x) ] (http://i.imgur.com/m7j5M7q.jpg)
@@ -66,31 +66,31 @@
 [ ![Diagrama de Secuencia Organización y Dojo](http://i.imgur.com/FMUysxR.jpg =300x) ] (http://i.imgur.com/FMUysxR.jpg)
 
 
-###Diagramas de Secuencias Módulo 8
+###Módulo 8
 ====
 
-###Diagramas de Secuencias Módulo 9
+###Módulo 9
 ====
 
-###Diagramas de Secuencias Módulo 10
+###Módulo 10
 ====
 
-###Diagramas de Secuencias Módulo 11
+###Módulo 11
 ====
 
-###Diagramas de Secuencias Módulo 12
+###Módulo 12
 ====
 
-###Diagramas de Secuencias Módulo 13
+###Módulo 13
 ====
 
-###Diagramas de Secuencias Módulo 14
+###Módulo 14
 ====
 
-###Diagramas de Secuencias Módulo 15
+###Módulo 15
 ====
 
-###Diagramas de Secuencias Módulo 16
+###Módulo 16
 ====
 
 Ver Carrito
