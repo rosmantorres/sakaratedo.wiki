@@ -16,4 +16,4 @@
 
 ##Módulo 16
 ###Diagrama de Clases
-[ ![Diagrama de Clase Modulo 9]((http://i.imgur.com/REJJhGM.png) ](http://i.imgur.com/xKehyFa.png?1) 
+[ ![Diagrama de Clase Modulo 16](http://i.imgur.com/REJJhGM.png) ](http://i.imgur.com/xKehyFa.png?1) 
