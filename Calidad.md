@@ -14,3 +14,4 @@ El sistema tiene implementadas medidas de seguridad que lo protegen contra ataqu
 A través del manejo de excepciones y errores el sistema se comporta de manera robusta, lo que convierte al sistema en un sistema tolerante a fallas.
 ###Estándares
 ====
+[ ![Estandares](http://i.imgur.com/61mD1wu.png =300x) ] (http://i.imgur.com/61mD1wu.png)
