@@ -105,8 +105,29 @@
 ###Consultar Planillas Creadas
 [ ![Diagrama de Secuencia Consultar Planilla Creadas](http://i.imgur.com/N2aUStP.png =300x) ] (http://i.imgur.com/N2aUStP.png)
 
-###Consultar Planillas Solicitud
-[ ![Diagrama de Secuencia Consultar Planilla Creadas](http://i.imgur.com/gB1Rz3L.png =300x) ] (http://i.imgur.com/gB1Rz3L.png)
+###Consultar Planillas Solicitadas
+[ ![Diagrama de Secuencia Consultar Planilla solicitadas](http://i.imgur.com/5VbLuUY.png =300x) ] (http://i.imgur.com/5VbLuUY.png)
+
+###Registrar Planilla
+[ ![Diagrama de Secuencia Registrar Planilla](http://i.imgur.com/I1wxP5G.png =300x) ] (http://i.imgur.com/I1wxP5G.png)
+
+###Modificar Planilla
+[ ![Diagrama de Secuencia Modificar Planilla](http://i.imgur.com/v1UjOQk.png =300x) ] (http://i.imgur.com/v1UjOQk.png)
+
+###Disenar Planilla
+[ ![Diagrama de Secuencia Disenar Planilla](http://i.imgur.com/XnPhOvf.png =300x) ] (http://i.imgur.com/XnPhOvf.png)
+
+###Eliminar Solicitudes
+[ ![Diagrama de Secuencia Eliminar Solicitudes](http://i.imgur.com/V3LfuVv.png =300x) ] (http://i.imgur.com/V3LfuVv.png)
+
+###Imprimir Planilla
+[ ![Diagrama de Secuencia Imprimir Planilla](http://i.imgur.com/cN9FtyV.png =300x) ] (http://i.imgur.com/cN9FtyV.png)
+
+###Modificar Solicitud
+[ ![Diagrama de Secuencia Modificar Solicitud](http://i.imgur.com/g3PGvaf.png =300x) ] (http://i.imgur.com/g3PGvaf.png)
+
+###Solicitar Planilla
+[ ![Diagrama de Secuencia Solicitar Planilla](http://i.imgur.com/KwikqRo.png =300x) ] (http://i.imgur.com/KwikqRo.png)
 
 
 ###Módulo 15
