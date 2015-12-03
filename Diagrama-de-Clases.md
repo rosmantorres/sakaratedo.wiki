@@ -19,7 +19,11 @@
 
 ##Módulo 9
 ###Diagrama de Clases
-[ ![Diagrama de Clase Modulo 9](http://i.imgur.com/xKehyFa.png?1 =300x) ](http://i.imgur.com/xKehyFa.png?1) 
+[ ![Diagrama de Clase Modulo 9](http://i.imgur.com/xKehyFa.png?1 =300x) ](http://i.imgur.com/xKehyFa.png?1)
+
+##Módulo 12
+###Diagrama de Clases
+[ ![Diagrama de Clase Modulo 12](http://i.imgur.com/Pul1CyQ.png =300x) ](http://i.imgur.com/Pul1CyQ.png) 
 
 ##Módulo 14
 ###Diagrama de Clases
