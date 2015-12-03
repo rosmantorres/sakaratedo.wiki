@@ -9,6 +9,10 @@
 ###Diagrama de Clases
 [ ![Diagrama de Clase Modulo 2](http://i.imgur.com/wA41aNx.png =300x) ](http://i.imgur.com/wA41aNx.png) 
 
+##Módulo 4
+###Diagrama de Clases
+[ ![Diagrama de Clase Modulo 2](http://i.imgur.com/kNRaDCj.png =300x) ](http://i.imgur.com/kNRaDCj.png) 
+
 ##Módulo 9
 ###Diagrama de Clases
 [ ![Diagrama de Clase Modulo 9](http://i.imgur.com/xKehyFa.png?1 =300x) ](http://i.imgur.com/xKehyFa.png?1) 
