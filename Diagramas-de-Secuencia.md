@@ -93,12 +93,16 @@
 [ ![Diagrama de Secuencia Resultado Competencias](http://i.imgur.com/gIF8GZb.jpg?) ] (http://i.imgur.com/gIF8GZb.jpg?)
 ###Módulo 12
 ====
+###Listar Competencias
 [ ![Diagrama de Secuencia Listar Competencias](http://i.imgur.com/v5Vjo4i.png =300x) ] (http://i.imgur.com/v5Vjo4i.png)
 
+###Detallar Competencia
 [ ![Diagrama de Secuencia Detallar Competencia](http://i.imgur.com/XlZJnrH.png =300x) ] (http://i.imgur.com/XlZJnrH.png)
 
+###Agregar Competencia
 [ ![Diagrama de Secuencia Agregar Competencia](http://i.imgur.com/QSBAUPq.png =300x) ] (http://i.imgur.com/QSBAUPq.png)
 
+###Modificar Competencia
 [ ![Diagrama de Secuencia Modificar Competencia](http://i.imgur.com/lO6vfJ3.png =300x) ] (http://i.imgur.com/lO6vfJ3.png)
 
 ###Módulo 13
