@@ -113,6 +113,39 @@ Módulo encargado de gestionar los roles y su seguridad.
 |Alta.
 |}
 
+{|
+!ID Requerimiento
+|SKD_RF_2_3
+|-
+!Requerimiento
+|El sistema deberá permitir a los administradores poder mostrar los roles asociados a un usuario
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_2_4
+|-
+!Requerimiento
+|El sistema deberá permitir a los administradores poder agregar un nuevo rol a un usuario
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
+{|
+!ID Requerimiento
+|SKD_RF_2_5
+|-
+!Requerimiento
+|El sistema deberá permitir a los administradores poder eliminar un rol a un usuario
+|-
+!Prioridad del Requerimiento
+|Alta.
+|}
+
 ==Módulo 3==
 ===Gestión de Organizaciones Mundiales===
 Módulo encargado de gestionar las Organizaciones Mundiales.
