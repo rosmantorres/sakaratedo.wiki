@@ -104,6 +104,10 @@
 [ ![Diagrama de Secuencia Inventario](http://i.imgur.com/052YBqD.jpg =300x) ] (http://i.imgur.com/052YBqD.jpg)
 
 ###Eliminar Implemento
+[ ![Diagrama de Secuencia Inventario](http://i.imgur.com/DqA5rMp.jpg =300x) ] (http://i.imgur.com/DqA5rMp.jpg)
+
+###Consultar Implemento
+
 
 ###Módulo 16
 ====
