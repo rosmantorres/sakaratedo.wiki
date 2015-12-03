@@ -26,9 +26,11 @@
    + [Seguridad][seguridad]
    + [Robustez][robustez]
    + [Estándares][estandares]
-* [Diagramas de Secuencia][secuencia]
-* [Diagramas de Clases][clases]
 * [Diagramas ER][er]
+* [Diagramas de Clases][clases]
+* [Diagramas de Secuencia][secuencia]
+
+
 
 [intro]: https://github.com/rosmantorres/sakaratedo/wiki/Introducci%C3%B3n
 [proposito]: https://github.com/rosmantorres/sakaratedo/wiki/Introducci%C3%B3n#prop%C3%B3sito
