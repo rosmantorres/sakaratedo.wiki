@@ -11,6 +11,6 @@
 [das]: https://github.com/rosmantorres/sakaratedo/wiki/Documento-DAS
 
 
-### Documento DAS (3ra Entrega) [das2]
+### [Documento DAS: 3ra Entrega] [das2]
 
 [das2]: https://github.com/rosmantorres/sakaratedo/wiki/Documento-de-Arquitectura-del-Software-(3raEntrega)
