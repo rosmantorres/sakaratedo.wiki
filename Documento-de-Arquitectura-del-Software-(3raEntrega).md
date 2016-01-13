@@ -51,7 +51,7 @@ Aqui se respaldará la documentación para la tercera entrega del apicativo SA-K
 [vistaCasosUso]: https://github.com/rosmantorres/sakaratedo/wiki/Vista-de-Casos-de-Uso
 [casosUso]: https://github.com/rosmantorres/sakaratedo/wiki/Vista-de-Casos-de-Uso#casos-de-uso
 [diagramaCU]: https://github.com/rosmantorres/sakaratedo/wiki/Vista-de-Casos-de-Uso#diagrama-de-casos-de-uso
-[diagramaSecuencia]:  
+[diagramaSecuencia]:   https://github.com/rosmantorres/sakaratedo/wiki/Diagrama-de-Secuencias
 [vistaDespliegue]: https://github.com/rosmantorres/sakaratedo/wiki/Vista-de-Despliegue
 [vistaImplementacion]: https://github.com/rosmantorres/sakaratedo/wiki/Vista-de-Implementaci%C3%B3n
 [vistaDatos]: https://github.com/rosmantorres/sakaratedo/wiki/Vista-de-Datos
@@ -62,6 +62,6 @@ Aqui se respaldará la documentación para la tercera entrega del apicativo SA-K
 [seguridad]: https://github.com/rosmantorres/sakaratedo/wiki/Calidad#seguridad
 [robustez]: https://github.com/rosmantorres/sakaratedo/wiki/Calidad#robustez
 [estandares]: https://github.com/rosmantorres/sakaratedo/wiki/Calidad#est%C3%A1ndares
-[secuencia]: https://github.com/rosmantorres/sakaratedo/wiki/Diagrama-de-Secuencias
+ 
 [clases]:  https://github.com/rosmantorres/sakaratedo/wiki/Diagrama-de-Secuencias
 [er]: https://github.com/rosmantorres/sakaratedo/wiki/Diagrama-ER
