@@ -15,7 +15,7 @@ Aqui se respaldará la documentación para la tercera entrega del apicativo SA-K
    + [Restricciones][restricciones]
 * [Vista Lógica][vistaLogica]
    + [Vista de Paquetes][vistaPaquetes]
-   + [Diagrama de Clases][diagramaClases]
+   + [Diagrama de Clases][clases]
 * [Vista de Casos de Uso][vistaCasosUso]
    + [Casos de Uso][casosUso]
    + [Diagrama de Casos de Uso][diagramaCU]
