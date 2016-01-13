@@ -30,6 +30,7 @@ Aqui se respaldará la documentación para la tercera entrega del apicativo SA-K
    + [Seguridad][seguridad]
    + [Robustez][robustez]
    + [Estándares][estandares]
+   + [Tamaño y Performance] [performer]
 * [Diagramas ER][er]
 * [Diagramas de Clases][clases]
 * [Diagrama de Secuencia][diagramaSecuencia]
@@ -64,4 +65,5 @@ Aqui se respaldará la documentación para la tercera entrega del apicativo SA-K
 [seguridad]: https://github.com/rosmantorres/sakaratedo/wiki/Calidad#seguridad
 [robustez]: https://github.com/rosmantorres/sakaratedo/wiki/Calidad#robustez
 [estandares]: https://github.com/rosmantorres/sakaratedo/wiki/Calidad#est%C3%A1ndares
+[performer]:
 [er]: https://github.com/rosmantorres/sakaratedo/wiki/Diagrama-ER
