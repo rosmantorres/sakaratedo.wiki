@@ -35,9 +35,9 @@ Aqui se respaldará la documentación para la tercera entrega del apicativo SA-K
 
 
 
-[intro]: 
-[proposito]:  
-[alcance]:  
+[intro]: https://github.com/rosmantorres/sakaratedo/wiki/Documento-de-Arquitectura-del-Software
+[proposito]:  https://github.com/rosmantorres/sakaratedo/wiki/Documento-de-Arquitectura-del-Software
+[alcance]:  https://github.com/rosmantorres/sakaratedo/wiki/Documento-de-Arquitectura-del-Software
 [personal]: https://github.com/rosmantorres/sakaratedo/wiki/Introducci%C3%B3n#personal-involucrado
 [definiciones]: 
 [resumen]:  
