@@ -6,6 +6,7 @@ Aqui se respaldará la documentación para la tercera entrega del apicativo SA-K
    + [Próposito][proposito]
    + [Alcance][alcance]
    + [Personal Involucrado][personal]
+   + [Referencias][referencias]
    + [Definiciones, Acrónimos y Abreviaciones][definiciones]
    + [Resumen][resumen]
 * [Representación Arquitectónica][representacionArquitectonica]
@@ -41,6 +42,7 @@ Aqui se respaldará la documentación para la tercera entrega del apicativo SA-K
 [personal]: https://github.com/rosmantorres/sakaratedo/wiki/Introducci%C3%B3n#personal-involucrado
 [definiciones]: https://github.com/rosmantorres/sakaratedo/wiki/Documento-de-Arquitectura-del-Software
 [resumen]:   https://github.com/rosmantorres/sakaratedo/wiki/Documento-de-Arquitectura-del-Software
+[referencias]:   https://github.com/rosmantorres/sakaratedo/wiki/Documento-de-Arquitectura-del-Software
 [representacionArquitectonica]:https://github.com/rosmantorres/sakaratedo/wiki/Documento-de-Arquitectura-del-Software   
 [metasRestricciones]:  
 [metas]:  
