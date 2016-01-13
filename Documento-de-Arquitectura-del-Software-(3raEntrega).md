@@ -18,7 +18,7 @@ Aqui se respaldará la documentación para la tercera entrega del apicativo SA-K
 * [Vista de Casos de Uso][vistaCasosUso]
    + [Casos de Uso][casosUso]
    + [Diagrama de Casos de Uso][diagramaCU]
-   + [Diagrama de Secuencia][diagramaSecuencia]
+
 * [Vista de Despliegue][vistaDespliegue]
 * [Vista de Implementación][vistaImplementacion]
 * [Vista de Datos][vistaDatos]
@@ -31,7 +31,7 @@ Aqui se respaldará la documentación para la tercera entrega del apicativo SA-K
    + [Estándares][estandares]
 * [Diagramas ER][er]
 * [Diagramas de Clases][clases]
-* [Diagramas de Secuencia][secuencia]
+* [Diagrama de Secuencia][diagramaSecuencia]
 
 
 
