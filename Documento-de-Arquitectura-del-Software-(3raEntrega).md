@@ -35,19 +35,19 @@ Aqui se respaldará la documentación para la tercera entrega del apicativo SA-K
 
 
 
-[intro]: https://github.com/rosmantorres/sakaratedo/wiki/Introducci%C3%B3n
-[proposito]: https://github.com/rosmantorres/sakaratedo/wiki/Introducci%C3%B3n#prop%C3%B3sito
-[alcance]: https://github.com/rosmantorres/sakaratedo/wiki/Introducci%C3%B3n#alcance
+[intro]: 
+[proposito]:  
+[alcance]:  
 [personal]: https://github.com/rosmantorres/sakaratedo/wiki/Introducci%C3%B3n#personal-involucrado
-[definiciones]: https://github.com/rosmantorres/sakaratedo/wiki/Introducci%C3%B3n#definiciones-acr%C3%B3nimos-y-abreviaciones
-[resumen]: https://github.com/rosmantorres/sakaratedo/wiki/Introducci%C3%B3n#resumen
-[representacionArquitectonica]: https://github.com/rosmantorres/sakaratedo/wiki/Representaci%C3%B3n-Arquitect%C3%B3nica#representaci%C3%B3n-arquitect%C3%B3nica
-[metasRestricciones]: https://github.com/rosmantorres/sakaratedo/wiki/Metas-de-la-Arquitectura-y-Restricciones#metas-de-la-arquitectura-y-restricciones
-[metas]: https://github.com/rosmantorres/sakaratedo/wiki/Metas-de-la-Arquitectura-y-Restricciones#metas
-[restricciones]: https://github.com/rosmantorres/sakaratedo/wiki/Metas-de-la-Arquitectura-y-Restricciones#restricciones
+[definiciones]: 
+[resumen]:  
+[representacionArquitectonica]:  
+[metasRestricciones]:  
+[metas]:  
+[restricciones]: 
 [vistaLogica]: https://github.com/rosmantorres/sakaratedo/wiki/Vista-L%C3%B3gica
 [vistaPaquetes]: https://github.com/rosmantorres/sakaratedo/wiki/Vista-L%C3%B3gica#vista-de-paquetes 
-[diagramaClases]: https://github.com/rosmantorres/sakaratedo/wiki/Vista-L%C3%B3gica#diagrama-de-clases
+[diagramaClases]: 
 [vistaCasosUso]: https://github.com/rosmantorres/sakaratedo/wiki/Vista-de-Casos-de-Uso
 [casosUso]: https://github.com/rosmantorres/sakaratedo/wiki/Vista-de-Casos-de-Uso#casos-de-uso
 [diagramaCU]: https://github.com/rosmantorres/sakaratedo/wiki/Vista-de-Casos-de-Uso#diagrama-de-casos-de-uso
@@ -62,6 +62,5 @@ Aqui se respaldará la documentación para la tercera entrega del apicativo SA-K
 [seguridad]: https://github.com/rosmantorres/sakaratedo/wiki/Calidad#seguridad
 [robustez]: https://github.com/rosmantorres/sakaratedo/wiki/Calidad#robustez
 [estandares]: https://github.com/rosmantorres/sakaratedo/wiki/Calidad#est%C3%A1ndares
- 
-[clases]:  https://github.com/rosmantorres/sakaratedo/wiki/Diagrama-de-Secuencias
+[clases]:  
 [er]: https://github.com/rosmantorres/sakaratedo/wiki/Diagrama-ER
