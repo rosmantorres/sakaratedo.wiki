@@ -42,7 +42,7 @@
 [restricciones]: https://github.com/rosmantorres/sakaratedo/wiki/Metas-de-la-Arquitectura-y-Restricciones#restricciones
 [vistaLogica]: https://github.com/rosmantorres/sakaratedo/wiki/Vista-L%C3%B3gica
 [vistaPaquetes]: https://github.com/rosmantorres/sakaratedo/wiki/Vista-L%C3%B3gica#vista-de-paquetes 
-[diagramaClases]: https://github.com/rosmantorres/sakaratedo/wiki/Vista-L%C3%B3gica#diagrama-de-clases
+[diagramaClases]: https://github.com/rosmantorres/sakaratedo/wiki/Diagramas-de-Clases
 [vistaCasosUso]: https://github.com/rosmantorres/sakaratedo/wiki/Vista-de-Casos-de-Uso
 [casosUso]: https://github.com/rosmantorres/sakaratedo/wiki/Vista-de-Casos-de-Uso#casos-de-uso
 [diagramaCU]: https://github.com/rosmantorres/sakaratedo/wiki/Vista-de-Casos-de-Uso#diagrama-de-casos-de-uso
@@ -56,6 +56,5 @@
 [seguridad]: https://github.com/rosmantorres/sakaratedo/wiki/Calidad#seguridad
 [robustez]: https://github.com/rosmantorres/sakaratedo/wiki/Calidad#robustez
 [estandares]:  
-[secuencia]:  
-[clases]:  
+[secuencia]:   
 [er]: https://github.com/rosmantorres/sakaratedo/wiki/Diagrama-ER
