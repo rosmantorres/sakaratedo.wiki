@@ -40,8 +40,8 @@ Aqui se respaldará la documentación para la tercera entrega del apicativo SA-K
 [alcance]:  https://github.com/rosmantorres/sakaratedo/wiki/Documento-de-Arquitectura-del-Software
 [personal]: https://github.com/rosmantorres/sakaratedo/wiki/Introducci%C3%B3n#personal-involucrado
 [definiciones]: https://github.com/rosmantorres/sakaratedo/wiki/Introducci%C3%B3n#personal-involucrado
-[resumen]:  https://github.com/rosmantorres/sakaratedo/wiki/Introducci%C3%B3n#personal-involucrado
-[representacionArquitectonica]:  https://github.com/rosmantorres/sakaratedo/wiki/Introducci%C3%B3n#personal-involucrado
+[resumen]:   
+[representacionArquitectonica]:   
 [metasRestricciones]:  
 [metas]:  
 [restricciones]: 
