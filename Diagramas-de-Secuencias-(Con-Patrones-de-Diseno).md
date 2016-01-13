@@ -1,0 +1,1 @@
+Diagramas de secuencias disenados en base a los patrones de diseno.
