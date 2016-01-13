@@ -1,6 +1,4 @@
-###Diagrama de Clases
-====
-
+ 
 ##Módulo 1
 ###Diagrama de Clases
 [ ![Diagrama de Clase Modulo 1]( ) ]( ) 
