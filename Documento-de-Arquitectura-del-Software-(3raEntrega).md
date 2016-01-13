@@ -56,7 +56,7 @@
 [seguridad]: https://github.com/rosmantorres/sakaratedo/wiki/Calidad#seguridad
 [robustez]: https://github.com/rosmantorres/sakaratedo/wiki/Calidad#robustez
 [estandares]:  
-[secuencia]:   
+[secuencia]: https://github.com/rosmantorres/sakaratedo/wiki/Diagramas-de-Secuencias
 [er]: https://github.com/rosmantorres/sakaratedo/wiki/Diagrama-ER
 
 [clases]: https://github.com/rosmantorres/sakaratedo/wiki/Diagramas-de-Clases
