@@ -1,0 +1,1 @@
+Se subiran los diagramas de secuencias en base a los patrones de diseno.
