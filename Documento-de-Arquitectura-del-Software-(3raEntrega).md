@@ -49,7 +49,7 @@ Aqui se respaldará la documentación para la tercera entrega del apicativo SA-K
 [restricciones]: https://github.com/rosmantorres/sakaratedo/wiki/Pagina-2-DAO
 [vistaLogica]: https://github.com/rosmantorres/sakaratedo/wiki/Vista-L%C3%B3gica
 [vistaPaquetes]: https://github.com/rosmantorres/sakaratedo/wiki/Vista-L%C3%B3gica#vista-de-paquetes 
-[diagramaClases]:https://github.com/rosmantorres/sakaratedo/wiki/Diagramas-de-Clases 
+[clases]: https://github.com/rosmantorres/sakaratedo/wiki/Diagramas-de-Clases
 [vistaCasosUso]: https://github.com/rosmantorres/sakaratedo/wiki/Vista-de-Casos-de-Uso
 [casosUso]: https://github.com/rosmantorres/sakaratedo/wiki/Vista-de-Casos-de-Uso#casos-de-uso
 [diagramaCU]: https://github.com/rosmantorres/sakaratedo/wiki/Vista-de-Casos-de-Uso#diagrama-de-casos-de-uso
