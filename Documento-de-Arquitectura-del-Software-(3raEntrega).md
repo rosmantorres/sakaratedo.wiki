@@ -65,5 +65,5 @@ Aqui se respaldará la documentación para la tercera entrega del apicativo SA-K
 [seguridad]: https://github.com/rosmantorres/sakaratedo/wiki/Calidad#seguridad
 [robustez]: https://github.com/rosmantorres/sakaratedo/wiki/Calidad#robustez
 [estandares]: https://github.com/rosmantorres/sakaratedo/wiki/Calidad#est%C3%A1ndares
-[performer]:
+[performer]:https://github.com/rosmantorres/sakaratedo/wiki/Performance
 [er]: https://github.com/rosmantorres/sakaratedo/wiki/Diagrama-ER
