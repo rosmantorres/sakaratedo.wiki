@@ -58,3 +58,5 @@
 [estandares]:  
 [secuencia]:   
 [er]: https://github.com/rosmantorres/sakaratedo/wiki/Diagrama-ER
+
+[clases]: https://github.com/rosmantorres/sakaratedo/wiki/Diagramas-de-Clases
