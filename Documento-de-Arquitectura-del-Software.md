@@ -25,10 +25,14 @@ Vista	Es una representación de un área de interés o perspectiva del sistema e
 ###Referencias
 ====
 Referencia	Título	Ruta	Autor
-IEEE	Standard IEEE 830 - 1998 	http://ayudantiasubb.files.wordpress.com/2008/06/ieee.pdf 	IEEE 
-ERS	Especificación de Requerimientos del Software 	https://github.com/rosmantorres/sakaratedo 	Grupo de Desarrollo SA-KARATEDO 
-Programación en capas	Arquitectura de N Capas 	http://jtentor.com.ar/post/Arquitectura-de-N-Capas-y-N-Niveles.aspx 	Julio Tentor 
-W3C	Estándares Webs 	http://www.w3c.es/estandares/ 	W3C 
+IEEE	Standard IEEE 830 - 1998 	
+http://ayudantiasubb.files.wordpress.com/2008/06/ieee.pdf 	IEEE 
+ERS	Especificación de Requerimientos del Software 
+https://github.com/rosmantorres/sakaratedo 	Grupo de Desarrollo SA-KARATEDO 
+Programación en capas	Arquitectura de N Capas 	
+http://jtentor.com.ar/post/Arquitectura-de-N-Capas-y-N-Niveles.aspx 	Julio Tentor 
+W3C	Estándares Webs 	
+http://www.w3c.es/estandares/ 	W3C 
 
 
 ###Resumen
