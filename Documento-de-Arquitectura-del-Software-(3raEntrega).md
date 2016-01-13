@@ -44,9 +44,9 @@ Aqui se respaldará la documentación para la tercera entrega del apicativo SA-K
 [resumen]:   https://github.com/rosmantorres/sakaratedo/wiki/Documento-de-Arquitectura-del-Software
 [referencias]:   https://github.com/rosmantorres/sakaratedo/wiki/Documento-de-Arquitectura-del-Software
 [representacionArquitectonica]:https://github.com/rosmantorres/sakaratedo/wiki/Documento-de-Arquitectura-del-Software   
-[metasRestricciones]:  
-[metas]:  
-[restricciones]: 
+[metasRestricciones]:  https://github.com/rosmantorres/sakaratedo/wiki/Pagina-2-DAO
+[metas]:  https://github.com/rosmantorres/sakaratedo/wiki/Pagina-2-DAO
+[restricciones]: https://github.com/rosmantorres/sakaratedo/wiki/Pagina-2-DAO
 [vistaLogica]: https://github.com/rosmantorres/sakaratedo/wiki/Vista-L%C3%B3gica
 [vistaPaquetes]: https://github.com/rosmantorres/sakaratedo/wiki/Vista-L%C3%B3gica#vista-de-paquetes 
 [diagramaClases]: 
