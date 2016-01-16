@@ -59,15 +59,25 @@
 [ ![Diagrama de Clase Modulo 14]( ) ]( ) 
 
 ##Módulo 15
+
+
 ###Diagrama de Clases
 [ ![Diagrama de Clase Modulo 15]( ) ]( ) 
 
 ##Módulo 16
+
+
+###Ver Carrito
+[ ![Registrar Pago]([Imgur](http://i.imgur.com/rwsS6iv.jpg)) ]([Imgur](http://i.imgur.com/rwsS6iv.jpg))
+
 ###Agregar a Carrito
 [ ![Agregar a Carrito](http://i.imgur.com/7HJJ0tF.jpg) ](http://i.imgur.com/7HJJ0tF.jpg)
 
 
-###Ver Carrito
+###Eliminar Item a Carrito
 [ ![Eliminar Item](http://i.imgur.com/qJoX8g6.jpg) ](http://i.imgur.com/qJoX8g6.jpg)
 
- 
+###Registrar Pago
+[ ![Registrar Pago](http://i.imgur.com/hNuA8IM.jpg) ](http://i.imgur.com/hNuA8IM.jpg)
+
+  
