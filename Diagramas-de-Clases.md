@@ -63,6 +63,11 @@
 [ ![Diagrama de Clase Modulo 15]( ) ]( ) 
 
 ##Módulo 16
-###Diagrama de Clases
+###Agregar a Carrito
 [ ![Agregar a Carrito](http://i.imgur.com/7HJJ0tF.jpg) ](http://i.imgur.com/7HJJ0tF.jpg)
+
+
+###Ver Carrito
+[ ![Eliminar Item](http://imgur.com/qJoX8g6) ](http://imgur.com/qJoX8g6)
+
  
