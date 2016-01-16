@@ -64,4 +64,5 @@
 
 ##Módulo 16
 ###Diagrama de Clases
-[ ![Diagrama de Clase Modulo 16]( ) ]( ) 
+[ ![Agregar a Carrito](http://i.imgur.com/7HJJ0tF.jpg) ](http://i.imgur.com/7HJJ0tF.jpg)
+ 
