@@ -68,7 +68,7 @@
 
 
 ###Ver Carrito
-[ ![Ver Carrito](http://i.imgur.com/2OWTfD8.jpg) ](http://i.imgur.com/2OWTfD8.jpg)
+[ ![Diagrama de Clases](http://i.imgur.com/2OWTfD8.jpg) ](http://i.imgur.com/2OWTfD8.jpg)
  
 
   
