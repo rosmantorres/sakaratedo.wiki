@@ -68,16 +68,7 @@
 
 
 ###Ver Carrito
-[ ![Ver Carrito](http://i.imgur.com/rwsS6iv.jpg) ](http://i.imgur.com/rwsS6iv.jpg)
-
-###Agregar a Carrito
-[ ![Agregar a Carrito](http://i.imgur.com/7HJJ0tF.jpg) ](http://i.imgur.com/7HJJ0tF.jpg)
-
-
-###Eliminar Item a Carrito
-[ ![Eliminar Item](http://i.imgur.com/qJoX8g6.jpg) ](http://i.imgur.com/qJoX8g6.jpg)
-
-###Registrar Pago
-[ ![Registrar Pago](http://i.imgur.com/hNuA8IM.jpg) ](http://i.imgur.com/hNuA8IM.jpg)
+[ ![Ver Carrito](http://i.imgur.com/2OWTfD8.jpg) ](http://i.imgur.com/2OWTfD8.jpg)
+ 
 
   
