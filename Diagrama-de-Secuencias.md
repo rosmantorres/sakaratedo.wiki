@@ -4,16 +4,16 @@
 [ ![Diagrama de Secuencias Modulo 1]( ) ]( ) 
 
 ##Módulo 2
-###Diagrama de Clases
+###Diagrama de Secuencias
 [ ![Diagrama de Secuencias Modulo 2]( ) ]( ) 
 
 ##Módulo 3
-###Diagrama de Clases
+###Diagrama de Secuencias
 [ ![Diagrama de Secuencias Modulo 3]( ) ]( ) 
 
 
 ##Módulo 4
-###Diagrama de Clases
+###Diagrama de Secuencias
 [ ![Diagrama de Secuencias Modulo 4]( ) ]( ) 
 
 ##Módulo 5
