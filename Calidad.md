@@ -1,4 +1,4 @@
-###RNF
+###Requerimientos No Funcionales (RNF)
 ###Desempeño
 La aplicación garantizará que los usuarios tendrán una eficiencia de un 98% al usar la aplicación.
 
