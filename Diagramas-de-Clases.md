@@ -68,6 +68,6 @@
 
 
 ###Ver Carrito
-[ ![Eliminar Item](http://imgur.com/qJoX8g6) ](http://imgur.com/qJoX8g6)
+[ ![Eliminar Item](http://i.imgur.com/qJoX8g6.jpg) ](http://i.imgur.com/qJoX8g6.jpg)
 
  
