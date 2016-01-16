@@ -22,7 +22,7 @@ Aqui se respaldará la documentación para la tercera entrega del apicativo SA-K
 
 * [Vista de Despliegue][vistaDespliegue]
 * [Vista de Implementación][vistaImplementacion]
-* [Vista de Datos][vistaDatos]
+* [Vista de Datos]
 * [Vista de Seguridad][vistaSeguridad]
 * [Calidad][calidad]
    + [RNF][rnf]
@@ -57,7 +57,6 @@ Aqui se respaldará la documentación para la tercera entrega del apicativo SA-K
 [diagramaSecuencia]:   https://github.com/rosmantorres/sakaratedo/wiki/Diagrama-de-Secuencias
 [vistaDespliegue]: https://github.com/rosmantorres/sakaratedo/wiki/Vista-de-Despliegue
 [vistaImplementacion]: https://github.com/rosmantorres/sakaratedo/wiki/Vista-de-Implementaci%C3%B3n
-[vistaDatos]: https://github.com/rosmantorres/sakaratedo/wiki/Vista-de-Datos
 [vistaSeguridad]: https://github.com/rosmantorres/sakaratedo/wiki/Vista-de-Seguridad
 [calidad]: https://github.com/rosmantorres/sakaratedo/wiki/Calidad
 [rnf]: https://github.com/rosmantorres/sakaratedo/wiki/Calidad#rnf
