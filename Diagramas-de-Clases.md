@@ -68,7 +68,7 @@
 
 
 ###Ver Carrito
-[ ![Ver Carrito]([Imgur](http://i.imgur.com/rwsS6iv.jpg)) ]([Imgur](http://i.imgur.com/rwsS6iv.jpg) 
+[ ![Ver Carrito](http://i.imgur.com/rwsS6iv.jpg) ](http://i.imgur.com/rwsS6iv.jpg)
 
 ###Agregar a Carrito
 [ ![Agregar a Carrito](http://i.imgur.com/7HJJ0tF.jpg) ](http://i.imgur.com/7HJJ0tF.jpg)
