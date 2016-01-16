@@ -22,34 +22,4 @@
 
 
 
- 
 
-#Diagramas de Secuencia
-###Modulo 16 
-####Ver Carrito
- [ ![Diagrama de Secuencias Modulo 16](http://i.imgur.com/ptBDGdp.jpg) ] (http://i.imgur.com/ptBDGdp.jpg)
-
-####Registrar Pago
- [ ![Diagrama de Secuencias Modulo 16](http://i.imgur.com/GuHkDAY.jpg) ] (http://i.imgur.com/GuHkDAY.jpg)
-
-####Eliminar Objeto
- [ ![Diagrama de Secuencias Modulo 16](http://i.imgur.com/bX6KuLO.jpg) ] (http://i.imgur.com/bX6KuLO.jpg)
-
-
-####Detallar Producto
- [ ![Diagrama de Secuencias Modulo 16](http://i.imgur.com/MXoyc2Y.jpg) ] (http://i.imgur.com/MXoyc2Y.jpg)
-
-####Consultar Producto
- [ ![Diagrama de Secuencias Modulo 16](http://i.imgur.com/PMvLG3j.jpg) ] (http://i.imgur.com/PMvLG3j.jpg)
-
-
-####Consultar Mensualidades Morosas
- [ ![Diagrama de Secuencias Modulo 16](http://i.imgur.com/yMTPGue.jpg) ] (http://i.imgur.com/yMTPGue.jpg)
-
-####Detallar Evento
- [ ![Diagrama de Secuencias Modulo 16](http://i.imgur.com/vR7GqRK.jpg) ] (http://i.imgur.com/vR7GqRK.jpg)
-####Consultar Eventos
- [ ![Diagrama de Secuencias Modulo 16](http://i.imgur.com/V30mHQZ.jpg) ] (http://i.imgur.com/V30mHQZ.jpg)
-
-####Agregar a Carrito
- [ ![Diagrama de Secuencias Modulo 16](http://i.imgur.com/gVqETNs.jpg) ] (http://i.imgur.com/gVqETNs.jpg)
