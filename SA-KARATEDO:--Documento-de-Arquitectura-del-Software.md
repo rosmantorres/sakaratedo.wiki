@@ -37,6 +37,13 @@ Aqui se respaldará la documentación para la tercera entrega del apicativo SA-K
 
 
 
+### Documento DAS (Tercera Entrega)
+
+[Documento DAS Modulo 16][das16]
+[das16]: https://github.com/rosman/sakaratedo/blob/master/DAS-SAKARATEDO%20(M16).pdf
+ 
+
+
 [intro]: https://github.com/rosmantorres/sakaratedo/wiki/Introducci%C3%B3n
 [proposito]:  https://github.com/rosmantorres/sakaratedo/wiki/Introducci%C3%B3n
 [alcance]: https://github.com/rosmantorres/sakaratedo/wiki/Introducci%C3%B3n
@@ -66,3 +73,12 @@ Aqui se respaldará la documentación para la tercera entrega del apicativo SA-K
 [estandares]: https://github.com/rosmantorres/sakaratedo/wiki/Calidad#est%C3%A1ndares
 [performer]:https://github.com/rosmantorres/sakaratedo/wiki/Performance
 [er]: https://github.com/rosmantorres/sakaratedo/wiki/Diagrama-ER
+
+
+
+
+
+
+
+
+ 
