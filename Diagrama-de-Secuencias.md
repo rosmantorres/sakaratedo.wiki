@@ -1,11 +1,27 @@
 
-##Módulo 1
-###Diagrama de Secuencias
-[ ![Diagrama de Secuencias Modulo 1]( ) ]( ) 
+###Módulo 1
+###Inicio de Sesión
+[ ![Diagrama de Secuencia Iniciar Sesión](http://i.imgur.com/jyC0UU3.png =300x) ] (http://i.imgur.com/jyC0UU3.png)
 
-##Módulo 2
-###Diagrama de Secuencias
-[ ![Diagrama de Secuencias Modulo 2]( ) ]( ) 
+###Restablecer Contraseña
+[ ![Diagrama de Secuencia Restablecer Contraseña](http://i.imgur.com/AW2NIfp.png =300x) ] (http://i.imgur.com/AW2NIfp.png)
+
+###Solicitar Restablecimiento de Contraseña
+[ ![Diagrama de Secuencia Solicitar Restablecimiento de Contraseña](http://i.imgur.com/5IzeW4P.png =300x) ] (http://i.imgur.com/5IzeW4P.png)
+
+###Cerrar Sesión
+[ ![Diagrama de Secuencia Cerrar Sesión](http://i.imgur.com/o5Gvrc4.png =300x) ] (http://i.imgur.com/o5Gvrc4.png)
+
+###Módulo 2
+====
+###Listar Roles del Usuario
+[ ![Diagrama de Secuencia Cargar Roles del Usuario](http://i.imgur.com/p8C4Xvs.png =300x) ] (http://i.imgur.com/p8C4Xvs.png)
+
+###Agregar Rol al Usuario
+[ ![Diagrama de Secuencia Agregar Rol a Usuario](http://i.imgur.com/NxeEfD2.png =300x) ] (http://i.imgur.com/NxeEfD2.png)
+
+###Eliminar Rol del Usuario
+[ ![Diagrama de Secuencia Agregar Rol a Usuario](http://i.imgur.com/KTenfDF.png =300x) ] (http://i.imgur.com/KTenfDF.png)
 
 ##Módulo 3
 ###Diagrama de Secuencias
