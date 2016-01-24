@@ -1,11 +1,11 @@
  
 ##Módulo 1
 ###Diagrama de Clases
-[ ![Diagrama de Clase Modulo 1]( ) ]( ) 
+[ ![Diagrama de Clase Modulo 1](http://i.imgur.com/UhurFT9.png) ](http://i.imgur.com/UhurFT9.png) 
 
 ##Módulo 2
 ###Diagrama de Clases
-[ ![Diagrama de Clase Modulo 2]( ) ]( ) 
+[ ![Diagrama de Clase Modulo 2](http://i.imgur.com/AQIA0QF.png) ](http://i.imgur.com/AQIA0QF.png) 
 
 ##Módulo 3
 ###Diagrama de Clases
