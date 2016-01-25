@@ -63,8 +63,17 @@
 [ ![Diagrama de Secuencias Modulo 11]( ) ]( ) 
 
 ##Módulo 12
-###Diagrama de Secuencias
-[ ![Diagrama de Secuencias Modulo 12]( ) ]( ) 
+###Agregar Competencia
+[ ![Diagrama de Secuencia Modulo 12](http://i.imgur.com/2Fxs61P.png =300x) ](http://i.imgur.com/2Fxs61P.png)
+
+###Listar Competencias
+[ ![Diagrama de Secuencia Modulo 12](http://i.imgur.com/Yqn5jxL.png =300x) ](http://i.imgur.com/Yqn5jxL.png)
+
+###Detallar Competencia
+[ ![Diagrama de Secuencia Modulo 12](http://i.imgur.com/mBH7lTY.png =300x) ](http://i.imgur.com/mBH7lTY.png)
+
+###Modificar Competencia
+[ ![Diagrama de Secuencia Modulo 12](http://i.imgur.com/mBH7lTY.png =300x) ](http://i.imgur.com/mBH7lTY.png)
 
 ##Módulo 13
 ###Diagrama de Secuencias
