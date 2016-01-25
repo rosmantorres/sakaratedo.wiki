@@ -48,7 +48,7 @@
 
 ##Módulo 12
 ###Diagrama de Clases
-[ ![Diagrama de Clase Modulo 12]( ) ]( ) 
+[ ![Diagrama de Clase Modulo 12](http://i.imgur.com/WcuXqAb.png =300x) ](http://i.imgur.com/WcuXqAb.png)
 
 ##Módulo 13
 ###Diagrama de Clases
