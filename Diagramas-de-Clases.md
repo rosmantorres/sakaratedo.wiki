@@ -44,7 +44,7 @@
 
 ##Módulo 11
 ###Diagrama de Clases
-[ ![Diagrama de Clase Modulo 11]( ) ]( ) 
+[ ![Diagrama de Clase Modulo 11](http://i.imgur.com/i0liSKH.png? = 300x ) ](http://i.imgur.com/i0liSKH.png? ) 
 
 ##Módulo 12
 ###Diagrama de Clases
