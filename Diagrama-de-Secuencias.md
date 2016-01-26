@@ -101,6 +101,8 @@
 ###Detalle Asistencia
 [ ![Diagrama de Secuencia Detalle Asistencia](http://i.imgur.com/9hZPXuy.png? = 300x) ](http://i.imgur.com/9hZPXuy.png?)
 
+###Listar Asistencia
+[ ![Diagrama de Secuencia Listar Asistencia](http://i.imgur.com/FjgKnYH.png? = 300x) ](http://i.imgur.com/FjgKnYH.png?)
  
 ##Módulo 11
 ###Diagrama de Secuencias
