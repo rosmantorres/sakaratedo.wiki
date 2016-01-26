@@ -91,12 +91,17 @@
 ###Diagrama de Secuencias
 [ ![Diagrama de Secuencias Modulo 9]( ) ]( )
 
-##Módulo 10
+##Módulo 10 
 ###Agregar Asistencia Eventos
 [ ![Diagrama de Secuencia Asistencia Evento](http://i.imgur.com/hyaEYhE.png = 300x) ](http://i.imgur.com/hyaEYhE.png ) 
 
 ###Agregar Asistencia Competencia
 [ ![Diagrama de Secuencia Asistencia Competencia](http://i.imgur.com/gT4OajM.png = 300x) ](http://i.imgur.com/gT4OajM.png ) 
+
+###Detalle Asistencia
+[ ![Diagrama de Secuencia Detalle Asistencia](http://i.imgur.com/9hZPXuy.png? = 300x) ](http://i.imgur.com/9hZPXuy.png?)
+
+ 
 ##Módulo 11
 ###Diagrama de Secuencias
 [ ![Diagrama de Secuencias Modulo 11]( ) ]( ) 
