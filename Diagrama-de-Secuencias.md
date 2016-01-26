@@ -70,6 +70,17 @@
 ###Detallar Horario Practica
 [ ![Diagrama de Secuencia Detallar Horario de Práctica] (http://i.imgur.com/j5RMMs5.jpg =300x) ] (http://i.imgur.com/j5RMMs5.jpg)
 
+###Listar Evento Pago
+[ ![Diagrama de Secuencia Listar Evento Pago] (http://i.imgur.com/26Btgxv.jpg =300x) ] (http://i.imgur.com/26Btgxv.jpg)
+
+###Detallar Evento Pago
+[ ![Diagrama de Secuencia Detallar Evento Pago] (http://i.imgur.com/sNCazvZ.jpg =300x) ] (http://i.imgur.com/sNCazvZ.jpg)
+
+###Listar Matrícula Paga
+[ ![Diagrama de Secuencia Listar Matrícula Paga] (http://i.imgur.com/OqJoXF8.jpg =300x) ] (http://i.imgur.com/OqJoXF8.jpg)
+
+###Detallar Matrícula Paga
+[ ![Diagrama de Secuencia Detallar Matrícula Paga] (http://i.imgur.com/VhgASH4.jpg =300x) ] (http://i.imgur.com/VhgASH4.jpg)
 
 ##Módulo 8
 ###Diagrama de Secuencias
