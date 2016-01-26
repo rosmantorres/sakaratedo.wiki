@@ -93,7 +93,7 @@
 
 ##Módulo 10
 ###Agregar Asistencia  
-[ ![Diagrama Agregar Asistencia Evento(http://imgur.com/hyaEYhE =300x ) ](http://imgur.com/hyaEYhE.jpg ) 
+[ ![Diagrama de Secuencia Asistencia Evento](http://imgur.com/hyaEYhE =300x )](http://imgur.com/hyaEYhE.jpg ) 
 
 ##Módulo 11
 ###Diagrama de Secuencias
