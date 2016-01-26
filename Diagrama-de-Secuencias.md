@@ -108,8 +108,14 @@
 [ ![Diagrama de Secuencia Modificar Asistencia]( http://i.imgur.com/OylvNB4.png? = 300x) ]( http://i.imgur.com/OylvNB4.png?)
 
 ##Módulo 11
-###Diagrama de Secuencias
-[ ![Diagrama de Secuencias Modulo 11]( ) ]( ) 
+###Agregar Resultado Ascenso
+[ ![Diagrama de Secuencias Resultado Ascenso]( http://i.imgur.com/ZxXXCmP.png? = 300x) ]( http://i.imgur.com/ZxXXCmP.png?)
+
+###Agregar Resultado Kata
+[ ![Diagrama de Secuencias Resultado Kata]( http://i.imgur.com/8STrJuO.png? = 300x) ](http://i.imgur.com/8STrJuO.png?) 
+
+###Agregar Resultado Kumite
+[ ![Diagrama de Secuencias Resultado Kumite]( http://i.imgur.com/Rw9EkL0.png? = 300x) ](http://i.imgur.com/Rw9EkL0.png?) 
 
 ##Módulo 12
 ###Agregar Competencia
