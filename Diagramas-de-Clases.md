@@ -40,7 +40,7 @@
 
 ##Módulo 10
 ###Diagrama de Clases
-[ ![Diagrama de Clase Modulo 10]( ) ]( ) 
+[ ![Diagrama de Clase Modulo 10](http://i.imgur.com/76DReiM.png? = 300x ) ](http://i.imgur.com/76DReiM.png? ) 
 
 ##Módulo 11
 ###Diagrama de Clases
