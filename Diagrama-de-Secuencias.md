@@ -92,8 +92,8 @@
 [ ![Diagrama de Secuencias Modulo 9]( ) ]( )
 
 ##Módulo 10
-###Diagrama de Secuencias 
-[ ![Diagrama de Secuencias Modulo 10]( ) ]( ) 
+###Agregar Asistencia  
+[ ![Diagrama Agregar Asistencia Evento(http://imgur.com/hyaEYhE =300x ) ](http://imgur.com/hyaEYhE.jpg ) 
 
 ##Módulo 11
 ###Diagrama de Secuencias
