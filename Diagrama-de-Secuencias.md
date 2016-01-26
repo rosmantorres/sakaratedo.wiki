@@ -104,6 +104,9 @@
 ###Listar Asistencia
 [ ![Diagrama de Secuencia Listar Asistencia](http://i.imgur.com/FjgKnYH.png? = 300x) ](http://i.imgur.com/FjgKnYH.png?)
  
+###Modificar Asistencia
+[ ![Diagrama de Secuencia Modificar Asistencia]( http://i.imgur.com/OylvNB4.png? = 300x) ]( http://i.imgur.com/OylvNB4.png?)
+
 ##Módulo 11
 ###Diagrama de Secuencias
 [ ![Diagrama de Secuencias Modulo 11]( ) ]( ) 
