@@ -56,7 +56,7 @@
 
 ##Módulo 14
 ###Diagrama de Clases
-[ ![Diagrama de Clase Modulo 14]( ) ]( ) 
+[ ![Diagrama de Clase Modulo 14](http://i.imgur.com/4pGt5bT.png =300x ) ]( http://i.imgur.com/4pGt5bT.png) 
 
 ##Módulo 15
 
