@@ -42,8 +42,34 @@
 
 
 ##Módulo 7
-###Diagrama de Secuencias
-[ ![Diagrama de Secuencias Modulo 7]( ) ]( ) 
+
+###Consultar Perfil 
+[ ![Diagrama de Secuencia Consultar Perfil](http://i.imgur.com/MbqjcPF.jpg =300x)] (http://i.imgur.com/MbqjcPF.jpg)
+
+###Listar Cintas
+[ ![Diagrama de Secuencia Listar Cintas](http://i.imgur.com/L6eaT76.jpg =300x) ] (http://i.imgur.com/L6eaT76.jpg)
+
+###Detallar Cintas
+[ ![Diagrama de Secuencia Detallar Cintas](http://i.imgur.com/zOCpJro.jpg =300x) ] (http://i.imgur.com/zOCpJro.jpg)
+
+###Listar Eventos y Competencias Asistidos
+[ ![Diagrama de Secuencia Listar Eventos y Competencias Asistidos](http://i.imgur.com/klTBy71.jpg=300x) ] (http://i.imgur.com/klTBy71.jpg)
+
+###Listar Eventos y Competencias Inscritos
+[ ![Diagrama de Secuencia Listar Eventos y Competencias Inscritos(http://i.imgur.com/MGkZpxC.jpg =300x) ] (http://i.imgur.com/MGkZpxC.jpg)
+
+###Detallar Competencias
+[ ![Diagrama de Secuencia Detallar Competencias (http://i.imgur.com/Pa1J64P.jpg =300x) ] (http://i.imgur.com/Pa1J64P.jpg)
+
+###Detallar Eventos
+[ ![Diagrama de Secuencia Detallar Eventos (http://i.imgur.com/SDp7xY9.jpg =300x) ] (http://i.imgur.com/SDp7xY9.jpg)
+
+###Listar Horario Prática
+[ ![Diagrama de Secuencia Listar Horario de Práctica(http://i.imgur.com/tltHE8P.jpg =300x) ] (http://i.imgur.com/tltHE8P.jpg)
+
+###Detallar Horario Practica
+[ ![Diagrama de Secuencia Detallar Horario de Práctica(http://i.imgur.com/j5RMMs5.jpg =300x) ] (http://i.imgur.com/j5RMMs5.jpg)
+
 
 ##Módulo 8
 ###Diagrama de Secuencias
