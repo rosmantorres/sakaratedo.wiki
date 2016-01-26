@@ -156,8 +156,34 @@
 ###Agregar Diseno
 [ ![Diagrama de Secuencias Modulo 14]( http://i.imgur.com/Vu6I08s.png=300x) ]( http://i.imgur.com/Vu6I08s.png) 
 
-##Módulo 15
+###Cambiar Status
+[ ![Diagrama de Secuencias Modulo 14]( http://i.imgur.com/MPEJkhT.png=300x) ]( http://i.imgur.com/MPEJkhT.png) 
 
+###Consultar Diseno
+[ ![Diagrama de Secuencias Modulo 14]( http://i.imgur.com/Su0ClMK.png=300x) ]( http://i.imgur.com/Su0ClMK.png)
+
+###Consultar Planilla
+[ ![Diagrama de Secuencias Modulo 14]( http://i.imgur.com/DidVdr3.png=300x) ]( http://i.imgur.com/DidVdr3.png) 
+
+###Consultar Planilla Solicitadas
+[ ![Diagrama de Secuencias Modulo 14]( http://i.imgur.com/TdHQHxy.png=300x) ]( http://i.imgur.com/TdHQHxy.png) 
+
+###Consultar Planilla a Solicitar
+[ ![Diagrama de Secuencias Modulo 14]( http://i.imgur.com/lwNP309.png=300x) ]( http://i.imgur.com/lwNP309.png) 
+
+###Modificar Planilla
+[ ![Diagrama de Secuencias Modulo 14]( http://i.imgur.com/im5UJhh.png=300x) ]( http://i.imgur.com/im5UJhh.png)
+
+###Modificar Solicitud
+[ ![Diagrama de Secuencias Modulo 14]( http://i.imgur.com/irAT1ps.png=300x) ]( http://i.imgur.com/irAT1ps.png)
+
+###Registrar Planilla
+[ ![Diagrama de Secuencias Modulo 14]( http://i.imgur.com/n2DGnM4.png=300x) ]( http://i.imgur.com/n2DGnM4.png)
+
+###Solicitud Planilla
+[ ![Diagrama de Secuencias Modulo 14]( http://i.imgur.com/bnP0vBT.png=300x) ]( http://i.imgur.com/bnP0vBT.png)
+
+##Módulo 15
 
 ###Diagrama de Secuencias
 [ ![Diagrama de Secuencias Modulo 15]( ) ]( ) 
