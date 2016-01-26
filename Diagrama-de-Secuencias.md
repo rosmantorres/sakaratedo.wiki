@@ -117,6 +117,24 @@
 ###Agregar Resultado Kumite
 [ ![Diagrama de Secuencias Resultado Kumite]( http://i.imgur.com/Rw9EkL0.png? = 300x) ](http://i.imgur.com/Rw9EkL0.png?) 
 
+###Detalle Resultado Competencia
+[ ![Diagrama de Secuencias Resultado Competencia](http://i.imgur.com/6vqA9eL.png? = 300x) ](http://i.imgur.com/6vqA9eL.png?) 
+
+###Listar Resultado Competencia
+[ ![Diagrama de Secuencias Listar Resultado Competencia](http://i.imgur.com/WTSvR2S.png? = 300x) ](http://i.imgur.com/WTSvR2S.png?)
+
+###Modificar Resultado Ascenso
+[ ![Diagrama de Secuencias Modificar Resultado Ascenso](http://i.imgur.com/tUsBK5s.png? = 300x) ](http://i.imgur.com/tUsBK5s.png?)
+
+###Modificar Resultado Kata
+[ ![Diagrama de Secuencias Modificar Resultado Kata](http://i.imgur.com/Lkn7UG3.png? = 300x) ](http://i.imgur.com/Lkn7UG3.png?)
+
+###Modificar Resultado Kata y Kumite
+[ ![Diagrama de Secuencias Modificar Resultado Kata y Kumite](http://i.imgur.com/ovkl8jC.png? = 300x) ](http://i.imgur.com/ovkl8jC.png?)
+
+###Modificar Resultado Kumite
+[ ![Diagrama de Secuencias Modificar Resultado Kumite](http://i.imgur.com/er8piYq.png? = 300x) ](http://i.imgur.com/er8piYq.png?)
+
 ##Módulo 12
 ###Agregar Competencia
 [ ![Diagrama de Secuencia Modulo 12](http://i.imgur.com/2Fxs61P.png =300x) ](http://i.imgur.com/2Fxs61P.png)
