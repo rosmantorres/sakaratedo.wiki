@@ -37,10 +37,6 @@ Aqui se respaldará la documentación para la tercera entrega del apicativo SA-K
 
 
 
-### Documento DAS (Tercera Entrega)
-
-[Documento DAS Modulo 16][das16]
-[das16]: https://github.com/rosman/sakaratedo/blob/master/DAS-SAKARATEDO%20(M16).pdf
  
 
 
