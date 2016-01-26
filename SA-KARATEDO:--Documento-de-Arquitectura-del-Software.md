@@ -22,7 +22,7 @@ Aqui se respaldará la documentación para la tercera entrega del apicativo SA-K
 
 * [Vista de Despliegue][vistaDespliegue]
 * [Vista de Implementación][vistaImplementacion]
-* Vista de Datos
+* Vista de Datos [vistaDatos]
 * [Vista de Seguridad][vistaSeguridad]
 * [Calidad][calidad]
    + [RNF][rnf]
@@ -39,7 +39,7 @@ Aqui se respaldará la documentación para la tercera entrega del apicativo SA-K
 
  
 
-
+[vistaDatos]: https://github.com/rosmantorres/sakaratedo/wiki/Vista-de-Datos
 [intro]: https://github.com/rosmantorres/sakaratedo/wiki/Introducci%C3%B3n
 [proposito]:  https://github.com/rosmantorres/sakaratedo/wiki/Introducci%C3%B3n
 [alcance]: https://github.com/rosmantorres/sakaratedo/wiki/Introducci%C3%B3n
