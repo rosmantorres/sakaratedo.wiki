@@ -22,7 +22,7 @@ Aqui se respaldará la documentación para la tercera entrega del apicativo SA-K
 
 * [Vista de Despliegue][vistaDespliegue]
 * [Vista de Implementación][vistaImplementacion]
-* Vista de Datos [vistaDatos]
+* [Vista de Datos][vistaDatos]
 * [Vista de Seguridad][vistaSeguridad]
 * [Calidad][calidad]
    + [RNF][rnf]
