@@ -153,8 +153,8 @@
 [ ![Diagrama de Secuencias Modulo 13]( ) ]( ) 
 
 ##Módulo 14
-###Diagrama de Secuencias
-[ ![Diagrama de Secuencias Modulo 14]( ) ]( ) 
+###Agregar Diseno
+[ ![Diagrama de Secuencias Modulo 14]( http://i.imgur.com/Vu6I08s.png=300x) ]( http://i.imgur.com/Vu6I08s.png) 
 
 ##Módulo 15
 
