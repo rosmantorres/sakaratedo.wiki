@@ -29,8 +29,27 @@
 
 
 ##Módulo 4
-###Diagrama de Secuencias
-[ ![Diagrama de Secuencias Modulo 4]( ) ]( ) 
+
+###Agregar Dojo
+[ ![Diagrama de Secuencia Agregar Dojo](http://i.imgur.com/ipamzyO.png?1 =300x) ](http://i.imgur.com/ipamzyO.png?1) 
+
+###Agregar Historial Matricula
+[ ![Diagrama de Secuencia Agregar Historial Matricula](http://i.imgur.com/nZeHfbb.png?1 =300x) ](http://i.imgur.com/nZeHfbb.png?1)
+
+###Detallar Dojo
+[ ![Diagrama de Secuencia Detallar Dojo](http://i.imgur.com/xfsuXUL.png?1 =300x) ](http://i.imgur.com/xfsuXUL.png?1) 
+
+###Listar y Eliminar Dojo
+[ ![Diagrama de Secuencia Listar Eliminar Dojo](http://i.imgur.com/iVcyBrv.png?1 =300x) ](http://i.imgur.com/iVcyBrv.png?1)
+
+###Listar y Eliminar Historial Matricula
+[ ![Diagrama de Secuencia Listar Eliminar Historial Matricula](http://i.imgur.com/NEMdYqg.png?1 =300x) ](http://i.imgur.com/NEMdYqg.png?1) 
+
+###Modificar Dojo
+[ ![Diagrama de Secuencia Modificar Dojo](http://i.imgur.com/doBZ3an.png?1 =300x) ](http://i.imgur.com/doBZ3an.png?1)
+
+###Modificar Historial Matricula
+[ ![Diagrama de Secuencia Modificar Historial Matricula](http://i.imgur.com/1lldU7v.png?1 =300x) ](http://i.imgur.com/1lldU7v.png?1)
 
 ##Módulo 5
 ###Diagrama de Secuencias
