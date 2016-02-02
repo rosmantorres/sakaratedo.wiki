@@ -92,7 +92,7 @@
 
 [ ![Modificar Restriccion Horario 2](http://i.imgur.com/8ITUcFd.png =300x) ] (http://i.imgur.com/8ITUcFd.png)
 ###Restriciones de Cinta
-[ ![Modificar Restriccion cinta](http://imgur.com/a/dVUW3 =300x) ] (http://imgur.com/a/dVUW3)
+[ ![Modificar Restriccion cinta](http://i.imgur.com/1xC6y17.png =300x) ] (http://i.imgur.com/1xC6y17.png)
 ###Módulo 9
 [ ![Diagrama de Secuencia Crear Evento](http://i.imgur.com/c9XBgeo.png?1 =300x) ] (http://i.imgur.com/c9XBgeo.png?1)
 
