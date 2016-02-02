@@ -77,7 +77,8 @@
 
 ###Módulo 8
 ====
-[(http://i.imgur.com/2fWZhSY.png?1 =300x) ] (http://i.imgur.com/2fWZhSY.png?1)
+[ ![Agregar Restriccion Horario](http://i.imgur.com/2fWZhSY.png =300x) ] (http://i.imgur.com/2fWZhSY.png)
+
 ###Módulo 9
 [ ![Diagrama de Secuencia Crear Evento](http://i.imgur.com/c9XBgeo.png?1 =300x) ] (http://i.imgur.com/c9XBgeo.png?1)
 
