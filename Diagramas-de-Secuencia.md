@@ -79,6 +79,18 @@
 ====
 [ ![Agregar Restriccion Horario](http://i.imgur.com/2fWZhSY.png =300x) ] (http://i.imgur.com/2fWZhSY.png)
 
+[ ![Agregar Restriccion Horario 2](http://i.imgur.com/PhlKbH4.png =300x) ] (http://i.imgur.com/PhlKbH4.png)
+
+[ ![Consultar - Eliminar Restriccion Horario](http://i.imgur.com/uFSLByg.png =300x) ] (http://i.imgur.com/uFSLByg.png)
+
+[ ![Consultar Restriccion Horario 2](http://i.imgur.com/dYkqQXM.png =300x) ] (http://i.imgur.com/dYkqQXM.png)
+
+[ ![Eliminar Restriccion Horario 2](http://i.imgur.com/qiUZMMT.png =300x) ] (http://i.imgur.com/qiUZMMT.png)
+
+[ ![Modificar Restriccion Horario](http://i.imgur.com/hiy8eC1.png =300x) ] (http://i.imgur.com/hiy8eC1.png)
+
+[ ![Modificar Restriccion Horario 2](http://i.imgur.com/8ITUcFd.png =300x) ] (http://i.imgur.com/8ITUcFd.png)
+
 ###Módulo 9
 [ ![Diagrama de Secuencia Crear Evento](http://i.imgur.com/c9XBgeo.png?1 =300x) ] (http://i.imgur.com/c9XBgeo.png?1)
 
