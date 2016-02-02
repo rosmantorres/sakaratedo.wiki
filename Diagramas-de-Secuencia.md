@@ -77,6 +77,7 @@
 
 ###Módulo 8
 ====
+###Restriciones de Competencia
 [ ![Agregar Restriccion Horario](http://i.imgur.com/2fWZhSY.png =300x) ] (http://i.imgur.com/2fWZhSY.png)
 
 [ ![Agregar Restriccion Horario 2](http://i.imgur.com/PhlKbH4.png =300x) ] (http://i.imgur.com/PhlKbH4.png)
@@ -90,7 +91,8 @@
 [ ![Modificar Restriccion Horario](http://i.imgur.com/hiy8eC1.png =300x) ] (http://i.imgur.com/hiy8eC1.png)
 
 [ ![Modificar Restriccion Horario 2](http://i.imgur.com/8ITUcFd.png =300x) ] (http://i.imgur.com/8ITUcFd.png)
-
+###Restriciones de Cinta
+[ ![Modificar Restriccion cinta](http://imgur.com/a/dVUW3 =300x) ] (http://imgur.com/a/dVUW3)
 ###Módulo 9
 [ ![Diagrama de Secuencia Crear Evento](http://i.imgur.com/c9XBgeo.png?1 =300x) ] (http://i.imgur.com/c9XBgeo.png?1)
 
